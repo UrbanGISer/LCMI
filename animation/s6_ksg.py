@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *  # noqa: E402,F403
 
 
-class S6KSG(LCMIScene):
+class S6KSG(OverviewScene):
     def construct(self):
         d = toy()
         N, X, y, nn_idx, S, B, k = d["N"], d["X"], d["y"], d["nn_idx"], d["S"], d["B"], d["k"]
@@ -36,7 +36,7 @@ class S6KSG(LCMIScene):
         dots = VGroup(*[Dot(axes.c2p(a, b), radius=0.05, color=FG) for a, b in zip(xr, yr)])
         self.play(Create(axes), FadeIn(xl), FadeIn(yl))
         self.play(LaggedStart(*[GrowFromCenter(p) for p in dots], lag_ratio=0.01), run_time=1.0)
-        self.say(f"Residuals from step 1a: N = {n_pts} points in the neighbourhood of i")
+        self.say("ov6_res")
 
         f_ksg = F(
             r"\hat I = \psi(k) + \psi(N) - \big\langle \psi(n_x+1) + \psi(n_y+1) \big\rangle",
@@ -70,7 +70,7 @@ class S6KSG(LCMIScene):
         p = picks[0]
         box, vstrip, hstrip, in_box, in_x, in_y = show_point(p)
         self.play(dots[p].animate.set_color(AMBER).scale(1.8))
-        self.say("1 · find the k-th nearest neighbour in the joint (max-norm) space → distance ε")
+        self.say("ov6_eps")
         self.play(FadeIn(panel[0]))
         self.play(LaggedStart(*[dots[q].animate.set_color(AMBER) for q in in_box], lag_ratio=0.1), run_time=1.0)
         self.play(Create(box))
@@ -78,7 +78,7 @@ class S6KSG(LCMIScene):
         self.play(FadeIn(eps_lbl))
         self.wait(0.6)
 
-        self.say("2 · count points closer than ε along x alone (nₓ) and along y alone (n_y)")
+        self.say("ov6_count")
         self.play(FadeIn(vstrip))
         self.play(LaggedStart(*[Indicate(dots[q], color=CYAN, scale_factor=1.6) for q in in_x], lag_ratio=0.05), run_time=1.0)
         nx_t = T(f"nₓ = {len(in_x)}", 26, CYAN).move_to(panel[1], aligned_edge=LEFT)
@@ -87,7 +87,7 @@ class S6KSG(LCMIScene):
         self.play(LaggedStart(*[Indicate(dots[q], color=VIOLET, scale_factor=1.6) for q in in_y], lag_ratio=0.05), run_time=1.0)
         ny_t = T(f"n_y = {len(in_y)}", 26, VIOLET).move_to(panel[2], aligned_edge=LEFT)
         self.play(FadeIn(ny_t))
-        self.say("Dependence ⇒ joint neighbours are close, but marginal strips are crowded → small nₓ, n_y relative to N")
+        self.say("ov6_formula")
         self.play(Write(f_ksg))
         self.wait(1.0)
 
@@ -121,7 +121,7 @@ class S6KSG(LCMIScene):
         self.wait(1.6)
 
         # --- value flies into the map; all locations fill in --------------------------
-        self.play(FadeOut(VGroup(axes, xl, yl, dots, cur, panel[0], nx_t, ny_t, avg, why, f_ksg)), FadeOut(self.caption))
+        self.play(FadeOut(VGroup(axes, xl, yl, dots, cur, panel[0], nx_t, ny_t, avg, why, f_ksg)))
         self.caption = None
         smax = S.max(0)
         grid = CellGrid(as_map(S[:, j], N), seq_color(0, smax[j]), side=4.6).move_to(LEFT * 2.2 + DOWN * 0.2)
@@ -136,7 +136,7 @@ class S6KSG(LCMIScene):
         self.play(LaggedStart(*[c.animate.set_fill(opacity=1) for c in others], lag_ratio=0.004), run_time=2.5)
         lab = T("S₂ = local CMI surface of x₂", 24, AMBER).next_to(grid, RIGHT, buff=0.5)
         self.play(FadeIn(lab))
-        self.say("Same procedure at every location, for every variable", wait=1.0)
+        self.say("ov6_map")
 
         # --- all three surfaces vs. the truth ---------------------------------------------
         self.play(FadeOut(lab), FadeOut(frame))
@@ -153,5 +153,5 @@ class S6KSG(LCMIScene):
         self.play(ReplacementTransform(grid, tops[1][1]), run_time=1.0)
         self.play(FadeIn(tops[1][0]), FadeIn(tops[0]), FadeIn(tops[2]))
         self.play(FadeIn(bots, shift=UP * 0.2))
-        self.say("Step 1 output: where each variable matters — recovered without fitting a model", color=AMBER, wait=2.0)
+        self.say("ov6_output")
         self.clear_all()

@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *  # noqa: E402,F403
 
 
-class S1Background(LCMIScene):
+class S1Background(OverviewScene):
     def construct(self):
         d = toy()
         N, B = d["N"], d["B"]
@@ -22,6 +22,7 @@ class S1Background(LCMIScene):
         f_glob = F(r"y = \beta_0 + \beta\,x", "y = β₀ + β·x", 40).next_to(glob, RIGHT, buff=0.9).shift(UP * 0.6)
         lab_glob = T("Global regression: one β everywhere", 24, MUTED).next_to(f_glob, DOWN, buff=0.35, aligned_edge=LEFT)
 
+        self.say("ov1_intro")
         self.play(FadeIn(glob, lag_ratio=0.002), Create(frame), run_time=1.6)
         self.play(Write(f_glob), FadeIn(lab_glob))
         self.wait(1)
@@ -34,6 +35,7 @@ class S1Background(LCMIScene):
             36,
         ).move_to(f_glob, aligned_edge=LEFT)
         lab_loc = T("Reality: β(u, v) changes across space", 24, AMBER).move_to(lab_glob, aligned_edge=LEFT)
+        self.say("ov1_reality")
         self.play(Transform(glob, local), run_time=2.0)
         self.play(TransformMatchingShapes(f_glob, f_loc), FadeTransform(lab_glob, lab_loc))
 
@@ -48,7 +50,7 @@ class S1Background(LCMIScene):
             probes.add(VGroup(box, txt))
         self.play(LaggedStart(*[Create(p[0]) for p in probes], lag_ratio=0.4))
         self.play(*[FadeIn(p[1], shift=UP * 0.1) for p in probes])
-        self.say("A one-unit change in x is worth more in the east than in the west", wait=1.6)
+        self.say("ov1_probe")
         self.play(FadeOut(probes), FadeOut(f_loc), FadeOut(lab_loc))
 
         # --- three effects: strength varies AND the shape can be nonlinear --
@@ -68,7 +70,7 @@ class S1Background(LCMIScene):
             34,
         ).next_to(maps, UP, buff=0.35)
         self.play(Write(f_all))
-        self.say("Effects vary in strength over space — and each can be nonlinear", wait=2.0)
+        self.say("ov1_three")
 
         # --- scale: n grows to millions -------------------------------------
         self.play(FadeOut(maps[1:]), FadeOut(maps[0][0]), FadeOut(maps[0][2]), FadeOut(f_all), run_time=0.6)
@@ -86,13 +88,14 @@ class S1Background(LCMIScene):
         self.play(FadeIn(n_small), GrowArrow(arrow))
         self.play(FadeIn(dense, lag_ratio=0.0005), run_time=2.0)
         self.play(Write(n_big))
-        self.say("Real data: parcels, houses, mobile traces, pixels — millions of locations", wait=1.5)
+        self.say("ov1_scale")
 
         q = VGroup(
             T("How do we detect and map βⱼ(u, v)", 34, FG, weight=BOLD),
             T("— nonlinear, interpretable, and fast at n ≥ 10⁶ ?", 30, AMBER),
         ).arrange(DOWN, buff=0.25)
-        self.play(*[FadeOut(m) for m in [small, dense, arrow, n_small, n_big, self.caption]])
+        self.say("ov1_question")
+        self.play(*[FadeOut(m) for m in [small, dense, arrow, n_small, n_big]])
         self.caption = None
         self.play(Write(q[0]), run_time=1.2)
         self.play(FadeIn(q[1], shift=UP * 0.2))

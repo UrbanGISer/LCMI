@@ -1,12 +1,12 @@
 1
-00:00:03,800 --> 00:00:13,500
+00:00:03,800 --> 00:00:15,250
 That completes Stage One. Ridge partialling and KSG, applied at all ten thousand locations, take only seconds and produce three local CMI surfaces.
 
 2
-00:00:13,500 --> 00:00:26,800
+00:00:15,250 --> 00:00:28,100
 Against the true coefficients, the gradient, the hotspot and the checkerboard all emerge, with correlations of zero point seven one five, zero point eight one eight, and zero point six zero nine.
 
 3
-00:00:26,800 --> 00:00:40,900
+00:00:28,100 --> 00:00:39,633
 These surfaces are measured in nats of information, not in units of y. They tell us where each variable matters, but not yet how it acts, or by how much. That is Stage Two.
 

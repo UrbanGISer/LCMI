@@ -1,0 +1,20 @@
+1
+00:00:08,200 --> 00:00:16,300
+Mutual information measures how much knowing X reduces our uncertainty about Y: the overlap of the two circles.
+
+2
+00:00:16,300 --> 00:00:25,067
+It assumes no functional form. A U-shaped relationship has almost zero correlation, yet clearly positive mutual information.
+
+3
+00:00:25,067 --> 00:00:33,467
+Conditional mutual information removes what the other covariates, Z, already explain, and keeps only what X adds.
+
+4
+00:00:33,467 --> 00:00:41,950
+Estimated inside the neighbourhood of every location, it becomes a map. Local CMI shows where each variable matters.
+
+5
+00:00:41,950 --> 00:00:54,417
+rLCMI does this in two steps. Step one estimates local CMI surfaces, with ridge residuals and the KSG estimator. Step two reconstructs the effects.
+

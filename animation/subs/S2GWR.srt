@@ -1,0 +1,24 @@
+1
+00:00:03,800 --> 00:00:08,000
+The classic answer is geographically weighted regression.
+
+2
+00:00:08,000 --> 00:00:16,317
+GWR visits each location, takes the neighbours inside a kernel window, and fits a weighted linear regression there.
+
+3
+00:00:16,317 --> 00:00:24,100
+But the local model is still linear. Here the true response saturates, and a straight line cannot bend to follow it.
+
+4
+00:00:24,100 --> 00:00:32,917
+Moving to another location changes the slope, so the effect varies over space. The functional form, however, stays fixed.
+
+5
+00:00:32,917 --> 00:00:41,717
+Multiscale GWR gives each variable its own bandwidth, capturing different spatial scales, but each effect is still linear.
+
+6
+00:00:41,717 --> 00:00:52,067
+And the cost grows quickly: n local fits, each weighting n points, for every candidate bandwidth, with back-fitting on top for MGWR.
+

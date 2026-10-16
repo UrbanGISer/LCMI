@@ -1,0 +1,24 @@
+1
+00:00:05,800 --> 00:00:11,217
+The residuals from step one A form a small cloud of points for each neighbourhood.
+
+2
+00:00:11,217 --> 00:00:20,350
+For each point, KSG finds the k-th nearest neighbour in the joint space, using the maximum norm. That distance is epsilon.
+
+3
+00:00:20,350 --> 00:00:26,350
+Then it counts the points closer than epsilon along X alone, and along Y alone.
+
+4
+00:00:26,350 --> 00:00:45,450
+When X and Y are dependent, joint neighbours are close while the marginal strips stay crowded. Averaging these counts through the digamma function gives the mutual information, with no bins and no density estimates.
+
+5
+00:00:45,450 --> 00:00:54,817
+The estimate becomes one cell of the map. Repeating it at every location, for every variable, gives the local CMI surfaces.
+
+6
+00:00:54,817 --> 00:01:01,233
+This is the output of step one: where each variable matters, recovered without fitting a model.
+

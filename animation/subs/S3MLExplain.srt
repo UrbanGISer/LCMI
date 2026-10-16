@@ -1,0 +1,20 @@
+1
+00:00:07,250 --> 00:00:18,533
+Machine learning offers another route. Gradient boosting, random forests or neural networks take location as an input, and can learn nonlinear, spatially varying effects.
+
+2
+00:00:18,533 --> 00:00:30,083
+But they are black boxes. To read the effects, GeoShapley and XGeoML compute Shapley values after training, for every location and every coalition of features.
+
+3
+00:00:30,083 --> 00:00:41,083
+The cost scales with the number of points, times the number of coalitions, times the model calls each coalition needs.
+
+4
+00:00:41,083 --> 00:00:46,883
+So the explanation, not the model, becomes the bottleneck at millions of points.
+
+5
+00:00:46,883 --> 00:00:53,883
+Do we really need to explain a black box? Or can we measure local dependence directly, with information theory?
+

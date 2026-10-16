@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *  # noqa: E402,F403
 
 
-class S2GWR(LCMIScene):
+class S2GWR(OverviewScene):
     def construct(self):
         d = toy()
         N, X, B, nn_idx = d["N"], d["X"], d["B"], d["nn_idx"]
@@ -17,6 +17,7 @@ class S2GWR(LCMIScene):
 
         # --- map of locations (dimmed) --------------------------------------
         grid = CellGrid(np.zeros((N, N)), lambda v: ManimColor(DIM), side=4.6).shift(LEFT * 3.3 + DOWN * 0.1)
+        self.say("ov2_intro")
         self.play(FadeIn(grid, lag_ratio=0.002), run_time=1.0)
 
         axes = Axes(
@@ -53,7 +54,7 @@ class S2GWR(LCMIScene):
         hood, dots, line, truth, s1 = neighbourhood(*FOCAL_RC)
         self.play(FadeIn(hood[2], scale=1.6))
         self.play(Create(hood[0]), FadeIn(hood[1], lag_ratio=0.01), run_time=1.2)
-        self.say("GWR: around each location i, fit a weighted regression on its neighbours")
+        self.say("ov2_gwr")
         self.play(LaggedStart(*[GrowFromCenter(p) for p in dots], lag_ratio=0.01), run_time=1.0)
         f_gwr = F(
             r"\hat\beta(u_i,v_i) = (X^\top W_i X)^{-1} X^\top W_i\, y",
@@ -71,7 +72,7 @@ class S2GWR(LCMIScene):
         lbl_true = T("true f(x): saturating", 20, GOOD).next_to(axes, DOWN, buff=0.15).align_to(axes, LEFT)
         lbl_fit = T("GWR fit: straight line", 20, BAD).next_to(lbl_true, RIGHT, buff=0.4)
         self.play(FadeIn(lbl_true), FadeIn(lbl_fit))
-        self.say("The local model is still y = Xβ: a straight line can't bend", color=BAD, wait=1.4)
+        self.say("ov2_linear")
 
         # --- move to another location ----------------------------------------
         hood2, dots2, line2, truth2, s2 = neighbourhood(N - 5, N - 6)
@@ -80,7 +81,7 @@ class S2GWR(LCMIScene):
             Transform(hood, hood2), Transform(dots, dots2), Transform(line, line2),
             Transform(truth, truth2), Transform(slope_txt, slope_txt2), run_time=1.6,
         )
-        self.say("Slope changes over space ✓ — functional form fixed to linear ✗", wait=1.4)
+        self.say("ov2_move")
 
         # --- MGWR: one bandwidth per variable --------------------------------
         self.play(FadeOut(VGroup(dots, line, truth, slope_txt, lbl_true, lbl_fit)), FadeOut(hood[1]))
@@ -98,7 +99,7 @@ class S2GWR(LCMIScene):
             32,
         ).move_to(f_gwr)
         self.play(ReplacementTransform(hood[0], rings[2]), FadeIn(rings[:2]), FadeIn(rlabels), TransformMatchingShapes(f_gwr, f_mgwr))
-        self.say("MGWR: each variable gets its own bandwidth (scale) — still linear in xⱼ", wait=1.2)
+        self.say("ov2_mgwr")
 
         # --- cost ------------------------------------------------------------
         self.play(FadeOut(axes), FadeOut(xl), FadeOut(yl))
@@ -109,6 +110,7 @@ class S2GWR(LCMIScene):
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3).shift(RIGHT * 3.0)
         for line_ in cost:
             line_.scale_to_fit_width(min(line_.width, 6.2))
+        self.say("ov2_cost")
         self.play(LaggedStart(*[FadeIn(c, shift=RIGHT * 0.2) for c in cost], lag_ratio=0.5), run_time=2.0)
         self.wait(2)
         self.clear_all()

@@ -18,7 +18,7 @@ def tile_matrix(M: np.ndarray, color_fn, cell: float = 0.22, gap: float = 0.03) 
     return rows.arrange(DOWN, buff=gap)
 
 
-class S5Ridge(LCMIScene):
+class S5Ridge(OverviewScene):
     def construct(self):
         d = toy()
         N, X, y, nn_idx, bw = d["N"], d["X"], d["y"], d["nn_idx"], d["bw"]
@@ -34,6 +34,7 @@ class S5Ridge(LCMIScene):
             Square(grid.step * 0.88, stroke_width=0, fill_color=AMBER, fill_opacity=0.55).move_to(grid.cell_i(m)) for m in idx[1:]
         ])
         focal = Square(grid.step * 1.1, stroke_width=0, fill_color=AMBER, fill_opacity=1).move_to(grid.cell_i(i0))
+        self.say("ov5_hood")
         self.play(FadeIn(grid, lag_ratio=0.002), run_time=0.8)
         self.play(FadeIn(focal, scale=1.5), FadeIn(nb, lag_ratio=0.01), run_time=1.0)
         k_lbl = T(f"k = {bw} nearest neighbours of i", 22, AMBER).next_to(grid, DOWN, buff=0.2)
@@ -58,14 +59,14 @@ class S5Ridge(LCMIScene):
             F(r"\tilde X_j = X_j - Z\hat\gamma", "X̃ⱼ = Xⱼ − Zγ̂", 34),
             F(r"I(X_j;Y\mid Z)\;\approx\; I(\tilde X_j;\tilde Y)", "I(Xⱼ; Y | Z) ≈ I(X̃ⱼ; Ỹ)", 34),
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.3).to_edge(RIGHT, buff=0.5).shift(UP * 0.4)
-        self.say("Condition on Z by partialling it out of both Y and xⱼ inside the neighbourhood")
+        self.say("ov5_partial")
         self.play(Write(f_res[0]), Write(f_res[1]))
         self.play(Write(f_res[2]))
         self.wait(1.2)
 
         # --- the problem: few rows, many columns -----------------------------
         self.play(FadeOut(VGroup(grid, nb, focal, k_lbl, arrow, data, f_res)))
-        self.say("Real data: many covariates, small (adaptive) neighbourhoods", color=BAD)
+        self.say("ov5_problem")
         rng = np.random.default_rng(5)
         k_s, m_s = 10, 12
         common_f = rng.normal(size=(k_s, 1))
@@ -126,7 +127,7 @@ class S5Ridge(LCMIScene):
         bars1 = eig_bars(ev_r, [GOOD] * len(ev_r))
         ok_lbl = T("every eigenvalue ≥ λ → invertible", 22, GOOD).move_to(zero_lbl, aligned_edge=RIGHT)
         self.play(Transform(bars0, bars1), FadeTransform(zero_lbl, ok_lbl), run_time=1.2)
-        self.say("Ridge: a small penalty on slopes only (intercept free) keeps every local solve stable", color=GOOD, wait=1.6)
+        self.say("ov5_ridge")
 
         # --- residuals for the real neighbourhood → next step ----------------
         self.play(FadeOut(VGroup(wide, w_lbl, gram, g_lbl, diag, bars0, bars_ax, e_lbl, ok_lbl)))
@@ -162,5 +163,5 @@ class S5Ridge(LCMIScene):
             T("each location only touches its k neighbours", 22, AMBER),
         ).arrange(DOWN, aligned_edge=LEFT, buff=0.2).next_to(stack, RIGHT, buff=1.0)
         self.play(LaggedStart(*[FadeIn(t, shift=RIGHT * 0.2) for t in txt], lag_ratio=0.4))
-        self.say("Cost grows with n · k — no n × n weight matrix", wait=2.0)
+        self.say("ov5_batch")
         self.clear_all()

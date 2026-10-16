@@ -3,7 +3,7 @@ xcommon.py — shared helpers for the LCMI explainer (reuses the style in ../com
 
   * load(): the cached real LCMI fit on Case-1 (data/case1_fit.npz, from precompute.py)
   * tile_image(): a 100×100 map as a crisp raster of square tiles (cheap to render)
-  * LCMIExplainer.beat(key): times each beat to its narration and writes an .srt file
+  * LCMIExplainer: LCMIScene wired to script.py narration, audio/ TTS clips and subs/
   * BENCH: model-comparison and run-time numbers used in scene 8
 """
 
@@ -11,8 +11,6 @@ from __future__ import annotations
 
 import os
 import sys
-import textwrap
-from contextlib import contextmanager
 from functools import lru_cache
 
 import numpy as np
@@ -22,10 +20,10 @@ sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..")))
 sys.path.insert(0, HERE)
 
 from common import *  # noqa: E402,F401,F403  (style, T, F, CellGrid, LCMIScene, ridge_resid, ksg_parts …)
-from script import NARRATION, seconds  # noqa: E402
+from script import NARRATION  # noqa: E402
 
-SUBS_ON = os.environ.get("LCMI_SUBS", "1") != "0"
 SUBS_DIR = os.path.join(HERE, "subs")
+AUDIO_DIR = os.path.join(HERE, "audio")
 VAR = ["X1", "X2", "X3"]
 SUBS_IDX = ["₁", "₂", "₃"]
 
@@ -191,58 +189,9 @@ def human_time(s: float) -> str:
 
 
 # ----------------------------------------------------------------------------
-# Scene base: narration-timed beats + subtitles
+# Scene base: narration engine lives in ../common.py (LCMIScene); this just points it at our script
 # ----------------------------------------------------------------------------
-def _srt_time(t: float) -> str:
-    ms = int(round(t * 1000))
-    h, ms = divmod(ms, 3_600_000)
-    m, ms = divmod(ms, 60_000)
-    s, ms = divmod(ms, 1000)
-    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
-
-
 class LCMIExplainer(LCMIScene):
-    def setup(self):
-        self._subs: list[tuple[float, float, str]] = []
-        self._sub_mob = None
-
-    def subtitle(self, text: str):
-        lines = textwrap.wrap(text, 96)
-        group = VGroup(*[T(line, 19, "#CFCFCF") for line in lines]).arrange(DOWN, buff=0.07)
-        group.to_edge(DOWN, buff=0.18)
-        bg = BackgroundRectangle(group, color="#000000", fill_opacity=0.75, buff=0.08)
-        return VGroup(bg, group)
-
-    @contextmanager
-    def beat(self, key: str, pad: float = 0.5):
-        """Animations inside last at least as long as the narration for `key`."""
-        text = NARRATION[key]
-        t0 = self.time
-        if SUBS_ON:
-            if self._sub_mob is not None:
-                self.remove(self._sub_mob)
-            self._sub_mob = self.subtitle(text)
-            self.add_foreground_mobject(self._sub_mob)
-        yield
-        need = seconds(key) + pad
-        spent = self.time - t0
-        if spent < need:
-            self.wait(need - spent)
-        self._subs.append((t0, self.time, text))
-
-    def end_subtitles(self):
-        if self._sub_mob is not None:
-            self.remove_foreground_mobject(self._sub_mob)
-            self.remove(self._sub_mob)
-            self._sub_mob = None
-
-    def tear_down(self):
-        os.makedirs(SUBS_DIR, exist_ok=True)
-        path = os.path.join(SUBS_DIR, f"{type(self).__name__}.srt")
-        with open(path, "w", encoding="utf-8") as f:
-            for i, (a, b, text) in enumerate(self._subs, 1):
-                f.write(f"{i}\n{_srt_time(a)} --> {_srt_time(b)}\n{text}\n\n")
-
-    def clear_all(self, run_time: float = 0.7):
-        self.end_subtitles()
-        super().clear_all(run_time)
+    narration = NARRATION
+    audio_dir = AUDIO_DIR
+    subs_dir = SUBS_DIR

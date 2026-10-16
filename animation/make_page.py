@@ -1,62 +1,34 @@
 """
-make_page.py — build index.html, a local player page for the two rendered animations.
+make_page.py — build index.html, a local player page for the two final videos.
 
     python make_page.py
 
-Chapters come from the per-scene 1080p60 renders (durations via ffprobe); the LCMI explainer's
-narration comes from lcmi_explainer/media/LCMI_explainer_1080p60.srt (build_full.py). Both are
-embedded in the page, so index.html works when opened directly from disk.
+Reads what build_videos.py writes next to each video in media/: the .mp4, its .srt (narration cues)
+and .chapters.txt (scene start times). Everything is embedded in the page, so index.html works when
+opened directly from disk.
 """
 
-import html
 import json
 import os
 import re
-import subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+QUALITY = "1080p60"
 
 VIDEOS = [
     {
         "id": "overview",
         "title": "rLCMI overview",
-        "subtitle": "From spatially varying effects to the two LCMI stages · 7 scenes, no narration",
-        "src": "media/rLCMI_full_1080p60.mp4",
-        "scenes": [
-            ("media/videos/s1_background/1080p60/S1Background.mp4", "Spatially varying effects"),
-            ("media/videos/s2_gwr_mgwr/1080p60/S2GWR.mp4", "GWR / MGWR"),
-            ("media/videos/s3_ml_explain/1080p60/S3MLExplain.mp4", "GeoShapley / XGeoML"),
-            ("media/videos/s4_mi_cmi/1080p60/S4MICMI.mp4", "MI → CMI → LCMI"),
-            ("media/videos/s5_ridge_residual/1080p60/S5Ridge.mp4", "Step 1a · Ridge residuals"),
-            ("media/videos/s6_ksg/1080p60/S6KSG.mp4", "Step 1b · KSG estimator"),
-            ("media/videos/s7_reconstruction/1080p60/S7Reconstruction.mp4", "Step 2 · Reconstruction"),
-        ],
-        "srt": None,
+        "subtitle": "From spatially varying effects to the two LCMI stages · 7 scenes, narrated",
+        "stem": "media/rLCMI_overview",
     },
     {
         "id": "explainer",
         "title": "LCMI explainer",
-        "subtitle": "Real Case-1 fit, search rules, both stages, accuracy and 10⁶ scaling · 8 scenes, English narration",
-        "src": "lcmi_explainer/media/LCMI_explainer_1080p60.mp4",
-        "scenes": [
-            ("lcmi_explainer/media/videos/x1_setup/1080p60/X1Setup.mp4", "The benchmark"),
-            ("lcmi_explainer/media/videos/x2_theory/1080p60/X2Theory.mp4", "MI → CMI → LCMI"),
-            ("lcmi_explainer/media/videos/x3_ridge/1080p60/X3Ridge.mp4", "Ridge partialling"),
-            ("lcmi_explainer/media/videos/x4_ksg/1080p60/X4KSG.mp4", "The KSG estimator"),
-            ("lcmi_explainer/media/videos/x5_search/1080p60/X5Search.mp4", "Choosing k and bw"),
-            ("lcmi_explainer/media/videos/x6_stage1/1080p60/X6Stage1.mp4", "Stage 1 · Local CMI surfaces"),
-            ("lcmi_explainer/media/videos/x7_stage2/1080p60/X7Stage2.mp4", "Stage 2 · Reconstruction"),
-            ("lcmi_explainer/media/videos/x8_benchmark/1080p60/X8Benchmark.mp4", "Accuracy and scale"),
-        ],
-        "srt": "lcmi_explainer/media/LCMI_explainer_1080p60.srt",
+        "subtitle": "Real Case-1 fit, search rules, both stages, accuracy and 10⁶ scaling · 8 scenes, narrated",
+        "stem": "media/LCMI_explainer",
     },
 ]
-
-
-def duration(path: str) -> float:
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-                         capture_output=True, text=True, check=True).stdout
-    return float(out.strip())
 
 
 def parse_srt(path: str):
@@ -65,6 +37,8 @@ def parse_srt(path: str):
         sec, ms = rest.split(",")
         return int(h) * 3600 + int(m) * 60 + int(sec) + int(ms) / 1000
 
+    if not os.path.exists(path):
+        return []
     text = open(path, encoding="utf-8").read()
     return [{"start": round(t(a), 3), "end": round(t(b), 3), "text": body.strip()}
             for a, b, body in re.findall(r"\d+\n(\S+) --> (\S+)\n(.*?)\n\n", text, re.S)]
@@ -73,12 +47,16 @@ def parse_srt(path: str):
 def collect():
     data = []
     for v in VIDEOS:
-        chapters, t = [], 0.0
-        for path, name in v["scenes"]:
-            chapters.append({"start": round(t, 3), "title": name})
-            t += duration(os.path.join(HERE, path))
-        cues = parse_srt(os.path.join(HERE, v["srt"])) if v["srt"] else []
-        data.append({k: v[k] for k in ("id", "title", "subtitle", "src")} | {"chapters": chapters, "cues": cues, "length": round(t, 3)})
+        base = os.path.join(HERE, f"{v['stem']}_{QUALITY}")
+        chapters = [{"start": 0.0, "title": "Cover"}]
+        with open(base + ".chapters.txt", encoding="utf-8") as f:
+            for line in f:
+                t, title = line.rstrip("\n").split("\t", 1)
+                chapters.append({"start": float(t), "title": title})
+        cues = parse_srt(base + ".srt")
+        length = cues[-1]["end"] if cues else chapters[-1]["start"]
+        data.append({"id": v["id"], "title": v["title"], "subtitle": v["subtitle"],
+                     "src": f"{v['stem']}_{QUALITY}.mp4", "chapters": chapters, "cues": cues, "length": round(length, 3)})
     return data
 
 
@@ -161,7 +139,7 @@ PAGE = r"""<!doctype html>
     </div>
   </aside>
 </main>
-<footer>Files: <code>media/rLCMI_full_1080p60.mp4</code> · <code>lcmi_explainer/media/LCMI_explainer_1080p60.mp4</code> — regenerate this page with <code>python make_page.py</code>.</footer>
+<footer>Lingbo Liu · HKUST-GZ | Harvard CGA · PlaceXAI Lab · <a href="https://place-x.ai" style="color:var(--cyan)">PLACE-X.AI</a> · lingboliu@hkust-gz.edu.cn<br>Files: <code>media/rLCMI_overview_1080p60.mp4</code> · <code>media/LCMI_explainer_1080p60.mp4</code> — rebuild with <code>python build_videos.py</code>, then <code>python make_page.py</code>.</footer>
 <script>
 const DATA = __DATA__;
 const player = document.getElementById("player");
@@ -192,7 +170,7 @@ function select(id, autoplay) {
   missing.style.display = "none";
   player.src = v.src;
   document.querySelector("#now strong").textContent = v.title;
-  document.getElementById("desc").textContent = fmt(v.length) + " · 1080p60";
+  document.getElementById("desc").textContent = "1080p60 · narrated";
   chapterList.replaceChildren(...(chapterBtns = v.chapters.map((c, i) => row(c.start, (i + 1) + ". " + c.title, () => seek(c.start)))));
   cueList.replaceChildren(...(cueBtns = v.cues.map(c => row(c.start, c.text, () => seek(c.start)))));
   cuePanel.hidden = v.cues.length === 0;

@@ -1,20 +1,20 @@
 1
-00:00:03,800 --> 00:00:16,300
+00:00:03,800 --> 00:00:16,717
 Start with mutual information. Picture the uncertainty in Y and in X as two circles. Their overlap, the mutual information, is how much knowing X reduces our uncertainty about Y.
 
 2
-00:00:16,300 --> 00:00:28,400
+00:00:16,717 --> 00:00:28,517
 It is zero only when the two are independent, and it assumes no functional form. Here, the parabola has almost no correlation with y, yet clearly positive mutual information.
 
 3
-00:00:29,400 --> 00:00:39,900
+00:00:29,517 --> 00:00:41,183
 But covariates overlap. To isolate one variable, we condition on all the others, called Z. Conditional mutual information keeps only what X adds beyond Z.
 
 4
-00:00:39,900 --> 00:00:52,800
+00:00:41,183 --> 00:00:54,050
 LCMI makes this local. For every location i, we take its nearest neighbours, and estimate the conditional mutual information of X j and Y, given the other covariates, inside that neighbourhood.
 
 5
-00:00:52,800 --> 00:01:05,300
+00:00:54,050 --> 00:01:08,583
 Repeated at every location, this gives one map per variable: a surface of local dependence. Estimating it reliably from small neighbourhoods takes two ingredients: ridge partialling, and the KSG estimator.
 

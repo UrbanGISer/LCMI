@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *  # noqa: E402,F403
 
 
-class S3MLExplain(LCMIScene):
+class S3MLExplain(OverviewScene):
     def construct(self):
         self.title_card("03", "GeoShapley / XGeoML", "ML kernels — explained after the fact")
 
@@ -26,7 +26,7 @@ class S3MLExplain(LCMIScene):
         self.play(FadeIn(model, scale=0.9))
         self.play(LaggedStart(*[FadeIn(t, shift=RIGHT * 0.2) for t in ins], lag_ratio=0.15), LaggedStart(*[GrowArrow(a) for a in arrows_in], lag_ratio=0.15))
         self.play(GrowArrow(arrow_out), FadeIn(out))
-        self.say("Location enters as a feature: ML learns nonlinear, spatially varying effects ✓", wait=1.4)
+        self.say("ov3_ml")
 
         # --- post-hoc Shapley: coalitions per location ------------------------
         players = ["x₁", "x₂", "x₃", "GEO"]
@@ -47,7 +47,7 @@ class S3MLExplain(LCMIScene):
         tiles_lbl = T(f"per location: 2^{p} = {2 ** p} coalitions", 22, MUTED).next_to(tiles, UP, buff=0.25)
 
         self.play(VGroup(model, ins, arrows_in, arrow_out, out).animate.scale(0.7).to_edge(LEFT, buff=0.4).shift(UP * 0.6))
-        self.say("But the explanation comes afterwards: Shapley values for every location")
+        self.say("ov3_shap")
         self.play(FadeIn(tiles_lbl))
         flat = [t for row in tiles for t in row]
         self.play(LaggedStart(*[FadeIn(t, scale=0.6) for t in flat], lag_ratio=0.08), run_time=1.8)
@@ -61,6 +61,7 @@ class S3MLExplain(LCMIScene):
             "cost ∝ n × 2^(p+1) × (model calls)",
             34,
         ).to_edge(UP, buff=0.45)
+        self.say("ov3_cost")
         self.play(Write(f_cost))
         self.wait(1)
 
@@ -88,10 +89,11 @@ class S3MLExplain(LCMIScene):
         note = T("relative cost (illustrative), linear in n before any extra growth of the background set", 18, MUTED)
         note.next_to(labels, DOWN, buff=0.2)
         self.play(FadeIn(note))
-        self.say("Post-hoc explanation is the bottleneck: infeasible at millions of points", color=BAD, wait=1.8)
+        self.say("ov3_bottleneck")
 
         # --- the pivot --------------------------------------------------------
-        self.play(*[FadeOut(m) for m in [base, bars, labels, off, note, f_cost, self.caption]])
+        self.say("ov3_pivot")
+        self.play(*[FadeOut(m) for m in [base, bars, labels, off, note, f_cost]])
         self.caption = None
         q = VGroup(
             T("Do we need to explain a black box at all?", 34, FG, weight=BOLD),

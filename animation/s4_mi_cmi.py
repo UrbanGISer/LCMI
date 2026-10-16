@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *  # noqa: E402,F403
 
 
-class S4MICMI(LCMIScene):
+class S4MICMI(OverviewScene):
     def construct(self):
         d = toy()
         N, S = d["N"], d["S"]
@@ -26,7 +26,7 @@ class S4MICMI(LCMIScene):
         self.play(FadeIn(inter))
         f_mi = F(r"I(X;Y) = H(Y) - H(Y\mid X)", "I(X;Y) = H(Y) − H(Y | X)", 36).next_to(venn, RIGHT, buff=0.9).shift(UP * 0.9)
         self.play(Write(f_mi))
-        self.say("MI: how much knowing X reduces uncertainty about Y")
+        self.say("ov4_mi")
 
         # --- MI sees any dependence; correlation does not ---------------------
         rng = np.random.default_rng(0)
@@ -51,7 +51,7 @@ class S4MICMI(LCMIScene):
         panels.scale_to_fit_width(min(panels.width, 6.2)).move_to([3.6, -0.9, 0])
         self.play(LaggedStart(*[FadeIn(p, shift=UP * 0.2) for p in panels], lag_ratio=0.3), run_time=1.8)
         self.play(Indicate(panels[1][1], color=AMBER))
-        self.say("No functional form assumed: U-shape has r ≈ 0 but high MI", color=AMBER, wait=1.6)
+        self.say("ov4_forms")
         self.play(FadeOut(panels))
 
         # --- CMI: condition on the other variables Z --------------------------
@@ -66,7 +66,7 @@ class S4MICMI(LCMIScene):
         self.play(ReplacementTransform(inter, cmi_region), FadeIn(shared))
         f_cmi = F(r"I(X;Y\mid Z) = H(Y\mid Z) - H(Y\mid X,Z)", "I(X;Y | Z) = H(Y | Z) − H(Y | X, Z)", 34).move_to(f_mi, aligned_edge=LEFT)
         self.play(TransformMatchingShapes(f_mi, f_cmi))
-        self.say("CMI: what X tells about Y beyond what Z already explains")
+        self.say("ov4_cmi")
         self.play(Indicate(cmi_region, color=AMBER, scale_factor=1.05))
         self.wait(0.8)
 
@@ -90,7 +90,7 @@ class S4MICMI(LCMIScene):
         self.play(FadeOut(venn_all), FadeIn(grid, lag_ratio=0.003), run_time=2.2)
         lab = T("local CMI of x₂ — the hotspot appears", 22, AMBER).next_to(grid, RIGHT, buff=0.4)
         self.play(FadeIn(lab))
-        self.say("One CMI per location → a map of where xⱼ matters", wait=1.2)
+        self.say("ov4_lcmi")
 
         # --- two challenges / two steps ----------------------------------------
         self.play(FadeOut(lab))
@@ -103,5 +103,5 @@ class S4MICMI(LCMIScene):
         if steps.get_right()[0] > 6.9:
             steps.scale_to_fit_width(6.9 - steps.get_left()[0])
         self.play(LaggedStart(*[FadeIn(s, shift=RIGHT * 0.2) for s in steps], lag_ratio=0.4), run_time=2.2)
-        self.say("rLCMI = two steps", wait=2.0)
+        self.say("ov4_steps")
         self.clear_all()

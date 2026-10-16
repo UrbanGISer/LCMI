@@ -1,0 +1,20 @@
+1
+00:00:03,800 --> 00:00:08,483
+Step one starts from a single location and its k nearest neighbours.
+
+2
+00:00:08,483 --> 00:00:15,783
+To condition on Z, we partial it out of both Y and X j inside the neighbourhood, and keep the residuals.
+
+3
+00:00:15,783 --> 00:00:28,183
+In real data there are many covariates, and neighbourhoods are small. With fewer rows than columns, Z transpose Z is singular: some of its eigenvalues are exactly zero.
+
+4
+00:00:28,183 --> 00:00:36,933
+A small ridge penalty on the slopes, never on the intercept, lifts every eigenvalue, so each local solve stays stable.
+
+5
+00:00:36,933 --> 00:00:48,983
+All neighbourhoods are solved together in one batched operation. Each location only touches its k neighbours, so the cost grows with n times k, without an n by n weight matrix.
+

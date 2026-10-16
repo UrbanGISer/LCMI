@@ -1,20 +1,20 @@
 1
-00:00:03,800 --> 00:00:11,900
+00:00:03,800 --> 00:00:12,083
 Take one location inside the hotspot. Its neighbourhood holds one hundred and twenty-two points, the bandwidth selected for X2.
 
 2
-00:00:11,900 --> 00:00:25,183
+00:00:12,083 --> 00:00:26,400
 First, remove the other covariates. Inside the neighbourhood, regress Y on Z, and X2 on Z, and keep the residuals. Conditioning on Z then becomes plain mutual information between the two residuals.
 
 3
-00:00:25,183 --> 00:00:39,683
+00:00:26,400 --> 00:00:41,767
 With many covariates and few neighbours, Z transpose Z becomes ill-conditioned, or even singular. A small ridge penalty, lambda equal to ten to the minus four, on the slopes only, keeps every local solve stable.
 
 4
-00:00:39,683 --> 00:00:53,783
+00:00:41,767 --> 00:00:55,867
 See the effect. Against raw Y, X2 is buried under the other variables: about zero point zero four nats. After partialling, the same neighbourhood gives about zero point one three, three times as much.
 
 5
-00:00:53,783 --> 00:01:07,883
+00:00:55,867 --> 00:01:09,433
 Every neighbourhood has the same size, so all ten thousand local regressions are solved together as one batched tensor operation, in chunks. The cost grows with n times the bandwidth, never with n squared.
 

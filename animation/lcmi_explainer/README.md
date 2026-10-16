@@ -17,12 +17,14 @@ cached in `data/case1_fit.npz`.
 
 ## Narration and subtitles
 
-- `script.py` holds the English narration, one entry per beat. Scenes wrap each beat in `with self.beat("key"):`,
-  so a beat always lasts at least as long as its text takes to read at 150 wpm: the video can be voiced over directly.
-- Every render writes `subs/<Scene>.srt` with the real beat timings. `build_full.py` merges them into one `.srt`
-  for the full video.
-- Subtitles are burned in by default. For a clean voice-over version render with `LCMI_SUBS=0`.
-- `python make_script.py` regenerates `script.md` (the readable script with timestamps).
+- `script.py` holds the English narration, one entry per beat. Scenes wrap each beat in `with self.beat("key"):`.
+- `../tts.py` voices every beat with Microsoft Edge neural TTS into `audio/<key>.mp3` and records the clip lengths in
+  `audio/durations.json`. During rendering each beat starts its clip, shows the subtitle, and lasts at least as long
+  as the clip, so voice, subtitles and animation stay in sync (the engine is `LCMIScene` in `../common.py`).
+- Every render writes `subs/<Scene>.srt` with the real beat timings. `../build_videos.py` joins cover + x1–x8 +
+  back cover into `../media/LCMI_explainer_1080p60.mp4` with a merged `.srt`.
+- Subtitles are burned in by default (`LCMI_SUBS=0` turns them off); `LCMI_AUDIO=0` renders silently.
+- `python make_script.py` regenerates `script.md` (the readable script with timestamps in the final video).
 
 ## Where the numbers come from
 
@@ -44,10 +46,10 @@ Activate the Manim environment first (`conda activate manim`), then from this fo
 manim -pql x7_stage2.py X7Stage2
 ```
 
-All scenes at 1080p60, then join them:
+All scenes of both videos at 1080p60, joined with covers and narration (from `animation/`):
 
-```bash
-python build_full.py 1080p60
+```powershell
+.\render_all.ps1 -Quality h
 ```
 
 To regenerate the cached fit (needs the full lcmi.py stack: scipy, pandas, scikit-learn, joblib, matplotlib):

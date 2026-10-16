@@ -27,28 +27,27 @@ def srt_starts(scene):
 
 
 def full_starts():
-    """Cue start times in the joined video (media/LCMI_explainer_*.srt from build_full.py), if present."""
+    """Narration text -> start time in the joined video (../media/LCMI_explainer_*.srt from build_videos.py)."""
     for q in ("1080p60", "720p30", "480p15"):
-        path = os.path.join(HERE, "media", f"LCMI_explainer_{q}.srt")
+        path = os.path.join(HERE, "..", "media", f"LCMI_explainer_{q}.srt")
         if os.path.exists(path):
-            return re.findall(r"(\d\d:\d\d:\d\d),\d+ -->", open(path, encoding="utf-8").read())
+            text = open(path, encoding="utf-8").read()
+            return {body.strip(): a for a, body in re.findall(r"\d+\n(\d\d:\d\d:\d\d),\d+ --> \S+\n(.*?)\n\n", text, re.S)}
     return None
 
 
 def main():
     out = ["# LCMI explainer — narration script", "",
            f"Read at about {WPM} words per minute; each beat in the video is at least that long.",
-           "Timestamps in [brackets] are positions in the joined video when it has been built (build_full.py), "
+           "Timestamps in [brackets] are positions in the joined video when it has been built (../build_videos.py), "
            "otherwise positions within each scene, or estimated durations.", ""]
     total = 0.0
     full = full_starts()
-    cursor = 0
     for scene, title in SCENES:
         keys = beats_in(SCENE_FILES[scene])
         starts = srt_starts(scene)
-        if full and cursor + len(keys) <= len(full):
-            starts = full[cursor:cursor + len(keys)]
-        cursor += len(keys)
+        if full and all(NARRATION[k] in full for k in keys):
+            starts = [full[NARRATION[k]] for k in keys]
         dur = sum(seconds(k) + 0.5 for k in keys)
         total += dur
         out += [f"## {title}  (`{scene}`, ≈ {dur:.0f} s of narration)", ""]

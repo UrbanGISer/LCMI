@@ -16,7 +16,7 @@ def converge(scene, sources, target, run_time=1.2):
     scene.play(FadeIn(target), *[FadeOut(c) for c in copies], run_time=0.6)
 
 
-class S7Reconstruction(LCMIScene):
+class S7Reconstruction(OverviewScene):
     def construct(self):
         d = toy()
         N, X, S, G, H, B = d["N"], d["X"], d["S"], d["G"], d["H"], d["B"]
@@ -41,7 +41,7 @@ class S7Reconstruction(LCMIScene):
         curve = axes.plot_line_graph(xg, yg, add_vertex_dots=False, line_color=AMBER, stroke_width=4)
         self.play(Create(axes), FadeIn(xl), FadeIn(yl))
         self.play(FadeIn(pts, lag_ratio=0.005), run_time=1.0)
-        self.say("Global partial residual of y on x₂ (other x removed), smoothed by LOWESS")
+        self.say("ov7_g")
         self.play(Create(curve), run_time=1.4)
         g_lbl = T("G₂(x): how x₂ acts (shape)", 24, AMBER).next_to(axes, DOWN, buff=0.2)
         self.play(FadeIn(g_lbl))
@@ -72,6 +72,7 @@ class S7Reconstruction(LCMIScene):
         self.play(FadeIn(g_note))
         self.wait(1.0)
 
+        self.say("ov7_h")
         # --- B. H = (S/S̄) ⊙ G --------------------------------------------------------
         self.play(FadeOut(VGroup(axes, xl, yl, pts, curve, g_lbl, g_note, *[VGroup(p[0], p[1]) for p in probes])))
         s_norm = S[:, j] / S[:, j].mean()
@@ -112,7 +113,7 @@ class S7Reconstruction(LCMIScene):
         eq_lo = T(f"{s_norm[lo]:.1f} × {G[lo, j]:+.2f} = {H[lo, j]:+.2f}", 24, CYAN)
         VGroup(eq_hi, eq_lo).arrange(RIGHT, buff=1.2).next_to(roles, DOWN, buff=0.35)
         self.play(FadeIn(eq_hi), FadeIn(eq_lo))
-        self.say("Same x-response, scaled up where CMI is high and switched off where it is ~0", wait=1.8)
+        self.say("ov7_onoff")
 
         # --- C. all variables, one global α ------------------------------------------
         self.play(FadeOut(VGroup(boxes, eq_hi, eq_lo, row[0], row[1], row[2], row[3], heads[:2], roles, f_h)), FadeOut(heads[2]))
@@ -141,7 +142,7 @@ class S7Reconstruction(LCMIScene):
             36,
         ).to_edge(UP, buff=0.4).shift(RIGHT * 1.5)
         self.play(Write(f_y))
-        self.say("α is one least-squares fit with p coefficients — it only aligns units")
+        self.say("ov7_alpha")
 
         yv = float(np.quantile(np.abs(y), 0.98))
         ycol = div_color(yv)
@@ -152,6 +153,7 @@ class S7Reconstruction(LCMIScene):
         self.play(FadeIn(lbl_hat))
         self.play(FadeIn(y_grid, lag_ratio=0.002), FadeIn(T("y (observed)", 22, MUTED).next_to(y_grid, UP, buff=0.15)))
         r2 = T(f"R² = {d['r2']:.2f}", 30, GOOD, weight=BOLD).next_to(VGroup(yhat_grid, y_grid), DOWN, buff=0.3)
+        self.say("ov7_fit")
         self.play(Write(r2))
         self.wait(1.6)
 
@@ -169,7 +171,7 @@ class S7Reconstruction(LCMIScene):
         ).next_to(f_w, DOWN, buff=0.3)
         self.play(Write(f_w))
         self.play(Write(f_b))
-        self.say("Optional: local coefficients by WLS on G, weighted by distance × CMI")
+        self.say("ov7_wls")
         bw = d["beta_wls"]
         cols = VGroup()
         for q in range(3):
@@ -197,6 +199,7 @@ class S7Reconstruction(LCMIScene):
         for t in summary[1:]:
             if t.width > config.frame_width - 1:
                 t.scale_to_fit_width(config.frame_width - 1)
+        self.say("ov7_summary")
         self.play(Write(summary[0]))
         self.play(LaggedStart(*[FadeIn(t, shift=UP * 0.15) for t in summary[1:]], lag_ratio=0.4), run_time=2.4)
         self.wait(3)

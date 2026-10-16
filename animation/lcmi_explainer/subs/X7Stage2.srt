@@ -1,24 +1,24 @@
 1
-00:00:03,800 --> 00:00:13,500
+00:00:03,800 --> 00:00:14,150
 Stage Two reconstructs the effect, starting with its shape. Take the global partial residual of y on X2, after removing the other covariates.
 
 2
-00:00:13,500 --> 00:00:30,400
+00:00:14,150 --> 00:00:29,067
 LOWESS smooths it. A window holding a quarter of the data slides along x; inside it, a tricube-weighted straight line is fitted, and its value at the centre is kept. The trace is G, the global response curve: here, a sine.
 
 3
-00:00:30,400 --> 00:00:46,100
+00:00:29,067 --> 00:00:44,117
 Next, the strength. Divide each CMI surface by its mean, and multiply by the shape. H equals S over S bar, times G: the shape, turned up where information is high, and down where it is near zero.
 
 4
-00:00:46,100 --> 00:00:58,200
+00:00:44,117 --> 00:00:56,217
 One global least-squares fit, with just three coefficients alpha, maps H onto y around the local mean. This baseline already reaches an R squared of zero point eight two.
 
 5
-00:00:58,900 --> 00:01:16,200
+00:00:56,917 --> 00:01:15,317
 For local coefficients, LOWESS is used again, now on raw-scale partial residuals, giving features in the units of y. At each location, a weighted least-squares fit uses these features, with weights equal to a Gaussian distance kernel times each neighbour's local CMI.
 
 6
-00:01:16,200 --> 00:01:34,300
+00:01:15,317 --> 00:01:32,967
 After a global scale correction and a CMI-weighted smoothing step, the coefficient surfaces match the truth, with correlations of zero point nine nine eight, zero point nine nine three, and zero point nine nine one. R squared rises to zero point nine five four.
 

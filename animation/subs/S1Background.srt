@@ -1,0 +1,24 @@
+1
+00:00:03,800 --> 00:00:11,683
+Many effects in geography are not the same everywhere. A global regression assumes one coefficient for the whole map.
+
+2
+00:00:11,683 --> 00:00:20,783
+In reality, the coefficient beta changes with location, u and v: the same covariate can matter more in one place than in another.
+
+3
+00:00:20,783 --> 00:00:26,483
+Here, a one-unit change in x is worth much less in the west than in the east.
+
+4
+00:00:26,483 --> 00:00:38,500
+And there are usually several such effects at once: a gradient, a hotspot, a north–south contrast. Each one can also act nonlinearly, through its own shape, f.
+
+5
+00:00:38,500 --> 00:00:46,700
+Real data sets, such as parcels, house sales, mobile traces or image pixels, contain millions of locations.
+
+6
+00:00:46,700 --> 00:00:55,683
+So the question is how to detect and map these effects: nonlinear, interpretable, and fast enough for a million observations or more.
+

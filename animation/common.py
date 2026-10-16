@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import os
 import shutil
+from contextlib import contextmanager
 from functools import lru_cache
 
 import numpy as np
@@ -110,10 +111,124 @@ def grid_frame(grid: CellGrid, color=MUTED) -> Rectangle:
 
 
 # ----------------------------------------------------------------------------
+# Narration: subtitles + TTS audio, timed per line
+# ----------------------------------------------------------------------------
+HERE_COMMON = os.path.dirname(os.path.abspath(__file__))
+WPM = 150
+SUBS_ON = os.environ.get("LCMI_SUBS", "1") != "0"
+AUDIO_ON = os.environ.get("LCMI_AUDIO", "1") != "0"
+
+
+def display_text(entry) -> str:
+    """Narration entries are either a string or (display text, spoken text)."""
+    return entry[0] if isinstance(entry, tuple) else entry
+
+
+@lru_cache(maxsize=None)
+def audio_durations(audio_dir: str) -> dict:
+    import json
+
+    path = os.path.join(audio_dir, "durations.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _srt_time(t: float) -> str:
+    ms = int(round(t * 1000))
+    h, ms = divmod(ms, 3_600_000)
+    m, ms = divmod(ms, 60_000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+# ----------------------------------------------------------------------------
 # Scene base class
 # ----------------------------------------------------------------------------
 class LCMIScene(Scene):
+    """
+    Base scene. Subclasses set `narration` (key → text) and `audio_dir` (folder with <key>.mp3 and
+    durations.json from tts.py). Then:
+
+      * `with self.beat(key):`  — the animations inside last at least as long as the line;
+      * `self.say(key)`         — starts a line; the next line (or clear_all) waits for it to finish.
+
+    Each line is shown as a subtitle, its audio clip starts at the same moment, and the timings are
+    written to subs/<Scene>.srt next to the scene file.
+    """
+
     caption: Mobject | None = None
+    narration: dict = {}
+    audio_dir: str | None = None
+    subs_dir: str = os.path.join(HERE_COMMON, "subs")
+    line_pad: float = 0.45
+
+    def setup(self):
+        self._subs: list[tuple[float, float, str]] = []
+        self._sub_mob = None
+        self._pending = None  # (t0, needed seconds, text)
+
+    # --- narration ---------------------------------------------------------------
+    def line_seconds(self, key: str) -> float:
+        dur = audio_durations(self.audio_dir).get(key) if self.audio_dir else None
+        if dur is not None and AUDIO_ON:
+            return float(dur)
+        return len(display_text(self.narration[key]).split()) / WPM * 60.0
+
+    def _subtitle(self, text: str):
+        import textwrap
+
+        lines = textwrap.wrap(text, 96)
+        group = VGroup(*[T(line, 19, "#CFCFCF") for line in lines]).arrange(DOWN, buff=0.07)
+        group.to_edge(DOWN, buff=0.18)
+        bg = BackgroundRectangle(group, color="#000000", fill_opacity=0.75, buff=0.08)
+        return VGroup(bg, group)
+
+    def end_subtitles(self):
+        if self._sub_mob is not None:
+            self.remove_foreground_mobject(self._sub_mob)
+            self.remove(self._sub_mob)
+            self._sub_mob = None
+            self.caption = None
+
+    def start_line(self, key: str, subtitle: bool = True):
+        self.finish_line()
+        text = display_text(self.narration[key])
+        t0 = self.time
+        self.end_subtitles()
+        if SUBS_ON and subtitle:
+            self._sub_mob = self._subtitle(text)
+            self.add_foreground_mobject(self._sub_mob)
+            self.caption = self._sub_mob
+        clip = os.path.join(self.audio_dir, f"{key}.mp3") if self.audio_dir else None
+        if AUDIO_ON and clip and os.path.exists(clip):
+            self.add_sound(clip)
+        self._pending = (t0, self.line_seconds(key) + self.line_pad, text)
+
+    def finish_line(self):
+        if self._pending is None:
+            return
+        t0, need, text = self._pending
+        self._pending = None
+        spent = self.time - t0
+        if spent < need:
+            self.wait(need - spent)
+        self._subs.append((t0, self.time, text))
+
+    @contextmanager
+    def beat(self, key: str, subtitle: bool = True):
+        self.start_line(key, subtitle)
+        yield
+        self.finish_line()
+
+    def tear_down(self):
+        if not self._subs:
+            return
+        os.makedirs(self.subs_dir, exist_ok=True)
+        with open(os.path.join(self.subs_dir, f"{type(self).__name__}.srt"), "w", encoding="utf-8") as f:
+            for i, (a, b, text) in enumerate(self._subs, 1):
+                f.write(f"{i}\n{_srt_time(a)} --> {_srt_time(b)}\n{text}\n\n")
 
     def title_card(self, num: str, title: str, subtitle: str | None = None):
         tag = T(num, 26, AMBER)
@@ -137,6 +252,9 @@ class LCMIScene(Scene):
         return h
 
     def say(self, text: str, color=FG, run_time: float = 0.6, wait: float = 1.0):
+        if text in self.narration:  # narrated line: subtitle + audio, timed by start/finish_line
+            self.start_line(text)
+            return
         new = T(text, 26, color).to_edge(DOWN, buff=0.35)
         if new.width > config.frame_width - 1:
             new.scale_to_fit_width(config.frame_width - 1)
@@ -149,6 +267,8 @@ class LCMIScene(Scene):
             self.wait(wait)
 
     def clear_all(self, run_time: float = 0.7):
+        self.finish_line()
+        self.end_subtitles()
         if self.mobjects:
             self.play(*[FadeOut(m) for m in self.mobjects], run_time=run_time)
         self.caption = None
@@ -299,3 +419,15 @@ def as_map(vec: np.ndarray, N: int) -> np.ndarray:
 
 # focal location used in scenes 2, 5, 6 (inside the β2 hotspot)
 FOCAL_RC = (8, 8)
+
+
+# ----------------------------------------------------------------------------
+# The rLCMI overview (s1–s7): narration from overview_script.py, clips from audio/overview/
+# ----------------------------------------------------------------------------
+from overview_script import NARRATION as _OVERVIEW_NARRATION  # noqa: E402
+
+
+class OverviewScene(LCMIScene):
+    narration = _OVERVIEW_NARRATION
+    audio_dir = os.path.join(HERE_COMMON, "audio", "overview")
+    subs_dir = os.path.join(HERE_COMMON, "subs")

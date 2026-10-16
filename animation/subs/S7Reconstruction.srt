@@ -1,0 +1,28 @@
+1
+00:00:05,800 --> 00:00:16,400
+Step two reconstructs the effect. The global partial residual of y on X two is smoothed by LOWESS, giving the shape, G.
+
+2
+00:00:16,400 --> 00:00:27,900
+Multiplying the normalised CMI surface by this shape gives H: the same response, scaled by local strength.
+
+3
+00:00:27,900 --> 00:00:34,300
+It is turned up where information is high, and switched off where it is close to zero.
+
+4
+00:00:34,300 --> 00:00:42,083
+A single least-squares fit, with one coefficient alpha per variable, aligns the units and produces the prediction.
+
+5
+00:00:42,083 --> 00:00:48,650
+Compared with the observed y, this simple reconstruction already explains most of the variation.
+
+6
+00:00:53,350 --> 00:01:04,500
+Optionally, local coefficients come from weighted least squares on G, with weights equal to distance times local CMI. They track the true coefficient surfaces closely.
+
+7
+00:01:05,200 --> 00:01:19,250
+That is rLCMI: ridge residuals and KSG for local information, then shape and strength for interpretable effects. Every step touches only k neighbours per location, so it scales to millions.
+
