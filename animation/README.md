@@ -1,6 +1,13 @@
 # rLCMI 讲解动画（Manim）
 
 黑底、方块矩阵风格的 7 幕矢量动画，介绍 rLCMI 如何在百万级数据上刻画空间变异效应。
+另有一套带英文旁白的 LCMI 专题讲解，在 [`lcmi_explainer/`](lcmi_explainer/README.md)。
+
+## 播放页面
+
+双击 `index.html` 即可在浏览器里播放两个视频：上方切换视频，右侧是可点击的章节；讲解视频还有同步高亮的英文旁白稿。
+视频文件在 `media/` 下，不进 git，需要先渲染（见下文和 `lcmi_explainer/README.md`）。
+重新渲染后运行 `python make_page.py`（需要 ffprobe，manim 环境自带），更新章节时间和旁白。
 
 | 文件 | 场景类 | 内容 |
 |---|---|---|

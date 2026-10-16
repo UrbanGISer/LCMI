@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCMI Animations</title>
+<style>
+  :root {
+    --bg: #000000; --panel: #0d0d0f; --line: #222226; --fg: #e8e8e8; --muted: #8a8a8a;
+    --accent: #f5b83d; --accent-soft: rgba(245, 184, 61, 0.12); --cyan: #3cc8e0;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 15px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  header { max-width: 1280px; margin: 0 auto; padding: 28px 24px 8px; }
+  h1 { margin: 0; font-size: 26px; font-weight: 650; letter-spacing: .2px; }
+  h1 span { color: var(--accent); }
+  .lede { color: var(--muted); margin: 4px 0 0; }
+  nav { max-width: 1280px; margin: 18px auto 0; padding: 0 24px; display: flex; gap: 8px; flex-wrap: wrap; }
+  nav button { background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 8px;
+               padding: 10px 16px; font: inherit; cursor: pointer; text-align: left; }
+  nav button small { display: block; color: var(--muted); font-size: 12px; }
+  nav button[aria-selected="true"] { border-color: var(--accent); background: var(--accent-soft); }
+  nav button:focus-visible, .list button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  main { max-width: 1280px; margin: 16px auto 40px; padding: 0 24px;
+         display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
+  .stage { min-width: 0; }
+  video { width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); border-radius: 10px; display: block; }
+  .meta { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; color: var(--muted); font-size: 13px; flex-wrap: wrap; }
+  .meta strong { color: var(--fg); font-weight: 600; }
+  .missing { display: none; margin-top: 12px; padding: 12px 14px; border: 1px solid #5a2a2a; border-radius: 8px; color: #ffb4b4; background: #1a0d0d; font-size: 13px; }
+  aside { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+          display: flex; flex-direction: column; max-height: calc(100vh - 150px); position: sticky; top: 16px; }
+  aside h2 { margin: 0; padding: 12px 14px 8px; font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); font-weight: 600; }
+  .list { overflow-y: auto; padding: 0 6px 8px; }
+  .list button { display: grid; grid-template-columns: 46px 1fr; gap: 8px; width: 100%; text-align: left;
+                 background: none; border: 0; border-left: 2px solid transparent; color: var(--fg);
+                 padding: 7px 8px; font: inherit; font-size: 14px; cursor: pointer; border-radius: 0 6px 6px 0; }
+  .list button:hover { background: #16161a; }
+  .list button time { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 2px; }
+  .list button.active { border-left-color: var(--accent); background: var(--accent-soft); }
+  .list button.active time { color: var(--accent); }
+  #cues button { font-size: 13px; color: #bdbdbd; }
+  #cues button.active { color: var(--fg); }
+  .divider { border-top: 1px solid var(--line); }
+  #chapters { flex: none; }
+  #cue-panel { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+  #cue-panel #cues { flex: 1 1 auto; min-height: 0; }
+  #cue-panel[hidden] { display: none; }
+  footer { max-width: 1280px; margin: 0 auto 28px; padding: 0 24px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 900px) {
+    main { grid-template-columns: 1fr; }
+    aside { position: static; max-height: none; }
+    #cues { max-height: 50vh; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>LCMI</span> animations</h1>
+  <p class="lede">Two Manim videos rendered from this repository. Click a chapter or a line of narration to jump there.</p>
+</header>
+<nav role="tablist" id="tabs"></nav>
+<main>
+  <section class="stage">
+    <video id="player" controls preload="metadata" playsinline></video>
+    <div class="meta"><span id="now"><strong></strong></span><span id="desc"></span></div>
+    <div class="missing" id="missing">This video file was not found next to the page. Render it first (see README.md), then reload.</div>
+  </section>
+  <aside>
+    <h2>Chapters</h2>
+    <div class="list" id="chapters"></div>
+    <div id="cue-panel">
+      <div class="divider"></div>
+      <h2>Narration</h2>
+      <div class="list" id="cues"></div>
+    </div>
+  </aside>
+</main>
+<footer>Files: <code>media/rLCMI_full_1080p60.mp4</code> · <code>lcmi_explainer/media/LCMI_explainer_1080p60.mp4</code> — regenerate this page with <code>python make_page.py</code>.</footer>
+<script>
+const DATA = [{"id": "overview", "title": "rLCMI overview", "subtitle": "From spatially varying effects to the two LCMI stages · 7 scenes, no narration", "src": "media/rLCMI_full_1080p60.mp4", "chapters": [{"start": 0.0, "title": "Spatially varying effects"}, {"start": 36.7, "title": "GWR / MGWR"}, {"start": 68.8, "title": "GeoShapley / XGeoML"}, {"start": 107.55, "title": "MI → CMI → LCMI"}, {"start": 145.65, "title": "Step 1a · Ridge residuals"}, {"start": 187.8, "title": "Step 1b · KSG estimator"}, {"start": 239.6, "title": "Step 2 · Reconstruction"}], "cues": [], "length": 304.2}, {"id": "explainer", "title": "LCMI explainer", "subtitle": "Real Case-1 fit, search rules, both stages, accuracy and 10⁶ scaling · 8 scenes, English narration", "src": "lcmi_explainer/media/LCMI_explainer_1080p60.mp4", "chapters": [{"start": 0.0, "title": "The benchmark"}, {"start": 53.383, "title": "MI → CMI → LCMI"}, {"start": 119.383, "title": "Ridge partialling"}, {"start": 187.967, "title": "The KSG estimator"}, {"start": 246.95, "title": "Choosing k and bw"}, {"start": 311.533, "title": "Stage 1 · Local CMI surfaces"}, {"start": 353.1, "title": "Stage 2 · Reconstruction"}, {"start": 448.1, "title": "Accuracy and scale"}], "cues": [{"start": 0.0, "end": 10.5, "text": "This video walks through Local Conditional Mutual Information, or LCMI: an information-theoretic way to map spatially varying effects, built to scale to millions of observations."}, {"start": 11.5, "end": 21.983, "text": "We use one synthetic benchmark throughout: ten thousand locations on a one-hundred by one-hundred grid, with three covariates drawn independently from a standard normal distribution."}, {"start": 21.983, "end": 33.283, "text": "Each covariate acts on y with a strength that varies over space: a smooth gradient for X1, a central hotspot for X2, and a checkerboard for X3."}, {"start": 33.283, "end": 45.383, "text": "And each acts through a different shape: linear for X1, a sine wave for X2, and a parabola for X3, plus noise with a standard deviation of one half."}, {"start": 45.383, "end": 52.683, "text": "The question is: where, and how strongly, does each variable matter, without assuming the shape in advance?"}, {"start": 57.183, "end": 69.683, "text": "Start with mutual information. Picture the uncertainty in Y and in X as two circles. Their overlap, the mutual information, is how much knowing X reduces our uncertainty about Y."}, {"start": 69.683, "end": 81.783, "text": "It is zero only when the two are independent, and it assumes no functional form. Here, the parabola has almost no correlation with y, yet clearly positive mutual information."}, {"start": 82.783, "end": 93.283, "text": "But covariates overlap. To isolate one variable, we condition on all the others, called Z. Conditional mutual information keeps only what X adds beyond Z."}, {"start": 93.283, "end": 106.183, "text": "LCMI makes this local. For every location i, we take its nearest neighbours, and estimate the conditional mutual information of X j and Y, given the other covariates, inside that neighbourhood."}, {"start": 106.183, "end": 118.683, "text": "Repeated at every location, this gives one map per variable: a surface of local dependence. Estimating it reliably from small neighbourhoods takes two ingredients: ridge partialling, and the KSG estimator."}, {"start": 123.183, "end": 131.283, "text": "Take one location inside the hotspot. Its neighbourhood holds one hundred and twenty-two points, the bandwidth selected for X2."}, {"start": 131.283, "end": 144.566, "text": "First, remove the other covariates. Inside the neighbourhood, regress Y on Z, and X2 on Z, and keep the residuals. Conditioning on Z then becomes plain mutual information between the two residuals."}, {"start": 144.566, "end": 159.066, "text": "With many covariates and few neighbours, Z transpose Z becomes ill-conditioned, or even singular. A small ridge penalty, lambda equal to ten to the minus four, on the slopes only, keeps every local solve stable."}, {"start": 159.066, "end": 173.166, "text": "See the effect. Against raw Y, X2 is buried under the other variables: about zero point zero four nats. After partialling, the same neighbourhood gives about zero point one three, three times as much."}, {"start": 173.166, "end": 187.266, "text": "Every neighbourhood has the same size, so all ten thousand local regressions are solved together as one batched tensor operation, in chunks. The cost grows with n times the bandwidth, never with n squared."}, {"start": 191.767, "end": 205.05, "text": "Now we need the mutual information between two continuous residuals, from about one hundred and twenty points. Histograms and kernel densities are unreliable at this size, so KSG uses nearest-neighbour distances instead."}, {"start": 205.05, "end": 217.55, "text": "For each point, find its k-th nearest neighbour in the joint space, using the maximum norm. Here k is ten. That distance, epsilon, defines a small square around the point."}, {"start": 217.55, "end": 225.65, "text": "Then count the points that lie within epsilon along X alone, n x, and along Y alone, n y."}, {"start": 225.65, "end": 238.15, "text": "When X and Y are dependent, joint neighbours are close while the marginal strips stay comparatively crowded. The estimator compares these counts through the digamma function, averaged over all points."}, {"start": 238.15, "end": 246.25, "text": "For this neighbourhood, the estimate is the number shown, in nats. It becomes one cell of the X2 surface."}, {"start": 250.75, "end": 258.85, "text": "Two hyperparameters remain: k for KSG, and the bandwidth. Both are chosen from the data, separately for each variable."}, {"start": 258.85, "end": 274.133, "text": "For k, we compute the global KSG mutual information between the ridge residuals for k from four to twelve, and keep the k with the largest value: twelve for X1, ten for X2, and twelve for X3."}, {"start": 274.133, "end": 284.633, "text": "For the bandwidth, we draw one hundred and twenty random probe locations, and for each candidate bandwidth, estimate the local mutual information at every probe."}, {"start": 284.633, "end": 297.533, "text": "The score rewards dependence that is strong and stable: the mean across probes, minus zero point one five times their standard deviation. Small neighbourhoods are noisy; large ones blur the pattern."}, {"start": 297.533, "end": 310.833, "text": "A coarse grid finds the best region, then four rounds of golden-section search refine it. The selected bandwidths are one hundred and twenty-two, one hundred and twenty-two, and one hundred and fifteen."}, {"start": 315.333, "end": 325.016, "text": "That completes Stage One. Ridge partialling and KSG, applied at all ten thousand locations, take only seconds and produce three local CMI surfaces."}, {"start": 325.016, "end": 338.3, "text": "Against the true coefficients, the gradient, the hotspot and the checkerboard all emerge, with correlations of zero point seven one five, zero point eight one eight, and zero point six zero nine."}, {"start": 338.3, "end": 352.4, "text": "These surfaces are measured in nats of information, not in units of y. They tell us where each variable matters, but not yet how it acts, or by how much. That is Stage Two."}, {"start": 356.9, "end": 366.6, "text": "Stage Two reconstructs the effect, starting with its shape. Take the global partial residual of y on X2, after removing the other covariates."}, {"start": 366.6, "end": 383.5, "text": "LOWESS smooths it. A window holding a quarter of the data slides along x; inside it, a tricube-weighted straight line is fitted, and its value at the centre is kept. The trace is G, the global response curve: here, a sine."}, {"start": 383.5, "end": 399.2, "text": "Next, the strength. Divide each CMI surface by its mean, and multiply by the shape. H equals S over S bar, times G: the shape, turned up where information is high, and down where it is near zero."}, {"start": 399.2, "end": 411.3, "text": "One global least-squares fit, with just three coefficients alpha, maps H onto y around the local mean. This baseline already reaches an R squared of zero point eight two."}, {"start": 412.0, "end": 429.3, "text": "For local coefficients, LOWESS is used again, now on raw-scale partial residuals, giving features in the units of y. At each location, a weighted least-squares fit uses these features, with weights equal to a Gaussian distance kernel times each neighbour's local CMI."}, {"start": 429.3, "end": 447.4, "text": "After a global scale correction and a CMI-weighted smoothing step, the coefficient surfaces match the truth, with correlations of zero point nine nine eight, zero point nine nine three, and zero point nine nine one. R squared rises to zero point nine five four."}, {"start": 451.9, "end": 461.983, "text": "How does this compare? On the same ten thousand points, GWR and MGWR recover the linear gradient, but miss the nonlinear hotspot and checkerboard."}, {"start": 461.983, "end": 472.467, "text": "GeoShapley, explaining a gradient-boosting model, predicts well, but its coefficient surfaces recover only X1. LCMI recovers all three, with correlations above zero point nine nine."}, {"start": 472.467, "end": 480.567, "text": "And it is fast. LCMI fits in nine seconds. GWR takes thirty-one, GeoShapley seventy-seven, and MGWR nearly eight hundred."}, {"start": 480.567, "end": 491.867, "text": "Now scale up. On a single core, LCMI's run time grows almost linearly: from four seconds at four hundred points, to about twenty-one minutes at one million."}, {"start": 491.867, "end": 502.767, "text": "Extrapolating the others from ten thousand points, GeoShapley would need a couple of hours, GWR several days, and MGWR about three months, at one million observations."}, {"start": 502.767, "end": 510.067, "text": "LCMI: local information, measured where it matters, and reconstructed into interpretable effects, at the scale of millions."}], "length": 512.267}];
+const player = document.getElementById("player");
+const tabs = document.getElementById("tabs");
+const chapterList = document.getElementById("chapters");
+const cueList = document.getElementById("cues");
+const cuePanel = document.getElementById("cue-panel");
+const missing = document.getElementById("missing");
+let current = null, chapterBtns = [], cueBtns = [], lastChapter = -1, lastCue = -1;
+
+const fmt = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+
+function row(start, label, onClick) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.innerHTML = "<time>" + fmt(start) + "</time><span></span>";
+  b.lastChild.textContent = label;
+  b.addEventListener("click", onClick);
+  return b;
+}
+
+function seek(t) { player.currentTime = t + 0.01; player.play().catch(() => {}); }
+
+function select(id, autoplay) {
+  const v = DATA.find(d => d.id === id) || DATA[0];
+  current = v; lastChapter = lastCue = -1;
+  [...tabs.children].forEach(b => b.setAttribute("aria-selected", String(b.dataset.id === v.id)));
+  missing.style.display = "none";
+  player.src = v.src;
+  document.querySelector("#now strong").textContent = v.title;
+  document.getElementById("desc").textContent = fmt(v.length) + " · 1080p60";
+  chapterList.replaceChildren(...(chapterBtns = v.chapters.map((c, i) => row(c.start, (i + 1) + ". " + c.title, () => seek(c.start)))));
+  cueList.replaceChildren(...(cueBtns = v.cues.map(c => row(c.start, c.text, () => seek(c.start)))));
+  cuePanel.hidden = v.cues.length === 0;
+  try { localStorage.setItem("lcmi-tab", v.id); } catch (e) {}
+  if (autoplay) player.play().catch(() => {});
+}
+
+function lastIndexAtOrBefore(items, t) {
+  let k = -1;
+  for (let i = 0; i < items.length; i++) { if (items[i].start <= t + 0.05) k = i; else break; }
+  return k;
+}
+
+player.addEventListener("timeupdate", () => {
+  if (!current) return;
+  const t = player.currentTime;
+  const ci = lastIndexAtOrBefore(current.chapters, t);
+  if (ci !== lastChapter) {
+    chapterBtns.forEach((b, i) => b.classList.toggle("active", i === ci));
+    lastChapter = ci;
+  }
+  if (current.cues.length) {
+    const qi = lastIndexAtOrBefore(current.cues, t);
+    if (qi !== lastCue) {
+      cueBtns.forEach((b, i) => b.classList.toggle("active", i === qi));
+      if (qi >= 0) {  // scroll only the narration box, never the page
+        const b = cueBtns[qi], box = cueList;
+        const top = b.offsetTop - box.offsetTop;
+        if (top < box.scrollTop || top + b.offsetHeight > box.scrollTop + box.clientHeight)
+          box.scrollTo({ top: Math.max(0, top - box.clientHeight / 3), behavior: "smooth" });
+      }
+      lastCue = qi;
+    }
+  }
+});
+player.addEventListener("error", () => { missing.style.display = "block"; });
+
+DATA.forEach(v => {
+  const b = document.createElement("button");
+  b.type = "button"; b.setAttribute("role", "tab"); b.dataset.id = v.id;
+  b.innerHTML = "<span></span><small></small>";
+  b.firstChild.textContent = v.title;
+  b.lastChild.textContent = v.subtitle;
+  b.addEventListener("click", () => select(v.id, false));
+  tabs.appendChild(b);
+});
+let saved = null;
+try { saved = localStorage.getItem("lcmi-tab"); } catch (e) {}
+select(location.hash.slice(1) || saved || DATA[0].id, false);
+</script>
+</body>
+</html>
