@@ -1,8 +1,8 @@
 """
-precompute.py — run the real LCMI (lcmi.py) on the Case-1 synthetic data and cache
+precompute.py — run the real LCMI (../../lcmi-ijgis/lcmi.py) on the Case-1 synthetic data and cache
 everything the explainer scenes need in data/case1_fit.npz.
 
-Same data-generating process and seed as `lcmi_case1_synthetic_comparison _10K.ipynb`:
+Same data-generating process and seed as `lcmi-ijgis/lcmi_case1_synthetic_comparison _10K.ipynb`:
 100 × 100 grid (n = 10 000),
     y = β1(u,v)·X1 + β2(u,v)·sin(πX2) + β3(u,v)·X3² + ε,   ε ~ N(0, 0.5²)
 
@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..", "..")))
+sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..", "..", "lcmi-ijgis")))
 from lcmi import CMI  # noqa: E402
 
 SEED = 42

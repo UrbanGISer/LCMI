@@ -153,7 +153,7 @@ FOCAL = (44, 57)
 # ----------------------------------------------------------------------------
 # Benchmark numbers (scene 8)
 # ----------------------------------------------------------------------------
-# results/lcmi_case1_comparison_table.csv — Case 1, n = 10 000
+# lcmi-ijgis/results/lcmi_case1_comparison_table.csv — Case 1, n = 10 000
 BENCH = {
     "models": ["LCMI", "GeoShapley", "GWR", "MGWR"],
     "r2": [0.954, 0.944, 0.655, 0.721],
@@ -165,7 +165,7 @@ BENCH = {
     ],
     "time_10k": [9.149, 77.457, 30.974, 795.634],
 }
-# LCMI_Google_Colab_Loop_1M.ipynb — single core (n_jobs=1), total time incl. local β
+# lcmi-ijgis/LCMI_Google_Colab_Loop_1M.ipynb — single core (n_jobs=1), total time incl. local β
 SCALING = {
     "n": [400, 2_500, 10_000, 40_000, 250_000, 1_000_000],
     "seconds": [4.00, 5.62, 13.28, 54.77, 296.39, 1287.18],

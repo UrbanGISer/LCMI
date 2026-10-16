@@ -7,7 +7,7 @@ so the rendered video can be voiced over directly. Every render also writes an
 .srt subtitle file with the real timings (see xcommon.LCMIExplainer).
 
 Numbers quoted here come from data/case1_fit.npz (precompute.py, the real lcmi.py
-fit), results/lcmi_case1_comparison_table.csv and LCMI_Google_Colab_Loop_1M.ipynb.
+fit), lcmi-ijgis/results/lcmi_case1_comparison_table.csv and lcmi-ijgis/LCMI_Google_Colab_Loop_1M.ipynb.
 Extrapolated run times are labelled as such on screen.
 
 Run `python make_script.py` to regenerate script.md from this file.

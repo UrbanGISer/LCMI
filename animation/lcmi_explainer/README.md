@@ -1,7 +1,7 @@
 # LCMI explainer (Manim, with English narration)
 
 An 8-scene, ~8-minute explainer devoted to LCMI itself. Every map, curve and number on screen comes
-from the **real `lcmi.py` fit on the Case-1 synthetic data** (100 × 100 grid, n = 10 000, seed 42),
+from the **real `lcmi-ijgis/lcmi.py` fit on the Case-1 synthetic data** (100 × 100 grid, n = 10 000, seed 42),
 cached in `data/case1_fit.npz`.
 
 | Scene | File | Content |
@@ -29,8 +29,8 @@ cached in `data/case1_fit.npz`.
 | On screen | Source |
 |---|---|
 | S, G, H, α, β̂_WLS, k / bw search tables, R² | `data/case1_fit.npz` ← `precompute.py` (runs `lcmi.CMI.fit()` on Case 1) |
-| r and R² for GeoShapley / GWR / MGWR, times at n = 10⁴ | `results/lcmi_case1_comparison_table.csv` |
-| LCMI times for n = 400 … 10⁶ | `LCMI_Google_Colab_Loop_1M.ipynb` (Colab, `n_jobs=1`) |
+| r and R² for GeoShapley / GWR / MGWR, times at n = 10⁴ | `lcmi-ijgis/results/lcmi_case1_comparison_table.csv` |
+| LCMI times for n = 400 … 10⁶ | `lcmi-ijgis/LCMI_Google_Colab_Loop_1M.ipynb` (Colab, `n_jobs=1`) |
 | Competitors at 10⁶ | **extrapolated** from 10⁴ (GWR, MGWR ∝ n²; GeoShapley ∝ n) and labelled so on screen |
 
 All benchmark constants live in `BENCH`, `SCALING` and `EXTRAP_1M` in `xcommon.py`; replace them if the
