@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:10,500
+This video walks through Local Conditional Mutual Information, or LCMI: an information-theoretic way to map spatially varying effects, built to scale to millions of observations.
+
+2
+00:00:11,500 --> 00:00:21,983
+We use one synthetic benchmark throughout: ten thousand locations on a one-hundred by one-hundred grid, with three covariates drawn independently from a standard normal distribution.
+
+3
+00:00:21,983 --> 00:00:33,283
+Each covariate acts on y with a strength that varies over space: a smooth gradient for X1, a central hotspot for X2, and a checkerboard for X3.
+
+4
+00:00:33,283 --> 00:00:45,383
+And each acts through a different shape: linear for X1, a sine wave for X2, and a parabola for X3, plus noise with a standard deviation of one half.
+
+5
+00:00:45,383 --> 00:00:52,683
+The question is: where, and how strongly, does each variable matter, without assuming the shape in advance?
+

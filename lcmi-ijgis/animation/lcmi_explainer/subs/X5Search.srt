@@ -1,0 +1,20 @@
+1
+00:00:03,800 --> 00:00:11,900
+Two hyperparameters remain: k for KSG, and the bandwidth. Both are chosen from the data, separately for each variable.
+
+2
+00:00:11,900 --> 00:00:27,183
+For k, we compute the global KSG mutual information between the ridge residuals for k from four to twelve, and keep the k with the largest value: twelve for X1, ten for X2, and twelve for X3.
+
+3
+00:00:27,183 --> 00:00:37,683
+For the bandwidth, we draw one hundred and twenty random probe locations, and for each candidate bandwidth, estimate the local mutual information at every probe.
+
+4
+00:00:37,683 --> 00:00:50,583
+The score rewards dependence that is strong and stable: the mean across probes, minus zero point one five times their standard deviation. Small neighbourhoods are noisy; large ones blur the pattern.
+
+5
+00:00:50,583 --> 00:01:03,883
+A coarse grid finds the best region, then four rounds of golden-section search refine it. The selected bandwidths are one hundred and twenty-two, one hundred and twenty-two, and one hundred and fifteen.
+

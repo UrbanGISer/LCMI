@@ -1,0 +1,20 @@
+1
+00:00:03,800 --> 00:00:17,083
+Now we need the mutual information between two continuous residuals, from about one hundred and twenty points. Histograms and kernel densities are unreliable at this size, so KSG uses nearest-neighbour distances instead.
+
+2
+00:00:17,083 --> 00:00:29,583
+For each point, find its k-th nearest neighbour in the joint space, using the maximum norm. Here k is ten. That distance, epsilon, defines a small square around the point.
+
+3
+00:00:29,583 --> 00:00:37,683
+Then count the points that lie within epsilon along X alone, n x, and along Y alone, n y.
+
+4
+00:00:37,683 --> 00:00:50,183
+When X and Y are dependent, joint neighbours are close while the marginal strips stay comparatively crowded. The estimator compares these counts through the digamma function, averaged over all points.
+
+5
+00:00:50,183 --> 00:00:58,283
+For this neighbourhood, the estimate is the number shown, in nats. It becomes one cell of the X2 surface.
+

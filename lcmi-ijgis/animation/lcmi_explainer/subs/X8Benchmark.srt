@@ -1,0 +1,24 @@
+1
+00:00:03,800 --> 00:00:13,883
+How does this compare? On the same ten thousand points, GWR and MGWR recover the linear gradient, but miss the nonlinear hotspot and checkerboard.
+
+2
+00:00:13,883 --> 00:00:24,367
+GeoShapley, explaining a gradient-boosting model, predicts well, but its coefficient surfaces recover only X1. LCMI recovers all three, with correlations above zero point nine nine.
+
+3
+00:00:24,367 --> 00:00:32,467
+And it is fast. LCMI fits in nine seconds. GWR takes thirty-one, GeoShapley seventy-seven, and MGWR nearly eight hundred.
+
+4
+00:00:32,467 --> 00:00:43,767
+Now scale up. On a single core, LCMI's run time grows almost linearly: from four seconds at four hundred points, to about twenty-one minutes at one million.
+
+5
+00:00:43,767 --> 00:00:54,667
+Extrapolating the others from ten thousand points, GeoShapley would need a couple of hours, GWR several days, and MGWR about three months, at one million observations.
+
+6
+00:00:54,667 --> 00:01:01,967
+LCMI: local information, measured where it matters, and reconstructed into interpretable effects, at the scale of millions.
+
