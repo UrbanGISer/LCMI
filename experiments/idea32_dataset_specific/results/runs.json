@@ -1,0 +1,1258 @@
+[
+  {
+    "seed": 0,
+    "mean_degree": 21.614583333333332,
+    "purity_1hop": 0.8361911863598802,
+    "settings": {
+      "piecewise": {
+        "hop": 2,
+        "lap_steps": 0,
+        "local_mse": 0.8747655061493328,
+        "local_slope_rmse": 0.7015470432612043,
+        "laplacian_mse": 0.8747655061493328,
+        "laplacian_slope_rmse": 0.7015470432612043,
+        "global_mse": 1.1428958896089256,
+        "generic": {
+          "mse": 0.6095906504705956,
+          "slope_rmse": 0.41424503093786164,
+          "tuned_mse": 0.6493451894096584,
+          "tuned_slope_rmse": 0.5031501319877452,
+          "shrink": 0.5,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.6184261239536215,
+            "slope_rmse": 0.4205443349902469,
+            "tuned_mse": 0.6575666981424286,
+            "tuned_slope_rmse": 0.5101377415972354,
+            "shrink": 0.5,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4205443349902469
+          },
+          "ds_class": {
+            "mse": 0.6040516398770234,
+            "slope_rmse": 0.40305229268715975,
+            "tuned_mse": 0.6350194388273174,
+            "tuned_slope_rmse": 0.4900446189732688,
+            "shrink": 0.5,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.40305229268715975
+          },
+          "ds_mismatch": {
+            "mse": 0.8747252614856379,
+            "slope_rmse": 0.7015522827377336,
+            "tuned_mse": 0.8747252614856379,
+            "tuned_slope_rmse": 0.7015522827377336,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.7015522827377336
+          },
+          "ds_oracle": {
+            "mse": 0.5919212499221923,
+            "slope_rmse": 0.40049439470920684,
+            "tuned_mse": 0.6438741691142411,
+            "tuned_slope_rmse": 0.49885024284296464,
+            "shrink": 0.5,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.40049439470920684
+          },
+          "ds_head": {
+            "mse": 0.5858514782594963,
+            "slope_rmse": 0.4035936502447704,
+            "tuned_mse": 0.640128548971338,
+            "tuned_slope_rmse": 0.498438491778413,
+            "shrink": 0.5,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4035936502447704
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.5911631432961669,
+          "slope_rmse": 0.39887527560827907,
+          "tuned_mse": 0.6405056475146638,
+          "tuned_slope_rmse": 0.4988105375326523,
+          "shrink": 0.5,
+          "gate": 0.0
+        },
+        "sim_only_mse": 0.7390541280777992,
+        "oracle_mean_mse": 0.32358467521561624,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.8439416514881902,
+        "local_slope_rmse": 0.5397079348853707,
+        "laplacian_mse": 0.685735186849834,
+        "laplacian_slope_rmse": 0.399634695845717,
+        "global_mse": 1.2535292828283129,
+        "generic": {
+          "mse": 0.8035041099799889,
+          "slope_rmse": 0.5143742248538966,
+          "tuned_mse": 0.8514439712579635,
+          "tuned_slope_rmse": 0.5315091230768259,
+          "shrink": 1.0,
+          "gate": 0.02
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.7780123231136807,
+            "slope_rmse": 0.5027366440397224,
+            "tuned_mse": 0.8479286142979932,
+            "tuned_slope_rmse": 0.5284501861259968,
+            "shrink": 1.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.5027366440397224
+          },
+          "ds_class": {
+            "mse": 0.7437950107507689,
+            "slope_rmse": 0.4781606998689298,
+            "tuned_mse": 0.8468683250297804,
+            "tuned_slope_rmse": 0.5170977962501638,
+            "shrink": 1.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.4781606998689298
+          },
+          "ds_mismatch": {
+            "mse": 1.1806750002059816,
+            "slope_rmse": 0.7789183797424379,
+            "tuned_mse": 0.8873199689316491,
+            "tuned_slope_rmse": 0.5386312360419068,
+            "shrink": 0.25,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.7789183797424379
+          },
+          "ds_oracle": {
+            "mse": 0.7244018402203372,
+            "slope_rmse": 0.48308477769831687,
+            "tuned_mse": 0.8415469181106775,
+            "tuned_slope_rmse": 0.528327336478029,
+            "shrink": 0.5,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.48308477769831687
+          },
+          "ds_head": {
+            "mse": 0.7600864930450215,
+            "slope_rmse": 0.5143548481269365,
+            "tuned_mse": 0.8605004300203045,
+            "tuned_slope_rmse": 0.5447230815012404,
+            "shrink": 0.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.5143548481269365
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.7709111882790532,
+          "slope_rmse": 0.49759575038905546,
+          "tuned_mse": 0.8635008655364376,
+          "tuned_slope_rmse": 0.5315348695041403,
+          "shrink": 1.0,
+          "gate": 0.02
+        },
+        "sim_only_mse": 2.084884704975462,
+        "oracle_mean_mse": 0.3812189764048234,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  },
+  {
+    "seed": 1,
+    "mean_degree": 21.192708333333332,
+    "purity_1hop": 0.8320779859654895,
+    "settings": {
+      "piecewise": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.6465623482943105,
+        "local_slope_rmse": 0.3786575306326809,
+        "laplacian_mse": 0.5783578928557082,
+        "laplacian_slope_rmse": 0.2910141567533977,
+        "global_mse": 0.8583793788048515,
+        "generic": {
+          "mse": 0.6215403555454043,
+          "slope_rmse": 0.3421162386225558,
+          "tuned_mse": 0.6418180255392621,
+          "tuned_slope_rmse": 0.41860709937587154,
+          "shrink": 1.0,
+          "gate": 0.1
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.6263178145744517,
+            "slope_rmse": 0.33079477924786976,
+            "tuned_mse": 0.6403673960604548,
+            "tuned_slope_rmse": 0.41678569396924386,
+            "shrink": 1.0,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.33079477924786976
+          },
+          "ds_class": {
+            "mse": 0.6045933172595006,
+            "slope_rmse": 0.3305352638443252,
+            "tuned_mse": 0.6300302256993199,
+            "tuned_slope_rmse": 0.41646423848269626,
+            "shrink": 0.75,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.3305352638443252
+          },
+          "ds_mismatch": {
+            "mse": 0.7410834463778025,
+            "slope_rmse": 0.6290276581067958,
+            "tuned_mse": 0.6730407452664255,
+            "tuned_slope_rmse": 0.4257623602074863,
+            "shrink": 0.0,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.6290276581067958
+          },
+          "ds_oracle": {
+            "mse": 0.6632748381234689,
+            "slope_rmse": 0.3446588968102956,
+            "tuned_mse": 0.6649218682155698,
+            "tuned_slope_rmse": 0.4169934380602736,
+            "shrink": 0.75,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.3446588968102956
+          },
+          "ds_head": {
+            "mse": 0.6710722428757774,
+            "slope_rmse": 0.3519140328289831,
+            "tuned_mse": 0.6789548834014587,
+            "tuned_slope_rmse": 0.4232320480913433,
+            "shrink": 1.0,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.3519140328289831
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.6339941710647605,
+          "slope_rmse": 0.33366441141173075,
+          "tuned_mse": 0.6480591694485298,
+          "tuned_slope_rmse": 0.4152714398870747,
+          "shrink": 1.0,
+          "gate": 0.1
+        },
+        "sim_only_mse": 0.7130975646147713,
+        "oracle_mean_mse": 0.3429092451069573,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 1,
+        "lap_steps": 0,
+        "local_mse": 0.596162789824907,
+        "local_slope_rmse": 0.5524969477505776,
+        "laplacian_mse": 0.596162789824907,
+        "laplacian_slope_rmse": 0.5524969477505776,
+        "global_mse": 0.999131339972632,
+        "generic": {
+          "mse": 0.6387490120923044,
+          "slope_rmse": 0.5494050103361341,
+          "tuned_mse": 0.6252302089743216,
+          "tuned_slope_rmse": 0.5469278232335537,
+          "shrink": 0.75,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.6670241960496802,
+            "slope_rmse": 0.5490510267635259,
+            "tuned_mse": 0.6236187286619286,
+            "tuned_slope_rmse": 0.5416072645528939,
+            "shrink": 0.5,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.5490510267635259
+          },
+          "ds_class": {
+            "mse": 0.615170678481238,
+            "slope_rmse": 0.49362029290511544,
+            "tuned_mse": 0.615170678481238,
+            "tuned_slope_rmse": 0.49362029290511544,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.49362029290511544
+          },
+          "ds_mismatch": {
+            "mse": 1.0189484200292993,
+            "slope_rmse": 0.7445959830043638,
+            "tuned_mse": 0.596162789824907,
+            "tuned_slope_rmse": 0.5524969477505776,
+            "shrink": 0.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.7445959830043638
+          },
+          "ds_oracle": {
+            "mse": 0.6213156352502742,
+            "slope_rmse": 0.4872608718548564,
+            "tuned_mse": 0.6213156352502742,
+            "tuned_slope_rmse": 0.4872608718548564,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4872608718548564
+          },
+          "ds_head": {
+            "mse": 0.5840016256614373,
+            "slope_rmse": 0.4956252250183162,
+            "tuned_mse": 0.5840016256614373,
+            "tuned_slope_rmse": 0.4956252250183162,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4956252250183162
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.625902063815883,
+          "slope_rmse": 0.5162525244004419,
+          "tuned_mse": 0.6154890944142551,
+          "tuned_slope_rmse": 0.5218067020094367,
+          "shrink": 0.75,
+          "gate": 0.0
+        },
+        "sim_only_mse": 0.9801564619987302,
+        "oracle_mean_mse": 0.3329881708653102,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  },
+  {
+    "seed": 2,
+    "mean_degree": 21.677083333333332,
+    "purity_1hop": 0.842555010911723,
+    "settings": {
+      "piecewise": {
+        "hop": 2,
+        "lap_steps": 0,
+        "local_mse": 0.6109268377651705,
+        "local_slope_rmse": 0.6448080249782607,
+        "laplacian_mse": 0.6109268377651705,
+        "laplacian_slope_rmse": 0.6448080249782607,
+        "global_mse": 0.9382532696956032,
+        "generic": {
+          "mse": 0.440356346247327,
+          "slope_rmse": 0.3822146684987489,
+          "tuned_mse": 0.43039399738225953,
+          "tuned_slope_rmse": 0.399300921203781,
+          "shrink": 0.75,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.43952537807981595,
+            "slope_rmse": 0.3836693244370023,
+            "tuned_mse": 0.43952537807981595,
+            "tuned_slope_rmse": 0.3836693244370023,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3836693244370023
+          },
+          "ds_class": {
+            "mse": 0.43624524606925996,
+            "slope_rmse": 0.3847598467863942,
+            "tuned_mse": 0.43624524606925996,
+            "tuned_slope_rmse": 0.3847598467863942,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3847598467863942
+          },
+          "ds_mismatch": {
+            "mse": 0.6218258501754377,
+            "slope_rmse": 0.6537830164445854,
+            "tuned_mse": 0.6109268377651705,
+            "tuned_slope_rmse": 0.6448080249782607,
+            "shrink": 0.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.6537830164445854
+          },
+          "ds_oracle": {
+            "mse": 0.44162201393289324,
+            "slope_rmse": 0.3868631537897364,
+            "tuned_mse": 0.44162201393289324,
+            "tuned_slope_rmse": 0.3868631537897364,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3868631537897364
+          },
+          "ds_head": {
+            "mse": 0.43175603075828617,
+            "slope_rmse": 0.37921586571514326,
+            "tuned_mse": 0.43175603075828617,
+            "tuned_slope_rmse": 0.37921586571514326,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.37921586571514326
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.43716306760604684,
+          "slope_rmse": 0.38088042214997925,
+          "tuned_mse": 0.43716306760604684,
+          "tuned_slope_rmse": 0.38088042214997925,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.666486382974502,
+        "oracle_mean_mse": 0.28130014402312936,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.980075629962347,
+        "local_slope_rmse": 0.5129329566445718,
+        "laplacian_mse": 0.8684648610043049,
+        "laplacian_slope_rmse": 0.4480921697606281,
+        "global_mse": 1.5278327515480212,
+        "generic": {
+          "mse": 1.0458681753398493,
+          "slope_rmse": 0.5283663390604346,
+          "tuned_mse": 0.9872577882149431,
+          "tuned_slope_rmse": 0.5110034954129247,
+          "shrink": 0.25,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 1.0566488162545224,
+            "slope_rmse": 0.5385487639597171,
+            "tuned_mse": 0.9873079825969802,
+            "tuned_slope_rmse": 0.5116433488972364,
+            "shrink": 0.25,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.5385487639597171
+          },
+          "ds_class": {
+            "mse": 1.098162525143099,
+            "slope_rmse": 0.5436666850146495,
+            "tuned_mse": 0.9887778030938799,
+            "tuned_slope_rmse": 0.5074528557283033,
+            "shrink": 0.25,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.5436666850146495
+          },
+          "ds_mismatch": {
+            "mse": 1.3394143948372197,
+            "slope_rmse": 0.7578565621023785,
+            "tuned_mse": 0.9883594266277886,
+            "tuned_slope_rmse": 0.5244793408715938,
+            "shrink": 0.25,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.7578565621023785
+          },
+          "ds_oracle": {
+            "mse": 0.8374240352539963,
+            "slope_rmse": 0.43312181096497426,
+            "tuned_mse": 0.8374240352539963,
+            "tuned_slope_rmse": 0.43312181096497426,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.43312181096497426
+          },
+          "ds_head": {
+            "mse": 0.9262674687564306,
+            "slope_rmse": 0.47692006878669513,
+            "tuned_mse": 0.9262674687564306,
+            "tuned_slope_rmse": 0.47692006878669513,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.47692006878669513
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 1.0457668441324308,
+          "slope_rmse": 0.527592432916072,
+          "tuned_mse": 0.9866734594035173,
+          "tuned_slope_rmse": 0.510308652338678,
+          "shrink": 0.25,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.41356521609426,
+        "oracle_mean_mse": 0.29738330050528305,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  },
+  {
+    "seed": 3,
+    "mean_degree": 21.96875,
+    "purity_1hop": 0.8209680818720742,
+    "settings": {
+      "piecewise": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.6144038021777657,
+        "local_slope_rmse": 0.4368998063126627,
+        "laplacian_mse": 0.6201827658506148,
+        "laplacian_slope_rmse": 0.3678077415392038,
+        "global_mse": 1.1656958728844564,
+        "generic": {
+          "mse": 0.6349225057065704,
+          "slope_rmse": 0.42434086335146587,
+          "tuned_mse": 0.6349225057065704,
+          "tuned_slope_rmse": 0.42434086335146587,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.6010015646753335,
+            "slope_rmse": 0.4094678436678482,
+            "tuned_mse": 0.6010015646753335,
+            "tuned_slope_rmse": 0.4094678436678482,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4094678436678482
+          },
+          "ds_class": {
+            "mse": 0.6598627376319459,
+            "slope_rmse": 0.428595467634271,
+            "tuned_mse": 0.6598627376319459,
+            "tuned_slope_rmse": 0.428595467634271,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.428595467634271
+          },
+          "ds_mismatch": {
+            "mse": 1.1427054733864122,
+            "slope_rmse": 0.6834300313846882,
+            "tuned_mse": 0.6158883663842616,
+            "tuned_slope_rmse": 0.44895101627225475,
+            "shrink": 0.0,
+            "gate": 0.05,
+            "raw_slope_rmse": 0.6834300313846882
+          },
+          "ds_oracle": {
+            "mse": 0.633131546257658,
+            "slope_rmse": 0.4022898788008794,
+            "tuned_mse": 0.633131546257658,
+            "tuned_slope_rmse": 0.4022898788008794,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4022898788008794
+          },
+          "ds_head": {
+            "mse": 0.6044417703489845,
+            "slope_rmse": 0.4186324900699942,
+            "tuned_mse": 0.6132831415275316,
+            "tuned_slope_rmse": 0.44463434785464834,
+            "shrink": 0.25,
+            "gate": 0.05,
+            "raw_slope_rmse": 0.4186324900699942
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.6117691897312364,
+          "slope_rmse": 0.40495403586048606,
+          "tuned_mse": 0.6117691897312364,
+          "tuned_slope_rmse": 0.40495403586048606,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.3717902821638623,
+        "oracle_mean_mse": 0.32964391070184396,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.7011824799251655,
+        "local_slope_rmse": 0.4990083719889415,
+        "laplacian_mse": 0.6963407148624097,
+        "laplacian_slope_rmse": 0.3860219934891256,
+        "global_mse": 1.283882862026782,
+        "generic": {
+          "mse": 0.6909055731857244,
+          "slope_rmse": 0.4649042678578446,
+          "tuned_mse": 0.6909055731857244,
+          "tuned_slope_rmse": 0.4649042678578446,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.6829579151098587,
+            "slope_rmse": 0.4522812638199602,
+            "tuned_mse": 0.6829579151098587,
+            "tuned_slope_rmse": 0.4522812638199602,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4522812638199602
+          },
+          "ds_class": {
+            "mse": 0.6640508169236853,
+            "slope_rmse": 0.41209319242600595,
+            "tuned_mse": 0.6640508169236853,
+            "tuned_slope_rmse": 0.41209319242600595,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.41209319242600595
+          },
+          "ds_mismatch": {
+            "mse": 1.1836127103282785,
+            "slope_rmse": 0.7565280877210894,
+            "tuned_mse": 0.7416781854209502,
+            "tuned_slope_rmse": 0.5052296128663927,
+            "shrink": 0.25,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.7565280877210894
+          },
+          "ds_oracle": {
+            "mse": 0.6670524105442254,
+            "slope_rmse": 0.3915866363187896,
+            "tuned_mse": 0.6670524105442254,
+            "tuned_slope_rmse": 0.3915866363187896,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3915866363187896
+          },
+          "ds_head": {
+            "mse": 0.6574459566232039,
+            "slope_rmse": 0.4621888775419566,
+            "tuned_mse": 0.6574459566232039,
+            "tuned_slope_rmse": 0.4621888775419566,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4621888775419566
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.6639219851961266,
+          "slope_rmse": 0.4483582207132281,
+          "tuned_mse": 0.6639219851961266,
+          "tuned_slope_rmse": 0.4483582207132281,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.0193505641727556,
+        "oracle_mean_mse": 0.3073396638130221,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  },
+  {
+    "seed": 4,
+    "mean_degree": 20.734375,
+    "purity_1hop": 0.8344505545530344,
+    "settings": {
+      "piecewise": {
+        "hop": 2,
+        "lap_steps": 1,
+        "local_mse": 0.6163915168926992,
+        "local_slope_rmse": 0.6066409768562259,
+        "laplacian_mse": 0.6345013794224742,
+        "laplacian_slope_rmse": 0.5999348355132266,
+        "global_mse": 0.9404798245736546,
+        "generic": {
+          "mse": 0.4116625586019175,
+          "slope_rmse": 0.35854255516597144,
+          "tuned_mse": 0.4151032254128038,
+          "tuned_slope_rmse": 0.36232410247321734,
+          "shrink": 0.75,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.3993797910114314,
+            "slope_rmse": 0.35630455771521274,
+            "tuned_mse": 0.3993797910114314,
+            "tuned_slope_rmse": 0.35630455771521274,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.35630455771521274
+          },
+          "ds_class": {
+            "mse": 0.40788397360747086,
+            "slope_rmse": 0.35668971666807986,
+            "tuned_mse": 0.41474463015615903,
+            "tuned_slope_rmse": 0.3618714256439033,
+            "shrink": 0.75,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.35668971666807986
+          },
+          "ds_mismatch": {
+            "mse": 0.622929213594402,
+            "slope_rmse": 0.6129032995183936,
+            "tuned_mse": 0.6456368462968676,
+            "tuned_slope_rmse": 0.6263868979734475,
+            "shrink": 0.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.6129032995183936
+          },
+          "ds_oracle": {
+            "mse": 0.4052026729388191,
+            "slope_rmse": 0.3626564040229912,
+            "tuned_mse": 0.4052026729388191,
+            "tuned_slope_rmse": 0.3626564040229912,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3626564040229912
+          },
+          "ds_head": {
+            "mse": 0.4241401528657943,
+            "slope_rmse": 0.3636435571166779,
+            "tuned_mse": 0.4279019920994232,
+            "tuned_slope_rmse": 0.3720669130057309,
+            "shrink": 0.75,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3636435571166779
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.4055277883813012,
+          "slope_rmse": 0.3638311247103151,
+          "tuned_mse": 0.40750640285549744,
+          "tuned_slope_rmse": 0.36193650125682714,
+          "shrink": 0.75,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.0780457468338638,
+        "oracle_mean_mse": 0.3242574023216633,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.7023405671269186,
+        "local_slope_rmse": 0.464169406195553,
+        "laplacian_mse": 0.6591618508505352,
+        "laplacian_slope_rmse": 0.43690115864042756,
+        "global_mse": 0.9508412450172312,
+        "generic": {
+          "mse": 0.658891294969629,
+          "slope_rmse": 0.44065211198426324,
+          "tuned_mse": 0.658891294969629,
+          "tuned_slope_rmse": 0.44065211198426324,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.6628234393866044,
+            "slope_rmse": 0.4516825957143519,
+            "tuned_mse": 0.6628234393866044,
+            "tuned_slope_rmse": 0.4516825957143519,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4516825957143519
+          },
+          "ds_class": {
+            "mse": 0.6278954692164624,
+            "slope_rmse": 0.428739922142742,
+            "tuned_mse": 0.6278954692164624,
+            "tuned_slope_rmse": 0.428739922142742,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.428739922142742
+          },
+          "ds_mismatch": {
+            "mse": 0.9713676529135549,
+            "slope_rmse": 0.787266769562282,
+            "tuned_mse": 0.7361653944786919,
+            "tuned_slope_rmse": 0.5559604765411815,
+            "shrink": 0.5,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.787266769562282
+          },
+          "ds_oracle": {
+            "mse": 0.6783107209272149,
+            "slope_rmse": 0.47292848735234044,
+            "tuned_mse": 0.7342387994787339,
+            "tuned_slope_rmse": 0.49241412173914156,
+            "shrink": 0.0,
+            "gate": 0.05,
+            "raw_slope_rmse": 0.47292848735234044
+          },
+          "ds_head": {
+            "mse": 0.6553419183320356,
+            "slope_rmse": 0.43659302992931376,
+            "tuned_mse": 0.6553419183320356,
+            "tuned_slope_rmse": 0.43659302992931376,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.43659302992931376
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.6514506758118265,
+          "slope_rmse": 0.4401325270886593,
+          "tuned_mse": 0.6514506758118265,
+          "tuned_slope_rmse": 0.4401325270886593,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.0523503718505398,
+        "oracle_mean_mse": 0.2325174625740503,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  },
+  {
+    "seed": 5,
+    "mean_degree": 21.864583333333332,
+    "purity_1hop": 0.8277996335632389,
+    "settings": {
+      "piecewise": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.4143145862543721,
+        "local_slope_rmse": 0.4001566581686289,
+        "laplacian_mse": 0.4155619718048662,
+        "laplacian_slope_rmse": 0.35492015871260574,
+        "global_mse": 1.040112423660332,
+        "generic": {
+          "mse": 0.4287989131860102,
+          "slope_rmse": 0.4017151600650741,
+          "tuned_mse": 0.4143242108617031,
+          "tuned_slope_rmse": 0.39711619472223125,
+          "shrink": 0.25,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.4036252158201751,
+            "slope_rmse": 0.3849607367068719,
+            "tuned_mse": 0.4036252158201751,
+            "tuned_slope_rmse": 0.3849607367068719,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3849607367068719
+          },
+          "ds_class": {
+            "mse": 0.42275102900883693,
+            "slope_rmse": 0.3938376649676604,
+            "tuned_mse": 0.42275102900883693,
+            "tuned_slope_rmse": 0.3938376649676604,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3938376649676604
+          },
+          "ds_mismatch": {
+            "mse": 0.8159696182076518,
+            "slope_rmse": 0.6844386156616313,
+            "tuned_mse": 0.4491775162288369,
+            "tuned_slope_rmse": 0.4260643697659808,
+            "shrink": 0.25,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.6844386156616313
+          },
+          "ds_oracle": {
+            "mse": 0.3899956274315944,
+            "slope_rmse": 0.3540983671958419,
+            "tuned_mse": 0.3899956274315944,
+            "tuned_slope_rmse": 0.3540983671958419,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3540983671958419
+          },
+          "ds_head": {
+            "mse": 0.39515481309268563,
+            "slope_rmse": 0.3642379058791072,
+            "tuned_mse": 0.39515481309268563,
+            "tuned_slope_rmse": 0.3642379058791072,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3642379058791072
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.4092793298291587,
+          "slope_rmse": 0.382167286575491,
+          "tuned_mse": 0.4092793298291587,
+          "tuned_slope_rmse": 0.382167286575491,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.7912346332280584,
+        "oracle_mean_mse": 0.27751273988164965,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 1,
+        "lap_steps": 0,
+        "local_mse": 0.7571181563104787,
+        "local_slope_rmse": 0.4941480778716702,
+        "laplacian_mse": 0.7571181563104787,
+        "laplacian_slope_rmse": 0.4941480778716702,
+        "global_mse": 1.4897689943508137,
+        "generic": {
+          "mse": 0.7623172769031638,
+          "slope_rmse": 0.4887313052599321,
+          "tuned_mse": 0.8067174796464026,
+          "tuned_slope_rmse": 0.5337728873227098,
+          "shrink": 0.0,
+          "gate": 0.1
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.7675878124690607,
+            "slope_rmse": 0.4921918619390882,
+            "tuned_mse": 0.8067174796464026,
+            "tuned_slope_rmse": 0.5337728873227098,
+            "shrink": 0.0,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.4921918619390882
+          },
+          "ds_class": {
+            "mse": 0.7473317275339335,
+            "slope_rmse": 0.4724651114199139,
+            "tuned_mse": 0.8067174796464026,
+            "tuned_slope_rmse": 0.5337728873227098,
+            "shrink": 0.0,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.4724651114199139
+          },
+          "ds_mismatch": {
+            "mse": 1.2770610323685996,
+            "slope_rmse": 0.8098872245107085,
+            "tuned_mse": 0.8067174796464026,
+            "tuned_slope_rmse": 0.5337728873227098,
+            "shrink": 0.0,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.8098872245107085
+          },
+          "ds_oracle": {
+            "mse": 0.7355291091067367,
+            "slope_rmse": 0.45649745993330243,
+            "tuned_mse": 0.8067174796464026,
+            "tuned_slope_rmse": 0.5337728873227098,
+            "shrink": 0.0,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.45649745993330243
+          },
+          "ds_head": {
+            "mse": 0.7129559992408907,
+            "slope_rmse": 0.4448178709796013,
+            "tuned_mse": 0.7977985610852341,
+            "tuned_slope_rmse": 0.5210185854540103,
+            "shrink": 0.75,
+            "gate": 0.1,
+            "raw_slope_rmse": 0.4448178709796013
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.7753463419470916,
+          "slope_rmse": 0.5035596920233786,
+          "tuned_mse": 0.8067174796464026,
+          "tuned_slope_rmse": 0.5337728873227098,
+          "shrink": 0.0,
+          "gate": 0.1
+        },
+        "sim_only_mse": 1.1792604231020607,
+        "oracle_mean_mse": 0.28703725211374187,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  },
+  {
+    "seed": 6,
+    "mean_degree": 21.640625,
+    "purity_1hop": 0.8373973671580893,
+    "settings": {
+      "piecewise": {
+        "hop": 1,
+        "lap_steps": 0,
+        "local_mse": 0.516056749322101,
+        "local_slope_rmse": 0.4590848436086983,
+        "laplacian_mse": 0.516056749322101,
+        "laplacian_slope_rmse": 0.4590848436086983,
+        "global_mse": 0.7524211386603135,
+        "generic": {
+          "mse": 0.4870123133011149,
+          "slope_rmse": 0.4222307911293559,
+          "tuned_mse": 0.5255628511721775,
+          "tuned_slope_rmse": 0.4693474061247762,
+          "shrink": 0.0,
+          "gate": 0.02
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.4865611763025714,
+            "slope_rmse": 0.4196019012100806,
+            "tuned_mse": 0.5255628511721775,
+            "tuned_slope_rmse": 0.4693474061247762,
+            "shrink": 0.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.4196019012100806
+          },
+          "ds_class": {
+            "mse": 0.4899281352186875,
+            "slope_rmse": 0.4456986990749555,
+            "tuned_mse": 0.5255628511721775,
+            "tuned_slope_rmse": 0.4693474061247762,
+            "shrink": 0.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.4456986990749555
+          },
+          "ds_mismatch": {
+            "mse": 0.6064782942735379,
+            "slope_rmse": 0.6920144530323666,
+            "tuned_mse": 0.5255628511721775,
+            "tuned_slope_rmse": 0.4693474061247762,
+            "shrink": 0.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.6920144530323666
+          },
+          "ds_oracle": {
+            "mse": 0.4836849315403049,
+            "slope_rmse": 0.4177352330093939,
+            "tuned_mse": 0.5255628511721775,
+            "tuned_slope_rmse": 0.4693474061247762,
+            "shrink": 0.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.4177352330093939
+          },
+          "ds_head": {
+            "mse": 0.4816773078367095,
+            "slope_rmse": 0.42205270577555043,
+            "tuned_mse": 0.5255628511721775,
+            "tuned_slope_rmse": 0.4693474061247762,
+            "shrink": 0.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.42205270577555043
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.48543344030408286,
+          "slope_rmse": 0.41769626676839033,
+          "tuned_mse": 0.5255628511721775,
+          "tuned_slope_rmse": 0.4693474061247762,
+          "shrink": 0.0,
+          "gate": 0.02
+        },
+        "sim_only_mse": 0.795304402607824,
+        "oracle_mean_mse": 0.30099630032376856,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 2,
+        "lap_steps": 0,
+        "local_mse": 0.6836469500900527,
+        "local_slope_rmse": 0.7064037291991783,
+        "laplacian_mse": 0.6836469500900527,
+        "laplacian_slope_rmse": 0.7064037291991783,
+        "global_mse": 1.043282872927168,
+        "generic": {
+          "mse": 0.3573016877818541,
+          "slope_rmse": 0.3751436704846461,
+          "tuned_mse": 0.3573016877818541,
+          "tuned_slope_rmse": 0.3751436704846461,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.3638740454371644,
+            "slope_rmse": 0.3817247229986523,
+            "tuned_mse": 0.3638740454371644,
+            "tuned_slope_rmse": 0.3817247229986523,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3817247229986523
+          },
+          "ds_class": {
+            "mse": 0.3550093043268355,
+            "slope_rmse": 0.3723300087453191,
+            "tuned_mse": 0.3550093043268355,
+            "tuned_slope_rmse": 0.3723300087453191,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3723300087453191
+          },
+          "ds_mismatch": {
+            "mse": 0.6879835598535444,
+            "slope_rmse": 0.708488121863474,
+            "tuned_mse": 0.6836469500900527,
+            "tuned_slope_rmse": 0.7064037291991783,
+            "shrink": 0.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.708488121863474
+          },
+          "ds_oracle": {
+            "mse": 0.3819263691709733,
+            "slope_rmse": 0.36303561864944894,
+            "tuned_mse": 0.3819263691709733,
+            "tuned_slope_rmse": 0.36303561864944894,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.36303561864944894
+          },
+          "ds_head": {
+            "mse": 0.3868541836588299,
+            "slope_rmse": 0.3998429213296025,
+            "tuned_mse": 0.3868541836588299,
+            "tuned_slope_rmse": 0.3998429213296025,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.3998429213296025
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.3534774761737279,
+          "slope_rmse": 0.36874218952773435,
+          "tuned_mse": 0.3534774761737279,
+          "tuned_slope_rmse": 0.36874218952773435,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "sim_only_mse": 0.8877244769216466,
+        "oracle_mean_mse": 0.3357411812658423,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "mean_degree": 21.833333333333332,
+    "purity_1hop": 0.8381907021030335,
+    "settings": {
+      "piecewise": {
+        "hop": 2,
+        "lap_steps": 0,
+        "local_mse": 0.7799916007674714,
+        "local_slope_rmse": 0.721024334744408,
+        "laplacian_mse": 0.7799916007674714,
+        "laplacian_slope_rmse": 0.721024334744408,
+        "global_mse": 0.9496000582167321,
+        "generic": {
+          "mse": 0.5824115357191618,
+          "slope_rmse": 0.5068722902086492,
+          "tuned_mse": 0.5864853931926008,
+          "tuned_slope_rmse": 0.5284570059563,
+          "shrink": 0.75,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.5963449446992813,
+            "slope_rmse": 0.5126120243027362,
+            "tuned_mse": 0.5895302009919656,
+            "tuned_slope_rmse": 0.5250330660072262,
+            "shrink": 0.75,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.5126120243027362
+          },
+          "ds_class": {
+            "mse": 0.5829778431061605,
+            "slope_rmse": 0.5243425803015996,
+            "tuned_mse": 0.5828877948419555,
+            "tuned_slope_rmse": 0.5386736553474909,
+            "shrink": 0.75,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.5243425803015996
+          },
+          "ds_mismatch": {
+            "mse": 0.7959071994817424,
+            "slope_rmse": 0.7290082054761554,
+            "tuned_mse": 0.7800020998401676,
+            "tuned_slope_rmse": 0.7169316890320019,
+            "shrink": 1.0,
+            "gate": 0.02,
+            "raw_slope_rmse": 0.7290082054761554
+          },
+          "ds_oracle": {
+            "mse": 0.5418249883117598,
+            "slope_rmse": 0.4932700858794736,
+            "tuned_mse": 0.5523914784837428,
+            "tuned_slope_rmse": 0.5150096216162016,
+            "shrink": 0.75,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4932700858794736
+          },
+          "ds_head": {
+            "mse": 0.5884073876631233,
+            "slope_rmse": 0.5026782639159708,
+            "tuned_mse": 0.5859382017380687,
+            "tuned_slope_rmse": 0.5204159029643525,
+            "shrink": 0.75,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.5026782639159708
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.6042096456507112,
+          "slope_rmse": 0.5099083340360955,
+          "tuned_mse": 0.5973382846026799,
+          "tuned_slope_rmse": 0.5250342321348564,
+          "shrink": 0.75,
+          "gate": 0.0
+        },
+        "sim_only_mse": 0.9479544501419707,
+        "oracle_mean_mse": 0.2710966375697553,
+        "noise_floor": 0.30250000000000005
+      },
+      "smooth": {
+        "hop": 1,
+        "lap_steps": 1,
+        "local_mse": 0.6756237760418399,
+        "local_slope_rmse": 0.46549609821501764,
+        "laplacian_mse": 0.5178380329380393,
+        "laplacian_slope_rmse": 0.3519309737789868,
+        "global_mse": 1.1574577846766299,
+        "generic": {
+          "mse": 0.6127440717951591,
+          "slope_rmse": 0.4247030359504955,
+          "tuned_mse": 0.6127440717951591,
+          "tuned_slope_rmse": 0.4247030359504955,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "simulators": {
+          "ds_broad": {
+            "mse": 0.6382525304666454,
+            "slope_rmse": 0.42871689735481305,
+            "tuned_mse": 0.6382525304666454,
+            "tuned_slope_rmse": 0.42871689735481305,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.42871689735481305
+          },
+          "ds_class": {
+            "mse": 0.6311201692791957,
+            "slope_rmse": 0.435004345631544,
+            "tuned_mse": 0.6311201692791957,
+            "tuned_slope_rmse": 0.435004345631544,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.435004345631544
+          },
+          "ds_mismatch": {
+            "mse": 1.0138434737703323,
+            "slope_rmse": 0.7452799700399048,
+            "tuned_mse": 0.7053353274215443,
+            "tuned_slope_rmse": 0.5081582691691207,
+            "shrink": 0.5,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.7452799700399048
+          },
+          "ds_oracle": {
+            "mse": 0.5840971325775164,
+            "slope_rmse": 0.4279539378898074,
+            "tuned_mse": 0.5840971325775164,
+            "tuned_slope_rmse": 0.4279539378898074,
+            "shrink": 1.0,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.4279539378898074
+          },
+          "ds_head": {
+            "mse": 0.6259446328111231,
+            "slope_rmse": 0.42760596016501845,
+            "tuned_mse": 0.658869874769692,
+            "tuned_slope_rmse": 0.45131433289396217,
+            "shrink": 0.25,
+            "gate": 0.0,
+            "raw_slope_rmse": 0.42760596016501845
+          }
+        },
+        "ds_broad_nocmi": {
+          "mse": 0.6158882837452788,
+          "slope_rmse": 0.4140592814842957,
+          "tuned_mse": 0.6158882837452788,
+          "tuned_slope_rmse": 0.4140592814842957,
+          "shrink": 1.0,
+          "gate": 0.0
+        },
+        "sim_only_mse": 1.1459521061904072,
+        "oracle_mean_mse": 0.3291070095332036,
+        "noise_floor": 0.30250000000000005
+      }
+    }
+  }
+]
