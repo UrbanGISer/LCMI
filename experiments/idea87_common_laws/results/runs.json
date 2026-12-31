@@ -1,0 +1,4877 @@
+{
+  "seeds": 8,
+  "tasks_per_seed": 100,
+  "noise": 0.35,
+  "dict_curves": 2500,
+  "elapsed_sec": 84.40752577781677,
+  "dictionary": [
+    {
+      "seed": 0,
+      "k": 4,
+      "var_explained": 0.9960920255806133,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999300091311786,
+      "n_curves": 2500
+    },
+    {
+      "seed": 1,
+      "k": 4,
+      "var_explained": 0.9957524453620505,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999226280629765,
+      "n_curves": 2500
+    },
+    {
+      "seed": 2,
+      "k": 4,
+      "var_explained": 0.9959613397892063,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999296792053902,
+      "n_curves": 2500
+    },
+    {
+      "seed": 3,
+      "k": 4,
+      "var_explained": 0.9957757061940823,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999300912841443,
+      "n_curves": 2500
+    },
+    {
+      "seed": 4,
+      "k": 4,
+      "var_explained": 0.9958788034158453,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999284763295112,
+      "n_curves": 2500
+    },
+    {
+      "seed": 5,
+      "k": 4,
+      "var_explained": 0.9958970581639845,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999289653741685,
+      "n_curves": 2500
+    },
+    {
+      "seed": 6,
+      "k": 4,
+      "var_explained": 0.995844122971918,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999248930879616,
+      "n_curves": 2500
+    },
+    {
+      "seed": 7,
+      "k": 4,
+      "var_explained": 0.9958131906912739,
+      "wide_k": 9,
+      "wide_var_explained": 0.9999240678669036,
+      "n_curves": 2500
+    }
+  ],
+  "seed_rows": [
+    {
+      "seed": 0,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.0043551345143649405,
+      "gated_law_rate": 0.95,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2034516081649727,
+          "recovery_mse": 1.0774297995907776,
+          "pred_sd": 1.7832957333041576e-17
+        },
+        "poly": {
+          "query_mse": 0.49842486222687754,
+          "recovery_mse": 0.3714910218020051,
+          "pred_sd": 0.9914639501930648
+        },
+        "rbf": {
+          "query_mse": 0.4188295325676027,
+          "recovery_mse": 0.29480582594068744,
+          "pred_sd": 0.9644809034560587
+        },
+        "law_dict": {
+          "query_mse": 0.48396415352361793,
+          "recovery_mse": 0.3645078494792395,
+          "pred_sd": 0.7727588261853099
+        },
+        "law_wide": {
+          "query_mse": 0.7744546763239221,
+          "recovery_mse": 0.6549290869942463,
+          "pred_sd": 0.5991023932846162
+        },
+        "law_proto": {
+          "query_mse": 0.29579257111148805,
+          "recovery_mse": 0.16927204047502983,
+          "pred_sd": 0.9721827747071987
+        },
+        "law_gated": {
+          "query_mse": 0.48982695816746563,
+          "recovery_mse": 0.37038752443756634,
+          "pred_sd": 0.7695319922648355
+        },
+        "law_permuted": {
+          "query_mse": 1.5744313976077688,
+          "recovery_mse": 1.4549912548834016,
+          "pred_sd": 0.3227480642597484
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.005521262175726456,
+      "gated_law_rate": 0.98,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2436827927379694,
+          "recovery_mse": 1.128423719420025,
+          "pred_sd": 1.575128916186941e-17
+        },
+        "poly": {
+          "query_mse": 0.30469385108732816,
+          "recovery_mse": 0.19105654735829572,
+          "pred_sd": 0.932903399657954
+        },
+        "rbf": {
+          "query_mse": 0.3735792474148329,
+          "recovery_mse": 0.25054721017880527,
+          "pred_sd": 0.9058211578282296
+        },
+        "law_dict": {
+          "query_mse": 0.4928611807971489,
+          "recovery_mse": 0.3785272552348885,
+          "pred_sd": 0.8156083199486888
+        },
+        "law_wide": {
+          "query_mse": 0.7910203668429732,
+          "recovery_mse": 0.6681105365569716,
+          "pred_sd": 0.6289941558183014
+        },
+        "law_proto": {
+          "query_mse": 0.3838243636859206,
+          "recovery_mse": 0.26211036129285775,
+          "pred_sd": 0.856181303287841
+        },
+        "law_gated": {
+          "query_mse": 0.4935589497303198,
+          "recovery_mse": 0.37926731040665634,
+          "pred_sd": 0.8151147426238852
+        },
+        "law_permuted": {
+          "query_mse": 1.5396506128160536,
+          "recovery_mse": 1.4281506866923694,
+          "pred_sd": 0.2823533435062569
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.4609820916488507,
+      "gated_law_rate": 0.82,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2223085336675097,
+          "recovery_mse": 1.1109012861187915,
+          "pred_sd": 1.6792123247455492e-17
+        },
+        "poly": {
+          "query_mse": 1.2799088007157269,
+          "recovery_mse": 1.1703775147005608,
+          "pred_sd": 0.4679372765887794
+        },
+        "rbf": {
+          "query_mse": 1.2165664249207513,
+          "recovery_mse": 1.086049237942906,
+          "pred_sd": 0.8795880223958232
+        },
+        "law_dict": {
+          "query_mse": 1.2834791668848708,
+          "recovery_mse": 1.1582207639367916,
+          "pred_sd": 0.5890483677202227
+        },
+        "law_wide": {
+          "query_mse": 0.9253161765833252,
+          "recovery_mse": 0.8073605230254628,
+          "pred_sd": 0.5398617566299835
+        },
+        "law_proto": {
+          "query_mse": 1.3699000214722181,
+          "recovery_mse": 1.2461968384286457,
+          "pred_sd": 0.7036975789552952
+        },
+        "law_gated": {
+          "query_mse": 1.2865791040088934,
+          "recovery_mse": 1.1610258513488536,
+          "pred_sd": 0.5810439404031591
+        },
+        "law_permuted": {
+          "query_mse": 1.3874472041084724,
+          "recovery_mse": 1.272195769742111,
+          "pred_sd": 0.23441500382066927
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.5,
+      "methods": {
+        "mean": {
+          "query_mse": 0.13469304621684297,
+          "recovery_mse": 0.012816500234864296,
+          "pred_sd": 3.174543961037557e-18
+        },
+        "poly": {
+          "query_mse": 0.18214892988832496,
+          "recovery_mse": 0.061033356352433295,
+          "pred_sd": 0.1244424168258838
+        },
+        "rbf": {
+          "query_mse": 0.25090701895954015,
+          "recovery_mse": 0.1270801321221134,
+          "pred_sd": 0.23081481993022965
+        },
+        "law_dict": {
+          "query_mse": 0.20434213354975256,
+          "recovery_mse": 0.08065611502775345,
+          "pred_sd": 0.12304547044881806
+        },
+        "law_wide": {
+          "query_mse": 0.16191998757070414,
+          "recovery_mse": 0.039862554266184985,
+          "pred_sd": 0.10080583384968907
+        },
+        "law_proto": {
+          "query_mse": 0.21334198827023523,
+          "recovery_mse": 0.09008783212657043,
+          "pred_sd": 0.18290751790791873
+        },
+        "law_gated": {
+          "query_mse": 0.20339949135186283,
+          "recovery_mse": 0.07987196270958327,
+          "pred_sd": 0.11240140040270796
+        },
+        "law_permuted": {
+          "query_mse": 0.18821028679342588,
+          "recovery_mse": 0.06932757420314899,
+          "pred_sd": 0.12724799734227193
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.0035117951642716274,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1819710059937774,
+          "recovery_mse": 1.0373776728132393,
+          "pred_sd": 3.0531133177191805e-18
+        },
+        "poly": {
+          "query_mse": 0.16949071639986332,
+          "recovery_mse": 0.051994000523826835,
+          "pred_sd": 0.9738106209710707
+        },
+        "rbf": {
+          "query_mse": 0.19329689352466345,
+          "recovery_mse": 0.07000745650000156,
+          "pred_sd": 0.9878552399472335
+        },
+        "law_dict": {
+          "query_mse": 0.16908255605972386,
+          "recovery_mse": 0.048038689581381924,
+          "pred_sd": 0.9728341294046949
+        },
+        "law_wide": {
+          "query_mse": 0.2776524078534967,
+          "recovery_mse": 0.15293359426540334,
+          "pred_sd": 0.940911020238521
+        },
+        "law_proto": {
+          "query_mse": 0.16416702752669898,
+          "recovery_mse": 0.04651844553793483,
+          "pred_sd": 0.9682453706779451
+        },
+        "law_gated": {
+          "query_mse": 0.16908255605972386,
+          "recovery_mse": 0.048038689581381924,
+          "pred_sd": 0.9728341294046949
+        },
+        "law_permuted": {
+          "query_mse": 1.196334655379705,
+          "recovery_mse": 1.0543353471395216,
+          "pred_sd": 0.14958641657241173
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.005872641549038332,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1314635686401258,
+          "recovery_mse": 1.0120425187002284,
+          "pred_sd": 2.012279232133096e-18
+        },
+        "poly": {
+          "query_mse": 0.15848186720258348,
+          "recovery_mse": 0.032927532848135585,
+          "pred_sd": 0.9615408760782621
+        },
+        "rbf": {
+          "query_mse": 0.18956505731070944,
+          "recovery_mse": 0.0644076914152111,
+          "pred_sd": 0.9517945927217544
+        },
+        "law_dict": {
+          "query_mse": 0.17525796899623497,
+          "recovery_mse": 0.05069826831414034,
+          "pred_sd": 0.9537416551999714
+        },
+        "law_wide": {
+          "query_mse": 0.26732768706646803,
+          "recovery_mse": 0.139337038535389,
+          "pred_sd": 0.9131935192064217
+        },
+        "law_proto": {
+          "query_mse": 0.32343978190978667,
+          "recovery_mse": 0.19313977653534922,
+          "pred_sd": 0.8847068395086544
+        },
+        "law_gated": {
+          "query_mse": 0.17525796899623497,
+          "recovery_mse": 0.05069826831414034,
+          "pred_sd": 0.9537416551999714
+        },
+        "law_permuted": {
+          "query_mse": 1.1874836928195065,
+          "recovery_mse": 1.0647762359263993,
+          "pred_sd": 0.15632093330207353
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.5400080445780059,
+      "gated_law_rate": 0.82,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1538115065761023,
+          "recovery_mse": 1.030203760390074,
+          "pred_sd": 1.5265566588595903e-18
+        },
+        "poly": {
+          "query_mse": 0.8939761134636579,
+          "recovery_mse": 0.7686768401169991,
+          "pred_sd": 0.5407251267952013
+        },
+        "rbf": {
+          "query_mse": 0.34884060265869726,
+          "recovery_mse": 0.2236808365274518,
+          "pred_sd": 0.990193837860539
+        },
+        "law_dict": {
+          "query_mse": 0.788469890222268,
+          "recovery_mse": 0.6630405684852163,
+          "pred_sd": 0.5375541657339881
+        },
+        "law_wide": {
+          "query_mse": 0.4210552088151387,
+          "recovery_mse": 0.3019333936082856,
+          "pred_sd": 0.881843599547243
+        },
+        "law_proto": {
+          "query_mse": 0.8944433360717532,
+          "recovery_mse": 0.7706222361654865,
+          "pred_sd": 0.527266333005442
+        },
+        "law_gated": {
+          "query_mse": 0.7894638825901191,
+          "recovery_mse": 0.6644025502171798,
+          "pred_sd": 0.5218217521615233
+        },
+        "law_permuted": {
+          "query_mse": 1.1929834773960182,
+          "recovery_mse": 1.0676854939146372,
+          "pred_sd": 0.1575313890863851
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.38,
+      "methods": {
+        "mean": {
+          "query_mse": 0.12527186252874103,
+          "recovery_mse": 0.004569027252529207,
+          "pred_sd": 6.591949208711867e-19
+        },
+        "poly": {
+          "query_mse": 0.1317638212503903,
+          "recovery_mse": 0.010981581348339573,
+          "pred_sd": 0.05371756637118121
+        },
+        "rbf": {
+          "query_mse": 0.15643857618894857,
+          "recovery_mse": 0.03386357730114539,
+          "pred_sd": 0.1295328405213736
+        },
+        "law_dict": {
+          "query_mse": 0.13292810624101187,
+          "recovery_mse": 0.011017999202304798,
+          "pred_sd": 0.05340577341373964
+        },
+        "law_wide": {
+          "query_mse": 0.14025581381576757,
+          "recovery_mse": 0.017771568284736118,
+          "pred_sd": 0.08246356122929528
+        },
+        "law_proto": {
+          "query_mse": 0.13738428799819657,
+          "recovery_mse": 0.016102052931607415,
+          "pred_sd": 0.09054592681645005
+        },
+        "law_gated": {
+          "query_mse": 0.13216078556168054,
+          "recovery_mse": 0.01041500770150509,
+          "pred_sd": 0.03686569314267077
+        },
+        "law_permuted": {
+          "query_mse": 0.13308383047747957,
+          "recovery_mse": 0.013355171682924705,
+          "pred_sd": 0.05567952854726972
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.007516434194834677,
+      "gated_law_rate": 0.97,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2443880967488345,
+          "recovery_mse": 1.108995411968688,
+          "pred_sd": 1.7208456881689926e-17
+        },
+        "poly": {
+          "query_mse": 0.5208966858511195,
+          "recovery_mse": 0.3945637730921378,
+          "pred_sd": 0.9263339492656936
+        },
+        "rbf": {
+          "query_mse": 0.44902387412947214,
+          "recovery_mse": 0.3291523379041962,
+          "pred_sd": 0.9634945604374476
+        },
+        "law_dict": {
+          "query_mse": 0.5226690868237598,
+          "recovery_mse": 0.4008743203448774,
+          "pred_sd": 0.845338574035202
+        },
+        "law_wide": {
+          "query_mse": 0.873245629648915,
+          "recovery_mse": 0.7454006547328479,
+          "pred_sd": 0.6444207031094255
+        },
+        "law_proto": {
+          "query_mse": 0.40909473325234386,
+          "recovery_mse": 0.28629585412823216,
+          "pred_sd": 0.9925831801656243
+        },
+        "law_gated": {
+          "query_mse": 0.5238925771938266,
+          "recovery_mse": 0.40220089699223743,
+          "pred_sd": 0.8445351243396524
+        },
+        "law_permuted": {
+          "query_mse": 1.526729268635905,
+          "recovery_mse": 1.3882592902552602,
+          "pred_sd": 0.31907916650353074
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.005519728412540332,
+      "gated_law_rate": 0.94,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2599064727636466,
+          "recovery_mse": 1.1254321264562892,
+          "pred_sd": 2.0643209364124005e-17
+        },
+        "poly": {
+          "query_mse": 0.4291704857958967,
+          "recovery_mse": 0.29616380196043507,
+          "pred_sd": 0.8881766139083987
+        },
+        "rbf": {
+          "query_mse": 0.47058975736263425,
+          "recovery_mse": 0.34692797872117076,
+          "pred_sd": 0.8358637363344286
+        },
+        "law_dict": {
+          "query_mse": 0.5953097755334318,
+          "recovery_mse": 0.47475815336979627,
+          "pred_sd": 0.7366650997344191
+        },
+        "law_wide": {
+          "query_mse": 0.9429389463540153,
+          "recovery_mse": 0.8194797415088111,
+          "pred_sd": 0.5716421451501624
+        },
+        "law_proto": {
+          "query_mse": 0.41606197667491623,
+          "recovery_mse": 0.2917043694625457,
+          "pred_sd": 0.8546131773040179
+        },
+        "law_gated": {
+          "query_mse": 0.5980822280977207,
+          "recovery_mse": 0.47736322108593954,
+          "pred_sd": 0.7347193779954121
+        },
+        "law_permuted": {
+          "query_mse": 1.5363675038768987,
+          "recovery_mse": 1.3967161735035298,
+          "pred_sd": 0.2509193224211246
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.5068111242040265,
+      "gated_law_rate": 0.79,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2696318926689094,
+          "recovery_mse": 1.1399557943902299,
+          "pred_sd": 2.5188184871183238e-17
+        },
+        "poly": {
+          "query_mse": 1.2409857908348416,
+          "recovery_mse": 1.1112860621632983,
+          "pred_sd": 0.5275032966981171
+        },
+        "rbf": {
+          "query_mse": 1.1512312256239214,
+          "recovery_mse": 1.0338403067177493,
+          "pred_sd": 0.8204673508979229
+        },
+        "law_dict": {
+          "query_mse": 1.2188674563010184,
+          "recovery_mse": 1.0956618455636622,
+          "pred_sd": 0.5490904400553782
+        },
+        "law_wide": {
+          "query_mse": 0.965746517149621,
+          "recovery_mse": 0.8334456849940507,
+          "pred_sd": 0.5710679274268918
+        },
+        "law_proto": {
+          "query_mse": 1.450900727707907,
+          "recovery_mse": 1.3214290251795255,
+          "pred_sd": 0.6486013673384583
+        },
+        "law_gated": {
+          "query_mse": 1.2211949481516013,
+          "recovery_mse": 1.097832552033878,
+          "pred_sd": 0.5393701992318998
+        },
+        "law_permuted": {
+          "query_mse": 1.4334104407645225,
+          "recovery_mse": 1.3063034696091576,
+          "pred_sd": 0.22970465638698684
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.46,
+      "methods": {
+        "mean": {
+          "query_mse": 0.139585466079998,
+          "recovery_mse": 0.013214841805949855,
+          "pred_sd": 4.740131898106625e-18
+        },
+        "poly": {
+          "query_mse": 0.1972597040877556,
+          "recovery_mse": 0.07197669697638998,
+          "pred_sd": 0.11982952540646219
+        },
+        "rbf": {
+          "query_mse": 0.23528388118248944,
+          "recovery_mse": 0.11349569343607085,
+          "pred_sd": 0.21967229286993706
+        },
+        "law_dict": {
+          "query_mse": 0.1734211824783124,
+          "recovery_mse": 0.04731136572954622,
+          "pred_sd": 0.10240379729567539
+        },
+        "law_wide": {
+          "query_mse": 0.17129838659083454,
+          "recovery_mse": 0.04468400266333207,
+          "pred_sd": 0.09387441809706092
+        },
+        "law_proto": {
+          "query_mse": 0.19895745762230954,
+          "recovery_mse": 0.07319758545758877,
+          "pred_sd": 0.17059416565020225
+        },
+        "law_gated": {
+          "query_mse": 0.1728089207302169,
+          "recovery_mse": 0.04596471990756843,
+          "pred_sd": 0.09039828865384784
+        },
+        "law_permuted": {
+          "query_mse": 0.20689300490074572,
+          "recovery_mse": 0.0786990148958825,
+          "pred_sd": 0.12572128128300553
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.0032887132596767237,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1391423838271144,
+          "recovery_mse": 1.0333162742961581,
+          "pred_sd": 1.6653345369377347e-18
+        },
+        "poly": {
+          "query_mse": 0.1628160913561966,
+          "recovery_mse": 0.04475109047950843,
+          "pred_sd": 0.9515226595334095
+        },
+        "rbf": {
+          "query_mse": 0.17064303987866525,
+          "recovery_mse": 0.05269049369312432,
+          "pred_sd": 0.9603588649125772
+        },
+        "law_dict": {
+          "query_mse": 0.1503739786059703,
+          "recovery_mse": 0.0340560169077756,
+          "pred_sd": 0.954800069393096
+        },
+        "law_wide": {
+          "query_mse": 0.222199722624587,
+          "recovery_mse": 0.10927798041466293,
+          "pred_sd": 0.9373559440208417
+        },
+        "law_proto": {
+          "query_mse": 0.16689632026419768,
+          "recovery_mse": 0.04920117072581754,
+          "pred_sd": 0.9499328228502861
+        },
+        "law_gated": {
+          "query_mse": 0.1503739786059703,
+          "recovery_mse": 0.0340560169077756,
+          "pred_sd": 0.954800069393096
+        },
+        "law_permuted": {
+          "query_mse": 1.1966904354667527,
+          "recovery_mse": 1.0902388045666989,
+          "pred_sd": 0.14258550618508303
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.005495791856269281,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.0991344302693007,
+          "recovery_mse": 0.9841479973064823,
+          "pred_sd": 3.469446951953614e-18
+        },
+        "poly": {
+          "query_mse": 0.14522716238516062,
+          "recovery_mse": 0.026481471886174855,
+          "pred_sd": 0.9254048155364855
+        },
+        "rbf": {
+          "query_mse": 0.17504212563216773,
+          "recovery_mse": 0.05533792139859333,
+          "pred_sd": 0.9145036295362752
+        },
+        "law_dict": {
+          "query_mse": 0.18186007552348518,
+          "recovery_mse": 0.06404666437184912,
+          "pred_sd": 0.9082110601914114
+        },
+        "law_wide": {
+          "query_mse": 0.2873757912110188,
+          "recovery_mse": 0.1715758926552161,
+          "pred_sd": 0.8771107352886802
+        },
+        "law_proto": {
+          "query_mse": 0.2879247495352021,
+          "recovery_mse": 0.16651723841902938,
+          "pred_sd": 0.8580346555113553
+        },
+        "law_gated": {
+          "query_mse": 0.18186007552348518,
+          "recovery_mse": 0.06404666437184912,
+          "pred_sd": 0.9082110601914114
+        },
+        "law_permuted": {
+          "query_mse": 1.118843888923985,
+          "recovery_mse": 1.0066590963403979,
+          "pred_sd": 0.13989497707317444
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.4480030611460618,
+      "gated_law_rate": 0.87,
+      "methods": {
+        "mean": {
+          "query_mse": 1.146663530302494,
+          "recovery_mse": 1.0249885445740452,
+          "pred_sd": 2.012279232133096e-18
+        },
+        "poly": {
+          "query_mse": 0.8206580481746901,
+          "recovery_mse": 0.7039933575138019,
+          "pred_sd": 0.6003975295896935
+        },
+        "rbf": {
+          "query_mse": 0.3122396816084083,
+          "recovery_mse": 0.18700437462684844,
+          "pred_sd": 0.928394922312733
+        },
+        "law_dict": {
+          "query_mse": 0.7071989434703673,
+          "recovery_mse": 0.58778254650189,
+          "pred_sd": 0.6537216080819871
+        },
+        "law_wide": {
+          "query_mse": 0.4450446828614436,
+          "recovery_mse": 0.31367281690378834,
+          "pred_sd": 0.8855175963479961
+        },
+        "law_proto": {
+          "query_mse": 0.8571519079831182,
+          "recovery_mse": 0.7400127057472574,
+          "pred_sd": 0.5983992663203879
+        },
+        "law_gated": {
+          "query_mse": 0.7099511216285675,
+          "recovery_mse": 0.5901671061482769,
+          "pred_sd": 0.6430501737445011
+        },
+        "law_permuted": {
+          "query_mse": 1.1893655895979838,
+          "recovery_mse": 1.065328271177731,
+          "pred_sd": 0.148613394340016
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.33,
+      "methods": {
+        "mean": {
+          "query_mse": 0.12032304222655622,
+          "recovery_mse": 0.004179777192409333,
+          "pred_sd": 8.673617379884035e-19
+        },
+        "poly": {
+          "query_mse": 0.12857933210091774,
+          "recovery_mse": 0.012586228250428187,
+          "pred_sd": 0.06025691715842598
+        },
+        "rbf": {
+          "query_mse": 0.14938055997824798,
+          "recovery_mse": 0.03182560889573567,
+          "pred_sd": 0.11771363289112355
+        },
+        "law_dict": {
+          "query_mse": 0.12802236378479195,
+          "recovery_mse": 0.011857705710958552,
+          "pred_sd": 0.05742253750314567
+        },
+        "law_wide": {
+          "query_mse": 0.15963961286945655,
+          "recovery_mse": 0.04280207640381015,
+          "pred_sd": 0.08875483418645143
+        },
+        "law_proto": {
+          "query_mse": 0.12989104396080628,
+          "recovery_mse": 0.015492666071663526,
+          "pred_sd": 0.08768775067007503
+        },
+        "law_gated": {
+          "query_mse": 0.12723086697314043,
+          "recovery_mse": 0.01121950907700242,
+          "pred_sd": 0.03864031546554689
+        },
+        "law_permuted": {
+          "query_mse": 0.12347173479423847,
+          "recovery_mse": 0.0072713900010291455,
+          "pred_sd": 0.04447339539251329
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.003293713369881756,
+      "gated_law_rate": 0.98,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2259305074520837,
+          "recovery_mse": 1.116300128138255,
+          "pred_sd": 1.672273430841642e-17
+        },
+        "poly": {
+          "query_mse": 0.33542928308412057,
+          "recovery_mse": 0.2078870667778974,
+          "pred_sd": 0.8760143530362043
+        },
+        "rbf": {
+          "query_mse": 0.350224119653735,
+          "recovery_mse": 0.22718627306918251,
+          "pred_sd": 0.8841308315245532
+        },
+        "law_dict": {
+          "query_mse": 0.5298764354965159,
+          "recovery_mse": 0.40388252331586844,
+          "pred_sd": 0.8138892874639752
+        },
+        "law_wide": {
+          "query_mse": 0.7650689685207912,
+          "recovery_mse": 0.6475819649835034,
+          "pred_sd": 0.6469888996528533
+        },
+        "law_proto": {
+          "query_mse": 0.27310778579391487,
+          "recovery_mse": 0.14985871639745368,
+          "pred_sd": 0.9156818898769319
+        },
+        "law_gated": {
+          "query_mse": 0.5309996018171499,
+          "recovery_mse": 0.40503685848515986,
+          "pred_sd": 0.813079312265414
+        },
+        "law_permuted": {
+          "query_mse": 1.541503327145272,
+          "recovery_mse": 1.4313647774904528,
+          "pred_sd": 0.3547604121970155
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.005793891568149643,
+      "gated_law_rate": 0.95,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2341841274258534,
+          "recovery_mse": 1.105586127520956,
+          "pred_sd": 1.8110513089197865e-17
+        },
+        "poly": {
+          "query_mse": 0.5040694795571731,
+          "recovery_mse": 0.3823605685371795,
+          "pred_sd": 0.9608236994539955
+        },
+        "rbf": {
+          "query_mse": 0.45203648161502263,
+          "recovery_mse": 0.3294329095018716,
+          "pred_sd": 0.8948412382631116
+        },
+        "law_dict": {
+          "query_mse": 0.5616615162046565,
+          "recovery_mse": 0.4432583396106536,
+          "pred_sd": 0.7822416653008338
+        },
+        "law_wide": {
+          "query_mse": 0.86301937515847,
+          "recovery_mse": 0.7404167185901123,
+          "pred_sd": 0.5946050451110895
+        },
+        "law_proto": {
+          "query_mse": 0.44202718673323704,
+          "recovery_mse": 0.3226233614393093,
+          "pred_sd": 0.8311977630385499
+        },
+        "law_gated": {
+          "query_mse": 0.5661724377743925,
+          "recovery_mse": 0.4480979900694572,
+          "pred_sd": 0.7788465422581659
+        },
+        "law_permuted": {
+          "query_mse": 1.3828689702002126,
+          "recovery_mse": 1.2503419580713642,
+          "pred_sd": 0.19423702731699324
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.45137145947212653,
+      "gated_law_rate": 0.77,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2954052423745137,
+          "recovery_mse": 1.158943641051697,
+          "pred_sd": 1.5404344466674048e-17
+        },
+        "poly": {
+          "query_mse": 1.1669805414753982,
+          "recovery_mse": 1.042715525580545,
+          "pred_sd": 0.4677591759849291
+        },
+        "rbf": {
+          "query_mse": 0.9831916261703568,
+          "recovery_mse": 0.8584669908350377,
+          "pred_sd": 0.884329862698612
+        },
+        "law_dict": {
+          "query_mse": 1.1072338558405608,
+          "recovery_mse": 0.9754617598574841,
+          "pred_sd": 0.5315147319641772
+        },
+        "law_wide": {
+          "query_mse": 0.842475205566364,
+          "recovery_mse": 0.7152658285457651,
+          "pred_sd": 0.6208647568137258
+        },
+        "law_proto": {
+          "query_mse": 1.159497878194169,
+          "recovery_mse": 1.0372320154532497,
+          "pred_sd": 0.679830274966775
+        },
+        "law_gated": {
+          "query_mse": 1.1125502578625948,
+          "recovery_mse": 0.9804957638908796,
+          "pred_sd": 0.5196395340574604
+        },
+        "law_permuted": {
+          "query_mse": 1.5480879412744712,
+          "recovery_mse": 1.4123880298110452,
+          "pred_sd": 0.21423828017671556
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.4,
+      "methods": {
+        "mean": {
+          "query_mse": 0.13959025399030595,
+          "recovery_mse": 0.01630547560623008,
+          "pred_sd": 5.30825383648903e-18
+        },
+        "poly": {
+          "query_mse": 0.16211217335173825,
+          "recovery_mse": 0.039075284596196636,
+          "pred_sd": 0.09062727353217563
+        },
+        "rbf": {
+          "query_mse": 0.2614741004689041,
+          "recovery_mse": 0.1367240312712195,
+          "pred_sd": 0.216344491908665
+        },
+        "law_dict": {
+          "query_mse": 0.21529130917164402,
+          "recovery_mse": 0.08873951247094639,
+          "pred_sd": 0.11409696735190002
+        },
+        "law_wide": {
+          "query_mse": 0.17330949919414773,
+          "recovery_mse": 0.04841033081649585,
+          "pred_sd": 0.10674688323725334
+        },
+        "law_proto": {
+          "query_mse": 0.18452773069787856,
+          "recovery_mse": 0.06070929433301738,
+          "pred_sd": 0.15623909607088202
+        },
+        "law_gated": {
+          "query_mse": 0.21031604843052204,
+          "recovery_mse": 0.08478027762535632,
+          "pred_sd": 0.09824760313736912
+        },
+        "law_permuted": {
+          "query_mse": 0.18548819256048155,
+          "recovery_mse": 0.06008879285692162,
+          "pred_sd": 0.1125310245454804
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.004145544416799714,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1511314701481294,
+          "recovery_mse": 1.0257951758373132,
+          "pred_sd": 2.4286128663675298e-18
+        },
+        "poly": {
+          "query_mse": 0.1818148594812644,
+          "recovery_mse": 0.05670103742136044,
+          "pred_sd": 0.9450347467418969
+        },
+        "rbf": {
+          "query_mse": 0.19197913243690326,
+          "recovery_mse": 0.06928985854425745,
+          "pred_sd": 0.9663149229266698
+        },
+        "law_dict": {
+          "query_mse": 0.18489695923850277,
+          "recovery_mse": 0.05865685583910027,
+          "pred_sd": 0.9354418781484783
+        },
+        "law_wide": {
+          "query_mse": 0.2854234227643861,
+          "recovery_mse": 0.1628056316799646,
+          "pred_sd": 0.9439334978940351
+        },
+        "law_proto": {
+          "query_mse": 0.16931232929522053,
+          "recovery_mse": 0.04270004531162812,
+          "pred_sd": 0.9550853796557383
+        },
+        "law_gated": {
+          "query_mse": 0.18489695923850277,
+          "recovery_mse": 0.05865685583910027,
+          "pred_sd": 0.9354418781484783
+        },
+        "law_permuted": {
+          "query_mse": 1.2548991106421123,
+          "recovery_mse": 1.1284027952338087,
+          "pred_sd": 0.19186676342075323
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.006225597715192722,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.0967811277347064,
+          "recovery_mse": 1.0002821427032758,
+          "pred_sd": 3.0531133177191805e-18
+        },
+        "poly": {
+          "query_mse": 0.14530097021465244,
+          "recovery_mse": 0.023098737484972567,
+          "pred_sd": 0.9468417614304261
+        },
+        "rbf": {
+          "query_mse": 0.18082866846640344,
+          "recovery_mse": 0.061068310567519574,
+          "pred_sd": 0.9313514829148225
+        },
+        "law_dict": {
+          "query_mse": 0.1667510817473206,
+          "recovery_mse": 0.04672770315779544,
+          "pred_sd": 0.9304289703741904
+        },
+        "law_wide": {
+          "query_mse": 0.2972943382598868,
+          "recovery_mse": 0.17925589866352218,
+          "pred_sd": 0.8965398414733927
+        },
+        "law_proto": {
+          "query_mse": 0.28178845358963955,
+          "recovery_mse": 0.16299194758778504,
+          "pred_sd": 0.871151441089265
+        },
+        "law_gated": {
+          "query_mse": 0.1667510817473206,
+          "recovery_mse": 0.04672770315779544,
+          "pred_sd": 0.9304289703741904
+        },
+        "law_permuted": {
+          "query_mse": 1.1528892978252663,
+          "recovery_mse": 1.0580973148767892,
+          "pred_sd": 0.15043820259572285
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.5383492947349968,
+      "gated_law_rate": 0.86,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1518615550919749,
+          "recovery_mse": 1.0370949230583022,
+          "pred_sd": 1.3877787807814458e-18
+        },
+        "poly": {
+          "query_mse": 0.9041500255261589,
+          "recovery_mse": 0.79202024479377,
+          "pred_sd": 0.5040219459896061
+        },
+        "rbf": {
+          "query_mse": 0.34844667643366295,
+          "recovery_mse": 0.23180795898270395,
+          "pred_sd": 0.943304638711897
+        },
+        "law_dict": {
+          "query_mse": 0.7847399209565161,
+          "recovery_mse": 0.6626908508038853,
+          "pred_sd": 0.5610929348829841
+        },
+        "law_wide": {
+          "query_mse": 0.4422516172766558,
+          "recovery_mse": 0.321821019163872,
+          "pred_sd": 0.8541882671591826
+        },
+        "law_proto": {
+          "query_mse": 0.9418070749172363,
+          "recovery_mse": 0.8302797116817696,
+          "pred_sd": 0.5109200387276783
+        },
+        "law_gated": {
+          "query_mse": 0.7856119489126128,
+          "recovery_mse": 0.6633946944818156,
+          "pred_sd": 0.5499857901826697
+        },
+        "law_permuted": {
+          "query_mse": 1.1979378577749487,
+          "recovery_mse": 1.0828878647298652,
+          "pred_sd": 0.12575595078380217
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.36,
+      "methods": {
+        "mean": {
+          "query_mse": 0.13084190693322834,
+          "recovery_mse": 0.004439410080833148,
+          "pred_sd": 1.6653345369377347e-18
+        },
+        "poly": {
+          "query_mse": 0.14282251490307407,
+          "recovery_mse": 0.01445470571896709,
+          "pred_sd": 0.0639324308530885
+        },
+        "rbf": {
+          "query_mse": 0.16364488189454282,
+          "recovery_mse": 0.03569727904224621,
+          "pred_sd": 0.1357977616962077
+        },
+        "law_dict": {
+          "query_mse": 0.13651961025559597,
+          "recovery_mse": 0.00981407978254898,
+          "pred_sd": 0.051272166705577354
+        },
+        "law_wide": {
+          "query_mse": 0.1395944302321385,
+          "recovery_mse": 0.012567227113432,
+          "pred_sd": 0.0694099941421224
+        },
+        "law_proto": {
+          "query_mse": 0.14416940947168247,
+          "recovery_mse": 0.016060114986203827,
+          "pred_sd": 0.09013590984187993
+        },
+        "law_gated": {
+          "query_mse": 0.13579802025055251,
+          "recovery_mse": 0.009324516663476633,
+          "pred_sd": 0.03371800901441976
+        },
+        "law_permuted": {
+          "query_mse": 0.13592361641330533,
+          "recovery_mse": 0.009639458423284494,
+          "pred_sd": 0.049350887820571857
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.003137587723595286,
+      "gated_law_rate": 0.95,
+      "methods": {
+        "mean": {
+          "query_mse": 1.218961479741061,
+          "recovery_mse": 1.0950895259438587,
+          "pred_sd": 1.3045120539345589e-17
+        },
+        "poly": {
+          "query_mse": 0.3542010320704962,
+          "recovery_mse": 0.2334613744577944,
+          "pred_sd": 0.8766016419842653
+        },
+        "rbf": {
+          "query_mse": 0.3458463250501208,
+          "recovery_mse": 0.2275988902874995,
+          "pred_sd": 0.918107279011096
+        },
+        "law_dict": {
+          "query_mse": 0.4935584237457739,
+          "recovery_mse": 0.36942764820967516,
+          "pred_sd": 0.7942841318615375
+        },
+        "law_wide": {
+          "query_mse": 0.7911163238502381,
+          "recovery_mse": 0.6682403311950026,
+          "pred_sd": 0.6197135200511912
+        },
+        "law_proto": {
+          "query_mse": 0.29455927014648214,
+          "recovery_mse": 0.17082642023288908,
+          "pred_sd": 0.9504883008803648
+        },
+        "law_gated": {
+          "query_mse": 0.4994410618599705,
+          "recovery_mse": 0.3752985511320492,
+          "pred_sd": 0.7911961486281273
+        },
+        "law_permuted": {
+          "query_mse": 1.7443404773106803,
+          "recovery_mse": 1.6230777610700429,
+          "pred_sd": 0.3224475806089781
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.006370154317062668,
+      "gated_law_rate": 0.95,
+      "methods": {
+        "mean": {
+          "query_mse": 1.228444619950378,
+          "recovery_mse": 1.106494617618538,
+          "pred_sd": 1.772887392448297e-17
+        },
+        "poly": {
+          "query_mse": 0.4682260306243427,
+          "recovery_mse": 0.34571738565883775,
+          "pred_sd": 0.927436327889604
+        },
+        "rbf": {
+          "query_mse": 0.5132339246712818,
+          "recovery_mse": 0.38820016724444323,
+          "pred_sd": 0.8649110271454833
+        },
+        "law_dict": {
+          "query_mse": 0.5474740120749056,
+          "recovery_mse": 0.4256684463259613,
+          "pred_sd": 0.7714394005854089
+        },
+        "law_wide": {
+          "query_mse": 0.8163519251031284,
+          "recovery_mse": 0.6941339130909528,
+          "pred_sd": 0.598149393309926
+        },
+        "law_proto": {
+          "query_mse": 0.4995341665155715,
+          "recovery_mse": 0.37563116150849546,
+          "pred_sd": 0.8963456534807065
+        },
+        "law_gated": {
+          "query_mse": 0.5510443922360578,
+          "recovery_mse": 0.4293481036961645,
+          "pred_sd": 0.7690467188838365
+        },
+        "law_permuted": {
+          "query_mse": 1.7296519980725658,
+          "recovery_mse": 1.5988141221802241,
+          "pred_sd": 0.38092817852285754
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.5175285273099524,
+      "gated_law_rate": 0.7,
+      "methods": {
+        "mean": {
+          "query_mse": 1.3344953143126623,
+          "recovery_mse": 1.2074354119408484,
+          "pred_sd": 9.471590178833367e-18
+        },
+        "poly": {
+          "query_mse": 1.4107021362862553,
+          "recovery_mse": 1.291682057575604,
+          "pred_sd": 0.4773545168366141
+        },
+        "rbf": {
+          "query_mse": 1.2883131248176098,
+          "recovery_mse": 1.1794524679436917,
+          "pred_sd": 0.9018575272392942
+        },
+        "law_dict": {
+          "query_mse": 1.560012998793412,
+          "recovery_mse": 1.4397308114083125,
+          "pred_sd": 0.6340165409933988
+        },
+        "law_wide": {
+          "query_mse": 0.9345406003557284,
+          "recovery_mse": 0.8113664001037546,
+          "pred_sd": 0.6402850025299
+        },
+        "law_proto": {
+          "query_mse": 1.399611831242466,
+          "recovery_mse": 1.277722610319802,
+          "pred_sd": 0.6085932732976417
+        },
+        "law_gated": {
+          "query_mse": 1.5414105695592546,
+          "recovery_mse": 1.4201189953918811,
+          "pred_sd": 0.6057292913946815
+        },
+        "law_permuted": {
+          "query_mse": 1.690834095615905,
+          "recovery_mse": 1.565793107498714,
+          "pred_sd": 0.3127801674675625
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.49,
+      "methods": {
+        "mean": {
+          "query_mse": 0.13614571050596788,
+          "recovery_mse": 0.01155286331746236,
+          "pred_sd": 4.076600168545497e-18
+        },
+        "poly": {
+          "query_mse": 0.18665035355942197,
+          "recovery_mse": 0.06335153478360586,
+          "pred_sd": 0.11022551818200442
+        },
+        "rbf": {
+          "query_mse": 0.2410081795720201,
+          "recovery_mse": 0.1197887057947961,
+          "pred_sd": 0.24777595205416353
+        },
+        "law_dict": {
+          "query_mse": 0.19139317328546185,
+          "recovery_mse": 0.06530061665730696,
+          "pred_sd": 0.12174796705470035
+        },
+        "law_wide": {
+          "query_mse": 0.1711749095689404,
+          "recovery_mse": 0.048896616049200106,
+          "pred_sd": 0.11942353504674358
+        },
+        "law_proto": {
+          "query_mse": 0.19559008668927005,
+          "recovery_mse": 0.06922154544247189,
+          "pred_sd": 0.1716951727777544
+        },
+        "law_gated": {
+          "query_mse": 0.1914638417458168,
+          "recovery_mse": 0.06510941157570098,
+          "pred_sd": 0.11340982916866066
+        },
+        "law_permuted": {
+          "query_mse": 0.1667739890604061,
+          "recovery_mse": 0.04654941378351467,
+          "pred_sd": 0.09794161045741913
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.005697500764992441,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.181592086861326,
+          "recovery_mse": 1.0411204422858509,
+          "pred_sd": 3.608224830031759e-18
+        },
+        "poly": {
+          "query_mse": 0.1780781490873106,
+          "recovery_mse": 0.05591329513620896,
+          "pred_sd": 0.9253334113478583
+        },
+        "rbf": {
+          "query_mse": 0.18705825110728316,
+          "recovery_mse": 0.06414242705091044,
+          "pred_sd": 0.9473540739238695
+        },
+        "law_dict": {
+          "query_mse": 0.1640086227040263,
+          "recovery_mse": 0.04454515733775282,
+          "pred_sd": 0.9305836214718177
+        },
+        "law_wide": {
+          "query_mse": 0.2773409468669257,
+          "recovery_mse": 0.1508533250635257,
+          "pred_sd": 0.8882756263246909
+        },
+        "law_proto": {
+          "query_mse": 0.16471849740488284,
+          "recovery_mse": 0.045039575130442086,
+          "pred_sd": 0.9339034043768012
+        },
+        "law_gated": {
+          "query_mse": 0.1640086227040263,
+          "recovery_mse": 0.04454515733775282,
+          "pred_sd": 0.9305836214718177
+        },
+        "law_permuted": {
+          "query_mse": 1.2417408397074465,
+          "recovery_mse": 1.0998841407185054,
+          "pred_sd": 0.14526225027033685
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.006096467397998362,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.119023192077401,
+          "recovery_mse": 0.9830395767438235,
+          "pred_sd": 3.469446951953614e-18
+        },
+        "poly": {
+          "query_mse": 0.15260761522387745,
+          "recovery_mse": 0.02675448568392635,
+          "pred_sd": 0.9471922957676425
+        },
+        "rbf": {
+          "query_mse": 0.21727531010591553,
+          "recovery_mse": 0.09089203767663662,
+          "pred_sd": 0.9467196518788006
+        },
+        "law_dict": {
+          "query_mse": 0.17170858561779467,
+          "recovery_mse": 0.04849487525301686,
+          "pred_sd": 0.9201732717922616
+        },
+        "law_wide": {
+          "query_mse": 0.27075996992075324,
+          "recovery_mse": 0.1443855944899113,
+          "pred_sd": 0.9002504388800555
+        },
+        "law_proto": {
+          "query_mse": 0.24455689292960373,
+          "recovery_mse": 0.11413303506239503,
+          "pred_sd": 0.9032736767330937
+        },
+        "law_gated": {
+          "query_mse": 0.17170858561779467,
+          "recovery_mse": 0.04849487525301686,
+          "pred_sd": 0.9201732717922616
+        },
+        "law_permuted": {
+          "query_mse": 1.1726651714593337,
+          "recovery_mse": 1.03403703440851,
+          "pred_sd": 0.16827611625687872
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.5043137791989786,
+      "gated_law_rate": 0.83,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1772353002616947,
+          "recovery_mse": 1.060857021998149,
+          "pred_sd": 8.326672684688674e-19
+        },
+        "poly": {
+          "query_mse": 0.884246156087601,
+          "recovery_mse": 0.7633483502261409,
+          "pred_sd": 0.5227210679042059
+        },
+        "rbf": {
+          "query_mse": 0.33574395173863686,
+          "recovery_mse": 0.2133125114803258,
+          "pred_sd": 0.9409902389206434
+        },
+        "law_dict": {
+          "query_mse": 0.7632794248557303,
+          "recovery_mse": 0.6368337609017247,
+          "pred_sd": 0.5848787987741132
+        },
+        "law_wide": {
+          "query_mse": 0.49273830722291817,
+          "recovery_mse": 0.3734012045442583,
+          "pred_sd": 0.8475295812401897
+        },
+        "law_proto": {
+          "query_mse": 0.9158575508628691,
+          "recovery_mse": 0.7913043028816399,
+          "pred_sd": 0.5077148958037214
+        },
+        "law_gated": {
+          "query_mse": 0.7637637837555111,
+          "recovery_mse": 0.6379541657258762,
+          "pred_sd": 0.5702445192480908
+        },
+        "law_permuted": {
+          "query_mse": 1.2036270089768228,
+          "recovery_mse": 1.086570250392284,
+          "pred_sd": 0.17820351409476629
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.44,
+      "methods": {
+        "mean": {
+          "query_mse": 0.12593863739967343,
+          "recovery_mse": 0.005127265852542466,
+          "pred_sd": 7.632783294297951e-19
+        },
+        "poly": {
+          "query_mse": 0.1385983564127971,
+          "recovery_mse": 0.01645427808992337,
+          "pred_sd": 0.06846410688072199
+        },
+        "rbf": {
+          "query_mse": 0.1546311531639951,
+          "recovery_mse": 0.03198916180028901,
+          "pred_sd": 0.11740422117682181
+        },
+        "law_dict": {
+          "query_mse": 0.13772368726357279,
+          "recovery_mse": 0.016438920776384786,
+          "pred_sd": 0.06025922645870411
+        },
+        "law_wide": {
+          "query_mse": 0.1343470658541169,
+          "recovery_mse": 0.013462192008402936,
+          "pred_sd": 0.06731039014526961
+        },
+        "law_proto": {
+          "query_mse": 0.13897895122659285,
+          "recovery_mse": 0.017949534792042192,
+          "pred_sd": 0.09412580711724088
+        },
+        "law_gated": {
+          "query_mse": 0.1371285571009086,
+          "recovery_mse": 0.015979689051774562,
+          "pred_sd": 0.04576851527908737
+        },
+        "law_permuted": {
+          "query_mse": 0.1340992846560601,
+          "recovery_mse": 0.014810487268982066,
+          "pred_sd": 0.055097452092337316
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.0035883230481208745,
+      "gated_law_rate": 0.99,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2189007541397074,
+          "recovery_mse": 1.091639685863126,
+          "pred_sd": 1.3704315460216777e-17
+        },
+        "poly": {
+          "query_mse": 0.2941151239175421,
+          "recovery_mse": 0.169611225933661,
+          "pred_sd": 0.9299315086974507
+        },
+        "rbf": {
+          "query_mse": 0.42240132708711664,
+          "recovery_mse": 0.2940857246925555,
+          "pred_sd": 0.9242161251276171
+        },
+        "law_dict": {
+          "query_mse": 0.5302146059390977,
+          "recovery_mse": 0.40339103455402303,
+          "pred_sd": 0.8329644815582148
+        },
+        "law_wide": {
+          "query_mse": 0.9228724457079638,
+          "recovery_mse": 0.7925941449984074,
+          "pred_sd": 0.6383939662623832
+        },
+        "law_proto": {
+          "query_mse": 0.2816364822645793,
+          "recovery_mse": 0.1612398731651105,
+          "pred_sd": 0.9470482296416882
+        },
+        "law_gated": {
+          "query_mse": 0.5316928113004706,
+          "recovery_mse": 0.40483299732591255,
+          "pred_sd": 0.8320998824043896
+        },
+        "law_permuted": {
+          "query_mse": 1.432790348894503,
+          "recovery_mse": 1.3158379632544994,
+          "pred_sd": 0.2500328248461577
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.004767707263706936,
+      "gated_law_rate": 0.95,
+      "methods": {
+        "mean": {
+          "query_mse": 1.267157147853005,
+          "recovery_mse": 1.1268869191778486,
+          "pred_sd": 1.502270530195915e-17
+        },
+        "poly": {
+          "query_mse": 0.3998500094293453,
+          "recovery_mse": 0.2761352417720438,
+          "pred_sd": 0.9184283178346696
+        },
+        "rbf": {
+          "query_mse": 0.4668313633297916,
+          "recovery_mse": 0.3483479038941638,
+          "pred_sd": 0.9458799325088943
+        },
+        "law_dict": {
+          "query_mse": 0.48580811729666684,
+          "recovery_mse": 0.365815744094275,
+          "pred_sd": 0.8268205814549523
+        },
+        "law_wide": {
+          "query_mse": 0.829158075443006,
+          "recovery_mse": 0.6973365328955349,
+          "pred_sd": 0.6636452603465739
+        },
+        "law_proto": {
+          "query_mse": 0.43125485294493926,
+          "recovery_mse": 0.31158915371511026,
+          "pred_sd": 0.9101619084798847
+        },
+        "law_gated": {
+          "query_mse": 0.48960224523163026,
+          "recovery_mse": 0.36965308153461174,
+          "pred_sd": 0.8242363673461406
+        },
+        "law_permuted": {
+          "query_mse": 1.3246397092192117,
+          "recovery_mse": 1.1896561442752738,
+          "pred_sd": 0.25431049039638637
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.5299894572316913,
+      "gated_law_rate": 0.71,
+      "methods": {
+        "mean": {
+          "query_mse": 1.246445314450671,
+          "recovery_mse": 1.1465099009729263,
+          "pred_sd": 1.8943180357666733e-17
+        },
+        "poly": {
+          "query_mse": 1.3392164075579924,
+          "recovery_mse": 1.2333076388865098,
+          "pred_sd": 0.5394421617060327
+        },
+        "rbf": {
+          "query_mse": 0.9807921577349018,
+          "recovery_mse": 0.8609772284365147,
+          "pred_sd": 0.7707437849659498
+        },
+        "law_dict": {
+          "query_mse": 1.3874886714705212,
+          "recovery_mse": 1.2691206608792398,
+          "pred_sd": 0.5379160920603093
+        },
+        "law_wide": {
+          "query_mse": 0.9499235153126279,
+          "recovery_mse": 0.8500329163656586,
+          "pred_sd": 0.5875052709782463
+        },
+        "law_proto": {
+          "query_mse": 1.326864528621851,
+          "recovery_mse": 1.2142847544359103,
+          "pred_sd": 0.6038960373503669
+        },
+        "law_gated": {
+          "query_mse": 1.3933296757309135,
+          "recovery_mse": 1.274163024038404,
+          "pred_sd": 0.5236965301799974
+        },
+        "law_permuted": {
+          "query_mse": 1.6434216091333826,
+          "recovery_mse": 1.5419328690593619,
+          "pred_sd": 0.291535437062361
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.47,
+      "methods": {
+        "mean": {
+          "query_mse": 0.13654005523087023,
+          "recovery_mse": 0.017380116795158863,
+          "pred_sd": 6.366435156834882e-18
+        },
+        "poly": {
+          "query_mse": 0.18925413976342592,
+          "recovery_mse": 0.06676834225807249,
+          "pred_sd": 0.11289752556164069
+        },
+        "rbf": {
+          "query_mse": 0.23509013318290303,
+          "recovery_mse": 0.11104393635047886,
+          "pred_sd": 0.21161331607203643
+        },
+        "law_dict": {
+          "query_mse": 0.17638649067055404,
+          "recovery_mse": 0.05575137053419912,
+          "pred_sd": 0.10139436912390806
+        },
+        "law_wide": {
+          "query_mse": 0.1722690334670272,
+          "recovery_mse": 0.054142848191219214,
+          "pred_sd": 0.11379572476423414
+        },
+        "law_proto": {
+          "query_mse": 0.1905049653668521,
+          "recovery_mse": 0.07062513859727078,
+          "pred_sd": 0.16652585630952962
+        },
+        "law_gated": {
+          "query_mse": 0.17602201628928385,
+          "recovery_mse": 0.05560693520968763,
+          "pred_sd": 0.0914537676773861
+        },
+        "law_permuted": {
+          "query_mse": 0.1863103004291385,
+          "recovery_mse": 0.06812586581672343,
+          "pred_sd": 0.12803932796418102
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.002900656859321026,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1263058417099316,
+          "recovery_mse": 1.0203249511741974,
+          "pred_sd": 3.3306690738754695e-18
+        },
+        "poly": {
+          "query_mse": 0.1862936402934395,
+          "recovery_mse": 0.06232746298830854,
+          "pred_sd": 0.94987479842934
+        },
+        "rbf": {
+          "query_mse": 0.19917054599712206,
+          "recovery_mse": 0.07579370764947854,
+          "pred_sd": 0.9636166350704604
+        },
+        "law_dict": {
+          "query_mse": 0.171968663800003,
+          "recovery_mse": 0.045243779334038906,
+          "pred_sd": 0.96071521549375
+        },
+        "law_wide": {
+          "query_mse": 0.30047672497979006,
+          "recovery_mse": 0.17395857456503067,
+          "pred_sd": 0.9375306896731719
+        },
+        "law_proto": {
+          "query_mse": 0.17903161900368075,
+          "recovery_mse": 0.05190204686686895,
+          "pred_sd": 0.9578999995176934
+        },
+        "law_gated": {
+          "query_mse": 0.171968663800003,
+          "recovery_mse": 0.045243779334038906,
+          "pred_sd": 0.96071521549375
+        },
+        "law_permuted": {
+          "query_mse": 1.1424466821035666,
+          "recovery_mse": 1.0386586436595031,
+          "pred_sd": 0.14207227343153672
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.005107614438270493,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.139635407737068,
+          "recovery_mse": 0.999183567291443,
+          "pred_sd": 2.983724378680108e-18
+        },
+        "poly": {
+          "query_mse": 0.15590346586338943,
+          "recovery_mse": 0.027106428033408334,
+          "pred_sd": 0.9590036851386593
+        },
+        "rbf": {
+          "query_mse": 0.18795208063795993,
+          "recovery_mse": 0.05952990817739522,
+          "pred_sd": 0.936884121220916
+        },
+        "law_dict": {
+          "query_mse": 0.17332555619125473,
+          "recovery_mse": 0.044125179832192656,
+          "pred_sd": 0.9378362858632578
+        },
+        "law_wide": {
+          "query_mse": 0.27534591983723433,
+          "recovery_mse": 0.14573798871510013,
+          "pred_sd": 0.9074924882344684
+        },
+        "law_proto": {
+          "query_mse": 0.2731663504544583,
+          "recovery_mse": 0.14528886031017416,
+          "pred_sd": 0.8866158089245394
+        },
+        "law_gated": {
+          "query_mse": 0.17332555619125473,
+          "recovery_mse": 0.044125179832192656,
+          "pred_sd": 0.9378362858632578
+        },
+        "law_permuted": {
+          "query_mse": 1.2030735439561342,
+          "recovery_mse": 1.0644216517708625,
+          "pred_sd": 0.16994582902281155
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.5576921812323717,
+      "gated_law_rate": 0.74,
+      "methods": {
+        "mean": {
+          "query_mse": 1.192363179640259,
+          "recovery_mse": 1.073521570631428,
+          "pred_sd": 2.2898349882893855e-18
+        },
+        "poly": {
+          "query_mse": 0.9435410404606902,
+          "recovery_mse": 0.8220485115790137,
+          "pred_sd": 0.514746559117891
+        },
+        "rbf": {
+          "query_mse": 0.3493305378273155,
+          "recovery_mse": 0.22838310750735835,
+          "pred_sd": 0.9839392752200434
+        },
+        "law_dict": {
+          "query_mse": 0.791027301891427,
+          "recovery_mse": 0.6683332983620751,
+          "pred_sd": 0.5358431762481402
+        },
+        "law_wide": {
+          "query_mse": 0.4089644355196942,
+          "recovery_mse": 0.29370843360202387,
+          "pred_sd": 0.8879625471847619
+        },
+        "law_proto": {
+          "query_mse": 0.9368111524818517,
+          "recovery_mse": 0.8166066954177902,
+          "pred_sd": 0.5603608131149251
+        },
+        "law_gated": {
+          "query_mse": 0.7966207593919363,
+          "recovery_mse": 0.6740645208031159,
+          "pred_sd": 0.511777133388427
+        },
+        "law_permuted": {
+          "query_mse": 1.2508933170373562,
+          "recovery_mse": 1.1291672090508202,
+          "pred_sd": 0.17625051413712267
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.31,
+      "methods": {
+        "mean": {
+          "query_mse": 0.1288868419675911,
+          "recovery_mse": 0.004705127080188466,
+          "pred_sd": 8.326672684688674e-19
+        },
+        "poly": {
+          "query_mse": 0.13577105142035756,
+          "recovery_mse": 0.011382695991911712,
+          "pred_sd": 0.05080243792126971
+        },
+        "rbf": {
+          "query_mse": 0.17202126264715273,
+          "recovery_mse": 0.04655746100617342,
+          "pred_sd": 0.12409228867952031
+        },
+        "law_dict": {
+          "query_mse": 0.1433321234723286,
+          "recovery_mse": 0.018267294921717234,
+          "pred_sd": 0.0553372274464147
+        },
+        "law_wide": {
+          "query_mse": 0.1499689446034677,
+          "recovery_mse": 0.026693353568965694,
+          "pred_sd": 0.07940027758946328
+        },
+        "law_proto": {
+          "query_mse": 0.13948074920890302,
+          "recovery_mse": 0.014539819008756569,
+          "pred_sd": 0.0817293487923147
+        },
+        "law_gated": {
+          "query_mse": 0.1424061099513373,
+          "recovery_mse": 0.017761332575754817,
+          "pred_sd": 0.03761099657413977
+        },
+        "law_permuted": {
+          "query_mse": 0.13868255424958623,
+          "recovery_mse": 0.015192024608238324,
+          "pred_sd": 0.06311014175184476
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.00349951776212905,
+      "gated_law_rate": 0.98,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2347671437876473,
+          "recovery_mse": 1.1167484262931189,
+          "pred_sd": 2.2759572004815708e-17
+        },
+        "poly": {
+          "query_mse": 0.3250877167900584,
+          "recovery_mse": 0.1954274977514884,
+          "pred_sd": 0.88949482040139
+        },
+        "rbf": {
+          "query_mse": 0.35109146886811493,
+          "recovery_mse": 0.21637646331761137,
+          "pred_sd": 0.8908007592418044
+        },
+        "law_dict": {
+          "query_mse": 0.5481303840842044,
+          "recovery_mse": 0.4127379167162133,
+          "pred_sd": 0.7638233282635961
+        },
+        "law_wide": {
+          "query_mse": 0.8220573828373329,
+          "recovery_mse": 0.696994899555247,
+          "pred_sd": 0.6074561155054288
+        },
+        "law_proto": {
+          "query_mse": 0.29294696071035875,
+          "recovery_mse": 0.16092451221259932,
+          "pred_sd": 0.9241081334152461
+        },
+        "law_gated": {
+          "query_mse": 0.5501609932633279,
+          "recovery_mse": 0.41464806243228947,
+          "pred_sd": 0.762835409732715
+        },
+        "law_permuted": {
+          "query_mse": 1.5439680903155422,
+          "recovery_mse": 1.4238157108105889,
+          "pred_sd": 0.24193353315878177
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.005829509755810779,
+      "gated_law_rate": 0.95,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2258853164975454,
+          "recovery_mse": 1.0808789509207803,
+          "pred_sd": 1.9984014443252817e-17
+        },
+        "poly": {
+          "query_mse": 0.4242792881417819,
+          "recovery_mse": 0.2979376685288724,
+          "pred_sd": 0.8994156057123565
+        },
+        "rbf": {
+          "query_mse": 0.47940077478158216,
+          "recovery_mse": 0.3403028635391022,
+          "pred_sd": 0.8545617863031069
+        },
+        "law_dict": {
+          "query_mse": 0.5411889484474032,
+          "recovery_mse": 0.39892097602946636,
+          "pred_sd": 0.7373014021701966
+        },
+        "law_wide": {
+          "query_mse": 0.8580337293981732,
+          "recovery_mse": 0.7154372886396401,
+          "pred_sd": 0.5993029822330321
+        },
+        "law_proto": {
+          "query_mse": 0.4269524950153308,
+          "recovery_mse": 0.29131227673647,
+          "pred_sd": 0.8492863256871932
+        },
+        "law_gated": {
+          "query_mse": 0.5440005686249644,
+          "recovery_mse": 0.4016673170765793,
+          "pred_sd": 0.7352164304630682
+        },
+        "law_permuted": {
+          "query_mse": 1.7223839876401195,
+          "recovery_mse": 1.5690627168990525,
+          "pred_sd": 0.32491273737020265
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.4919452567816924,
+      "gated_law_rate": 0.74,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2785075347614592,
+          "recovery_mse": 1.1568445115917725,
+          "pred_sd": 1.3253287356462806e-17
+        },
+        "poly": {
+          "query_mse": 1.2615695522583974,
+          "recovery_mse": 1.1350867041543806,
+          "pred_sd": 0.5020306892497338
+        },
+        "rbf": {
+          "query_mse": 0.970446615656961,
+          "recovery_mse": 0.8400636549133818,
+          "pred_sd": 0.796668956175337
+        },
+        "law_dict": {
+          "query_mse": 1.2345418846604443,
+          "recovery_mse": 1.1101208782561962,
+          "pred_sd": 0.5357240229063556
+        },
+        "law_wide": {
+          "query_mse": 0.9464792704672605,
+          "recovery_mse": 0.8181721821804228,
+          "pred_sd": 0.6268061386205082
+        },
+        "law_proto": {
+          "query_mse": 1.242961697666577,
+          "recovery_mse": 1.1141769427962063,
+          "pred_sd": 0.6510289229060737
+        },
+        "law_gated": {
+          "query_mse": 1.2346243465582176,
+          "recovery_mse": 1.1113157680043009,
+          "pred_sd": 0.5102201102210997
+        },
+        "law_permuted": {
+          "query_mse": 1.6095702610584592,
+          "recovery_mse": 1.4847667479664493,
+          "pred_sd": 0.31150159724422083
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.36,
+      "methods": {
+        "mean": {
+          "query_mse": 0.1379035315574841,
+          "recovery_mse": 0.015245827861056714,
+          "pred_sd": 5.3256010712487975e-18
+        },
+        "poly": {
+          "query_mse": 0.17652030956742798,
+          "recovery_mse": 0.052840046920863706,
+          "pred_sd": 0.09873998297849289
+        },
+        "rbf": {
+          "query_mse": 0.18709696524749134,
+          "recovery_mse": 0.06390232464789113,
+          "pred_sd": 0.17074917488257912
+        },
+        "law_dict": {
+          "query_mse": 0.17064363784007916,
+          "recovery_mse": 0.04745794098348569,
+          "pred_sd": 0.08606383851011014
+        },
+        "law_wide": {
+          "query_mse": 0.187478363549325,
+          "recovery_mse": 0.061467854731114026,
+          "pred_sd": 0.10774951049073288
+        },
+        "law_proto": {
+          "query_mse": 0.18182216745440435,
+          "recovery_mse": 0.05967232012539202,
+          "pred_sd": 0.16325549661862873
+        },
+        "law_gated": {
+          "query_mse": 0.16953112970814654,
+          "recovery_mse": 0.04667866695384532,
+          "pred_sd": 0.07361095962356014
+        },
+        "law_permuted": {
+          "query_mse": 0.19499951903756813,
+          "recovery_mse": 0.07123518528996955,
+          "pred_sd": 0.13221234316425468
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.003865301520513731,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.127905471281543,
+          "recovery_mse": 1.0093296806354786,
+          "pred_sd": 1.8041124150158794e-18
+        },
+        "poly": {
+          "query_mse": 0.17835200169064147,
+          "recovery_mse": 0.05197501726261085,
+          "pred_sd": 0.9611507823330392
+        },
+        "rbf": {
+          "query_mse": 0.18391300970730529,
+          "recovery_mse": 0.06128246461308014,
+          "pred_sd": 0.9715280602362152
+        },
+        "law_dict": {
+          "query_mse": 0.1591244181638682,
+          "recovery_mse": 0.03630673299672457,
+          "pred_sd": 0.9590899703403111
+        },
+        "law_wide": {
+          "query_mse": 0.23404959357570015,
+          "recovery_mse": 0.11167154733335587,
+          "pred_sd": 0.9254916605369685
+        },
+        "law_proto": {
+          "query_mse": 0.19043422949008326,
+          "recovery_mse": 0.06847573659123453,
+          "pred_sd": 0.9683316592609931
+        },
+        "law_gated": {
+          "query_mse": 0.1591244181638682,
+          "recovery_mse": 0.03630673299672457,
+          "pred_sd": 0.9590899703403111
+        },
+        "law_permuted": {
+          "query_mse": 1.1747081970329096,
+          "recovery_mse": 1.0539701233227345,
+          "pred_sd": 0.14711064620023795
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.006669754862232164,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1142007831159113,
+          "recovery_mse": 0.9998118514730104,
+          "pred_sd": 3.122502256758253e-18
+        },
+        "poly": {
+          "query_mse": 0.15087578834915383,
+          "recovery_mse": 0.026938361860213002,
+          "pred_sd": 0.9583132138023253
+        },
+        "rbf": {
+          "query_mse": 0.1706711346140897,
+          "recovery_mse": 0.048261458444460226,
+          "pred_sd": 0.9569981225624287
+        },
+        "law_dict": {
+          "query_mse": 0.16725720623611015,
+          "recovery_mse": 0.04482079552199369,
+          "pred_sd": 0.9421379958988934
+        },
+        "law_wide": {
+          "query_mse": 0.24821432874431873,
+          "recovery_mse": 0.12592015097059048,
+          "pred_sd": 0.927186333137729
+        },
+        "law_proto": {
+          "query_mse": 0.2642796165081122,
+          "recovery_mse": 0.14730262532578411,
+          "pred_sd": 0.9016753439656315
+        },
+        "law_gated": {
+          "query_mse": 0.16725720623611015,
+          "recovery_mse": 0.04482079552199369,
+          "pred_sd": 0.9421379958988934
+        },
+        "law_permuted": {
+          "query_mse": 1.1683259340500474,
+          "recovery_mse": 1.0541289488689773,
+          "pred_sd": 0.14179083348194768
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.48108197248079754,
+      "gated_law_rate": 0.87,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1691610095799492,
+          "recovery_mse": 1.039570989411029,
+          "pred_sd": 1.1102230246251566e-18
+        },
+        "poly": {
+          "query_mse": 0.880733425734489,
+          "recovery_mse": 0.7537930598840171,
+          "pred_sd": 0.6254751122662208
+        },
+        "rbf": {
+          "query_mse": 0.32895765629538515,
+          "recovery_mse": 0.2057912000248652,
+          "pred_sd": 0.963650379234601
+        },
+        "law_dict": {
+          "query_mse": 0.7540068912536511,
+          "recovery_mse": 0.6250777370682116,
+          "pred_sd": 0.6344487684095982
+        },
+        "law_wide": {
+          "query_mse": 0.46704412304895176,
+          "recovery_mse": 0.3488266348687029,
+          "pred_sd": 0.8907975396819643
+        },
+        "law_proto": {
+          "query_mse": 0.8777682014500827,
+          "recovery_mse": 0.7529107809217254,
+          "pred_sd": 0.5735832125173306
+        },
+        "law_gated": {
+          "query_mse": 0.7548191837744702,
+          "recovery_mse": 0.6258916291573247,
+          "pred_sd": 0.6180102695613555
+        },
+        "law_permuted": {
+          "query_mse": 1.1995784318566083,
+          "recovery_mse": 1.0660796532873587,
+          "pred_sd": 0.13338553805752418
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.37,
+      "methods": {
+        "mean": {
+          "query_mse": 0.12508065990074846,
+          "recovery_mse": 0.005678125506576696,
+          "pred_sd": 9.020562075079397e-19
+        },
+        "poly": {
+          "query_mse": 0.13290062048671342,
+          "recovery_mse": 0.012534038697138896,
+          "pred_sd": 0.05343456384604553
+        },
+        "rbf": {
+          "query_mse": 0.15064617866931346,
+          "recovery_mse": 0.030318242400144187,
+          "pred_sd": 0.12023022924797216
+        },
+        "law_dict": {
+          "query_mse": 0.13035236396582578,
+          "recovery_mse": 0.01094865255061243,
+          "pred_sd": 0.04906383962661894
+        },
+        "law_wide": {
+          "query_mse": 0.1329224142716886,
+          "recovery_mse": 0.01507308891230106,
+          "pred_sd": 0.0739292775536234
+        },
+        "law_proto": {
+          "query_mse": 0.13732250899895548,
+          "recovery_mse": 0.017379718239463392,
+          "pred_sd": 0.08854811185980445
+        },
+        "law_gated": {
+          "query_mse": 0.1297273645548133,
+          "recovery_mse": 0.010454481058316896,
+          "pred_sd": 0.03236081903070849
+        },
+        "law_permuted": {
+          "query_mse": 0.13500438333775583,
+          "recovery_mse": 0.015470855608084566,
+          "pred_sd": 0.06015831306115599
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.0036620705344865994,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2073478291569353,
+          "recovery_mse": 1.09276657660452,
+          "pred_sd": 2.3245294578089216e-17
+        },
+        "poly": {
+          "query_mse": 0.39689386036991176,
+          "recovery_mse": 0.28326169484360364,
+          "pred_sd": 0.9773594700762868
+        },
+        "rbf": {
+          "query_mse": 0.3397537252388523,
+          "recovery_mse": 0.2196586876573509,
+          "pred_sd": 0.9749881352201859
+        },
+        "law_dict": {
+          "query_mse": 0.43045289803073045,
+          "recovery_mse": 0.3153517509630793,
+          "pred_sd": 0.906181960776276
+        },
+        "law_wide": {
+          "query_mse": 0.7603479010914618,
+          "recovery_mse": 0.6509607769829452,
+          "pred_sd": 0.6699636649578967
+        },
+        "law_proto": {
+          "query_mse": 0.3293691850559077,
+          "recovery_mse": 0.2040045245350464,
+          "pred_sd": 0.9788782281883388
+        },
+        "law_gated": {
+          "query_mse": 0.43045289803073045,
+          "recovery_mse": 0.3153517509630793,
+          "pred_sd": 0.906181960776276
+        },
+        "law_permuted": {
+          "query_mse": 1.4980673932931625,
+          "recovery_mse": 1.3858234073141498,
+          "pred_sd": 0.2476725880308264
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.0060682308108160506,
+      "gated_law_rate": 0.98,
+      "methods": {
+        "mean": {
+          "query_mse": 1.196185992691529,
+          "recovery_mse": 1.075588802092243,
+          "pred_sd": 1.9984014443252817e-17
+        },
+        "poly": {
+          "query_mse": 0.3636783093144876,
+          "recovery_mse": 0.24502388335567005,
+          "pred_sd": 0.8844247508401923
+        },
+        "rbf": {
+          "query_mse": 0.3766226793715045,
+          "recovery_mse": 0.25650610809788515,
+          "pred_sd": 0.9145894788261352
+        },
+        "law_dict": {
+          "query_mse": 0.5044092812563788,
+          "recovery_mse": 0.39010797456590185,
+          "pred_sd": 0.8226737752406484
+        },
+        "law_wide": {
+          "query_mse": 0.8075197443461444,
+          "recovery_mse": 0.6976384369559205,
+          "pred_sd": 0.6156110228493875
+        },
+        "law_proto": {
+          "query_mse": 0.4307378137039099,
+          "recovery_mse": 0.30920177072831356,
+          "pred_sd": 0.85221251056648
+        },
+        "law_gated": {
+          "query_mse": 0.5052425629790689,
+          "recovery_mse": 0.39089991737057295,
+          "pred_sd": 0.822015825518508
+        },
+        "law_permuted": {
+          "query_mse": 1.4555533377691363,
+          "recovery_mse": 1.3285615191201285,
+          "pred_sd": 0.2844624780372832
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.490859307420626,
+      "gated_law_rate": 0.74,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2718555905479938,
+          "recovery_mse": 1.1440710898692266,
+          "pred_sd": 1.6930901125533637e-17
+        },
+        "poly": {
+          "query_mse": 1.251468277642443,
+          "recovery_mse": 1.1237279190596983,
+          "pred_sd": 0.542506848773395
+        },
+        "rbf": {
+          "query_mse": 0.9816287048155354,
+          "recovery_mse": 0.8553137416632997,
+          "pred_sd": 0.8128533794077686
+        },
+        "law_dict": {
+          "query_mse": 1.2607112721313742,
+          "recovery_mse": 1.1296609902033625,
+          "pred_sd": 0.5921296856907503
+        },
+        "law_wide": {
+          "query_mse": 0.8736561420970713,
+          "recovery_mse": 0.7432826959483526,
+          "pred_sd": 0.6406012156596558
+        },
+        "law_proto": {
+          "query_mse": 1.3052763973339714,
+          "recovery_mse": 1.1804088454905128,
+          "pred_sd": 0.6819777127496068
+        },
+        "law_gated": {
+          "query_mse": 1.2643744907616776,
+          "recovery_mse": 1.133655955564783,
+          "pred_sd": 0.5790786611438291
+        },
+        "law_permuted": {
+          "query_mse": 1.530747367237081,
+          "recovery_mse": 1.4053068031151779,
+          "pred_sd": 0.2674071436221483
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.45,
+      "methods": {
+        "mean": {
+          "query_mse": 0.13776266677143087,
+          "recovery_mse": 0.016803373207798546,
+          "pred_sd": 4.597017211338539e-18
+        },
+        "poly": {
+          "query_mse": 0.18227334973473794,
+          "recovery_mse": 0.06336728128487583,
+          "pred_sd": 0.10591109953849003
+        },
+        "rbf": {
+          "query_mse": 0.2304399126037005,
+          "recovery_mse": 0.10976117429939787,
+          "pred_sd": 0.2001821657679845
+        },
+        "law_dict": {
+          "query_mse": 0.1667358772725488,
+          "recovery_mse": 0.047280389707331484,
+          "pred_sd": 0.09344274025201674
+        },
+        "law_wide": {
+          "query_mse": 0.16581273149204498,
+          "recovery_mse": 0.04615700756725561,
+          "pred_sd": 0.09559069971970895
+        },
+        "law_proto": {
+          "query_mse": 0.18219771894040546,
+          "recovery_mse": 0.06401243992687616,
+          "pred_sd": 0.1625006095591778
+        },
+        "law_gated": {
+          "query_mse": 0.16644796798653363,
+          "recovery_mse": 0.04689968335451693,
+          "pred_sd": 0.08335896198662068
+        },
+        "law_permuted": {
+          "query_mse": 0.163919985970501,
+          "recovery_mse": 0.0432172518888513,
+          "pred_sd": 0.09061559032050374
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.003795012481803885,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1667185383410494,
+          "recovery_mse": 1.0243686072193983,
+          "pred_sd": 6.938893903907229e-19
+        },
+        "poly": {
+          "query_mse": 0.1792542916190018,
+          "recovery_mse": 0.05661807578938387,
+          "pred_sd": 0.9693433344553327
+        },
+        "rbf": {
+          "query_mse": 0.18343872184103044,
+          "recovery_mse": 0.05904051515656579,
+          "pred_sd": 0.9592767493745284
+        },
+        "law_dict": {
+          "query_mse": 0.15741170527664466,
+          "recovery_mse": 0.034602179476117254,
+          "pred_sd": 0.9529858811966864
+        },
+        "law_wide": {
+          "query_mse": 0.2457793436650653,
+          "recovery_mse": 0.1250864901203352,
+          "pred_sd": 0.9379155101624344
+        },
+        "law_proto": {
+          "query_mse": 0.1803389441706926,
+          "recovery_mse": 0.0575270722661511,
+          "pred_sd": 0.9481447845991857
+        },
+        "law_gated": {
+          "query_mse": 0.15741170527664466,
+          "recovery_mse": 0.034602179476117254,
+          "pred_sd": 0.9529858811966864
+        },
+        "law_permuted": {
+          "query_mse": 1.2644754711962192,
+          "recovery_mse": 1.1188552232425812,
+          "pred_sd": 0.20548288397840742
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.007015034825031824,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1284661053500007,
+          "recovery_mse": 1.00833880315233,
+          "pred_sd": 3.191891195797325e-18
+        },
+        "poly": {
+          "query_mse": 0.16207941044746058,
+          "recovery_mse": 0.0394399617998262,
+          "pred_sd": 0.9857321213203025
+        },
+        "rbf": {
+          "query_mse": 0.20084396514921998,
+          "recovery_mse": 0.07866778321154104,
+          "pred_sd": 0.9616292366988185
+        },
+        "law_dict": {
+          "query_mse": 0.18118094244971242,
+          "recovery_mse": 0.05780911226300019,
+          "pred_sd": 0.9563755142151729
+        },
+        "law_wide": {
+          "query_mse": 0.35039842492056344,
+          "recovery_mse": 0.2294995975756241,
+          "pred_sd": 0.9139676734934015
+        },
+        "law_proto": {
+          "query_mse": 0.2868635988918706,
+          "recovery_mse": 0.17002598867983168,
+          "pred_sd": 0.9044244277639427
+        },
+        "law_gated": {
+          "query_mse": 0.18118094244971242,
+          "recovery_mse": 0.05780911226300019,
+          "pred_sd": 0.9563755142151729
+        },
+        "law_permuted": {
+          "query_mse": 1.1502111304220888,
+          "recovery_mse": 1.029808055389722,
+          "pred_sd": 0.16541990446620727
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.4917247897825481,
+      "gated_law_rate": 0.83,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1481699917177446,
+          "recovery_mse": 1.0283780598402945,
+          "pred_sd": 1.6653345369377347e-18
+        },
+        "poly": {
+          "query_mse": 0.8739197622342626,
+          "recovery_mse": 0.7451476910229359,
+          "pred_sd": 0.5010034124276533
+        },
+        "rbf": {
+          "query_mse": 0.344271390737498,
+          "recovery_mse": 0.22393857881569001,
+          "pred_sd": 0.9062471077589308
+        },
+        "law_dict": {
+          "query_mse": 0.7708360960207437,
+          "recovery_mse": 0.6399737610856051,
+          "pred_sd": 0.5610026749337839
+        },
+        "law_wide": {
+          "query_mse": 0.46119750288893213,
+          "recovery_mse": 0.3361516434156249,
+          "pred_sd": 0.8412080201340448
+        },
+        "law_proto": {
+          "query_mse": 0.8915485846835695,
+          "recovery_mse": 0.7676748297995161,
+          "pred_sd": 0.5473354046646662
+        },
+        "law_gated": {
+          "query_mse": 0.7737166741582088,
+          "recovery_mse": 0.6432740481824623,
+          "pred_sd": 0.5468378324350757
+        },
+        "law_permuted": {
+          "query_mse": 1.2450780030764412,
+          "recovery_mse": 1.1264880135266506,
+          "pred_sd": 0.17906152608073395
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.37,
+      "methods": {
+        "mean": {
+          "query_mse": 0.12574173846891773,
+          "recovery_mse": 0.005939976955035064,
+          "pred_sd": 1.3877787807814458e-18
+        },
+        "poly": {
+          "query_mse": 0.1330725930952533,
+          "recovery_mse": 0.012443871739457515,
+          "pred_sd": 0.053408919653508774
+        },
+        "rbf": {
+          "query_mse": 0.15178741831052733,
+          "recovery_mse": 0.03255607644806162,
+          "pred_sd": 0.1282459537997115
+        },
+        "law_dict": {
+          "query_mse": 0.13143047620459625,
+          "recovery_mse": 0.011112072457973958,
+          "pred_sd": 0.05182172610054048
+        },
+        "law_wide": {
+          "query_mse": 0.1334649587115482,
+          "recovery_mse": 0.013208880554510924,
+          "pred_sd": 0.06747515445916309
+        },
+        "law_proto": {
+          "query_mse": 0.1367493105284218,
+          "recovery_mse": 0.015650624583977125,
+          "pred_sd": 0.08419498780232795
+        },
+        "law_gated": {
+          "query_mse": 0.13021136392355478,
+          "recovery_mse": 0.010106239052235975,
+          "pred_sd": 0.03278455837371934
+        },
+        "law_permuted": {
+          "query_mse": 0.12900926821914324,
+          "recovery_mse": 0.00965174736233032,
+          "pred_sd": 0.0460346411678707
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": 0.0039560255814413,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2023446806593887,
+          "recovery_mse": 1.0953390687280007,
+          "pred_sd": 1.7989082445879488e-17
+        },
+        "poly": {
+          "query_mse": 0.35481972905542997,
+          "recovery_mse": 0.24286452356404303,
+          "pred_sd": 0.9356495170001828
+        },
+        "rbf": {
+          "query_mse": 0.4404048263195811,
+          "recovery_mse": 0.32544752044704206,
+          "pred_sd": 0.9078234655772338
+        },
+        "law_dict": {
+          "query_mse": 0.501581274734316,
+          "recovery_mse": 0.3827986079089905,
+          "pred_sd": 0.8094599937986338
+        },
+        "law_wide": {
+          "query_mse": 0.8470845515252602,
+          "recovery_mse": 0.7365010562207143,
+          "pred_sd": 0.6406234569866516
+        },
+        "law_proto": {
+          "query_mse": 0.2636701399137554,
+          "recovery_mse": 0.15465686100360812,
+          "pred_sd": 0.9410926893482806
+        },
+        "law_gated": {
+          "query_mse": 0.501581274734316,
+          "recovery_mse": 0.3827986079089905,
+          "pred_sd": 0.8094599937986338
+        },
+        "law_permuted": {
+          "query_mse": 1.4975786175416967,
+          "recovery_mse": 1.387346038387679,
+          "pred_sd": 0.26312213864450007
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": 0.005142471645367117,
+      "gated_law_rate": 0.96,
+      "methods": {
+        "mean": {
+          "query_mse": 1.2105056563336203,
+          "recovery_mse": 1.0958747964907076,
+          "pred_sd": 1.9498291869979312e-17
+        },
+        "poly": {
+          "query_mse": 0.39011889408393857,
+          "recovery_mse": 0.2743338402357132,
+          "pred_sd": 0.9339050427794643
+        },
+        "rbf": {
+          "query_mse": 0.4300131154264891,
+          "recovery_mse": 0.31152185397809584,
+          "pred_sd": 0.8797133716366539
+        },
+        "law_dict": {
+          "query_mse": 0.5671449324831888,
+          "recovery_mse": 0.4528595383351876,
+          "pred_sd": 0.7866657369400333
+        },
+        "law_wide": {
+          "query_mse": 0.8903056761049112,
+          "recovery_mse": 0.7719396338157627,
+          "pred_sd": 0.6506408339582065
+        },
+        "law_proto": {
+          "query_mse": 0.5340866779320806,
+          "recovery_mse": 0.4149829098718522,
+          "pred_sd": 0.8706405012346984
+        },
+        "law_gated": {
+          "query_mse": 0.5717302525014705,
+          "recovery_mse": 0.45737211847899917,
+          "pred_sd": 0.7844741471762451
+        },
+        "law_permuted": {
+          "query_mse": 1.5073783567574572,
+          "recovery_mse": 1.3930152637340754,
+          "pred_sd": 0.28703966263245734
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": 0.41147673483762603,
+      "gated_law_rate": 0.72,
+      "methods": {
+        "mean": {
+          "query_mse": 1.230045872916,
+          "recovery_mse": 1.1069168654903472,
+          "pred_sd": 1.0894063429134349e-17
+        },
+        "poly": {
+          "query_mse": 1.2535356358080851,
+          "recovery_mse": 1.1164904001267193,
+          "pred_sd": 0.5483405654798519
+        },
+        "rbf": {
+          "query_mse": 1.1480422925797142,
+          "recovery_mse": 1.005312698525425,
+          "pred_sd": 0.8613611033362689
+        },
+        "law_dict": {
+          "query_mse": 1.401663056051188,
+          "recovery_mse": 1.260123756495199,
+          "pred_sd": 0.6274822880241459
+        },
+        "law_wide": {
+          "query_mse": 0.9091310890221771,
+          "recovery_mse": 0.781588785803066,
+          "pred_sd": 0.6139728331103165
+        },
+        "law_proto": {
+          "query_mse": 1.0869568296678132,
+          "recovery_mse": 0.9563154978711088,
+          "pred_sd": 0.6578107201477758
+        },
+        "law_gated": {
+          "query_mse": 1.4163426231040561,
+          "recovery_mse": 1.275323707881108,
+          "pred_sd": 0.6080211303594267
+        },
+        "law_permuted": {
+          "query_mse": 1.4041800136904083,
+          "recovery_mse": 1.2797743160727835,
+          "pred_sd": 0.20761661710001775
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.42,
+      "methods": {
+        "mean": {
+          "query_mse": 0.1341322520900046,
+          "recovery_mse": 0.012926764280019374,
+          "pred_sd": 5.2301912800700736e-18
+        },
+        "poly": {
+          "query_mse": 0.1615222901066569,
+          "recovery_mse": 0.04131205969530291,
+          "pred_sd": 0.08371223732444191
+        },
+        "rbf": {
+          "query_mse": 0.218950720394633,
+          "recovery_mse": 0.09888919057613797,
+          "pred_sd": 0.20537355369700008
+        },
+        "law_dict": {
+          "query_mse": 0.17703017353830938,
+          "recovery_mse": 0.05798842248446732,
+          "pred_sd": 0.10378191295614289
+        },
+        "law_wide": {
+          "query_mse": 0.1554322804918021,
+          "recovery_mse": 0.03791126036923035,
+          "pred_sd": 0.09737404860363505
+        },
+        "law_proto": {
+          "query_mse": 0.18110862584454762,
+          "recovery_mse": 0.05965131313279892,
+          "pred_sd": 0.14385479246620814
+        },
+        "law_gated": {
+          "query_mse": 0.17678805146773008,
+          "recovery_mse": 0.057644931866701485,
+          "pred_sd": 0.09376374275925421
+        },
+        "law_permuted": {
+          "query_mse": 0.220379555393639,
+          "recovery_mse": 0.10089727891168117,
+          "pred_sd": 0.15238556449876298
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": 0.0049274628876926655,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1498219752545693,
+          "recovery_mse": 1.0332684321117425,
+          "pred_sd": 1.8735013540549518e-18
+        },
+        "poly": {
+          "query_mse": 0.1790176741503969,
+          "recovery_mse": 0.05880889978851647,
+          "pred_sd": 0.9394036109829225
+        },
+        "rbf": {
+          "query_mse": 0.18749058457178946,
+          "recovery_mse": 0.0662998312474637,
+          "pred_sd": 0.9617195353198268
+        },
+        "law_dict": {
+          "query_mse": 0.1734371760956966,
+          "recovery_mse": 0.05270098511687658,
+          "pred_sd": 0.9373805478880891
+        },
+        "law_wide": {
+          "query_mse": 0.27762895794247905,
+          "recovery_mse": 0.15963361750123772,
+          "pred_sd": 0.9241460808724884
+        },
+        "law_proto": {
+          "query_mse": 0.18316932672517353,
+          "recovery_mse": 0.058487198104449446,
+          "pred_sd": 0.9505618293281343
+        },
+        "law_gated": {
+          "query_mse": 0.1734371760956966,
+          "recovery_mse": 0.05270098511687658,
+          "pred_sd": 0.9373805478880891
+        },
+        "law_permuted": {
+          "query_mse": 1.200895225282194,
+          "recovery_mse": 1.0876403832263346,
+          "pred_sd": 0.17807924169911002
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": 0.005213506949112964,
+      "gated_law_rate": 1.0,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1607289213863012,
+          "recovery_mse": 1.0286227599592077,
+          "pred_sd": 2.498001805406602e-18
+        },
+        "poly": {
+          "query_mse": 0.14707124433508553,
+          "recovery_mse": 0.024367537127045105,
+          "pred_sd": 0.9624581646400284
+        },
+        "rbf": {
+          "query_mse": 0.16302320097637987,
+          "recovery_mse": 0.041741002122196155,
+          "pred_sd": 0.9385901881369705
+        },
+        "law_dict": {
+          "query_mse": 0.16483972223591373,
+          "recovery_mse": 0.04465954736001751,
+          "pred_sd": 0.9308048098456513
+        },
+        "law_wide": {
+          "query_mse": 0.266465863160441,
+          "recovery_mse": 0.14655378408501948,
+          "pred_sd": 0.9084155808980493
+        },
+        "law_proto": {
+          "query_mse": 0.2845559159488359,
+          "recovery_mse": 0.16119454590545615,
+          "pred_sd": 0.8803055764466221
+        },
+        "law_gated": {
+          "query_mse": 0.16483972223591373,
+          "recovery_mse": 0.04465954736001751,
+          "pred_sd": 0.9308048098456513
+        },
+        "law_permuted": {
+          "query_mse": 1.1842848468972083,
+          "recovery_mse": 1.0506824778461026,
+          "pred_sd": 0.14394458177422156
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": 0.5096034472192926,
+      "gated_law_rate": 0.77,
+      "methods": {
+        "mean": {
+          "query_mse": 1.1519901511087658,
+          "recovery_mse": 1.0148260570944394,
+          "pred_sd": 4.163336342344337e-18
+        },
+        "poly": {
+          "query_mse": 0.8986777645208308,
+          "recovery_mse": 0.7628132669662325,
+          "pred_sd": 0.5351558962647089
+        },
+        "rbf": {
+          "query_mse": 0.3338011672172817,
+          "recovery_mse": 0.19915854904777772,
+          "pred_sd": 0.930091540369447
+        },
+        "law_dict": {
+          "query_mse": 0.7543602561224335,
+          "recovery_mse": 0.6242112174461226,
+          "pred_sd": 0.5464499075051766
+        },
+        "law_wide": {
+          "query_mse": 0.4073740817956821,
+          "recovery_mse": 0.2767536607775336,
+          "pred_sd": 0.8600731200770033
+        },
+        "law_proto": {
+          "query_mse": 0.8951538474705012,
+          "recovery_mse": 0.7612011657383208,
+          "pred_sd": 0.5464752661567629
+        },
+        "law_gated": {
+          "query_mse": 0.7567986715641676,
+          "recovery_mse": 0.6271578594667644,
+          "pred_sd": 0.5264507600897853
+        },
+        "law_permuted": {
+          "query_mse": 1.1814894424876803,
+          "recovery_mse": 1.0379293020733318,
+          "pred_sd": 0.13819282477251058
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": 0.0,
+      "gated_law_rate": 0.39,
+      "methods": {
+        "mean": {
+          "query_mse": 0.13002673513070875,
+          "recovery_mse": 0.005378900808502108,
+          "pred_sd": 6.245004513516505e-19
+        },
+        "poly": {
+          "query_mse": 0.13701922049817233,
+          "recovery_mse": 0.012839636109433372,
+          "pred_sd": 0.05323434158629202
+        },
+        "rbf": {
+          "query_mse": 0.15751477250057172,
+          "recovery_mse": 0.03369790355411188,
+          "pred_sd": 0.1286121371426578
+        },
+        "law_dict": {
+          "query_mse": 0.1357532094316014,
+          "recovery_mse": 0.011700608899409017,
+          "pred_sd": 0.05451210640498211
+        },
+        "law_wide": {
+          "query_mse": 0.13794013380800998,
+          "recovery_mse": 0.012473113413443052,
+          "pred_sd": 0.06628060951875875
+        },
+        "law_proto": {
+          "query_mse": 0.14058614321548674,
+          "recovery_mse": 0.015399107891213284,
+          "pred_sd": 0.08298934082105772
+        },
+        "law_gated": {
+          "query_mse": 0.13509869811082142,
+          "recovery_mse": 0.010678409941248624,
+          "pred_sd": 0.03686198682245507
+        },
+        "law_permuted": {
+          "query_mse": 0.13520433572103877,
+          "recovery_mse": 0.010763508437429785,
+          "pred_sd": 0.05038377536376406
+        }
+      }
+    }
+  ],
+  "aggregate": [
+    {
+      "regime": "in_family",
+      "n_context": 8,
+      "span_recovery_mse": {
+        "mean": 0.004126100841106811,
+        "sd": 0.0014214130186710567,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 0.9774999999999999,
+        "sd": 0.019820624179302315,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 1.219511512481329,
+            "sd": 0.015090364111122892,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.099288577891293,
+            "sd": 0.013630536487440987,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 1.781344169393684e-17,
+            "sd": 3.687390010040569e-18,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 0.3849835366706945,
+            "sd": 0.08249744054730233,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.26232102227782883,
+            "sd": 0.0820183653598812,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9253561513318173,
+            "sd": 0.043589120346694946,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 0.38969689986432443,
+            "sd": 0.04701815274400078,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.2667889654145157,
+            "sd": 0.04888323189896356,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9285052574494996,
+            "sd": 0.0351001146579461,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 0.505055907797252,
+            "sd": 0.03697371585575854,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.3816214564364958,
+            "sd": 0.03194414891722161,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.8173375729928432,
+            "sd": 0.04532112201078272,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.8195309849382357,
+            "sd": 0.05811112199587071,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.6991503644578643,
+            "sd": 0.053669674036800494,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.6333328399763059,
+            "sd": 0.02316656560813525,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 0.3050221410311038,
+            "sd": 0.0463523041726254,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.18213485026874612,
+            "sd": 0.04520492555897177,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9527579282779592,
+            "sd": 0.02676596572846387,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 0.5072560220459073,
+            "sd": 0.036983189728984366,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.3838194062096606,
+            "sd": 0.03189697433899074,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.8161149780262554,
+            "sd": 0.04607202802816265,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 1.5449261150930664,
+            "sd": 0.09101990634609408,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.4263145254332592,
+            "sd": 0.08974664353056823,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.29022453853119234,
+            "sd": 0.04405544612290565,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": 0.11483249102198015,
+          "t": 6.267433053346227,
+          "n": 8,
+          "sd": 0.0518227047092799
+        },
+        "law_wide_minus_rbf": {
+          "diff": 0.4323613990433486,
+          "t": 28.543398432979203,
+          "n": 8,
+          "sd": 0.04284362675379502
+        },
+        "law_proto_minus_rbf": {
+          "diff": -0.08465411514576954,
+          "t": -4.524380178895111,
+          "n": 8,
+          "sd": 0.052921723204559366
+        },
+        "law_proto_minus_law_dict": {
+          "diff": -0.1994866061677497,
+          "t": -9.769198766571817,
+          "n": 8,
+          "sd": 0.057756356625592885
+        },
+        "law_gated_minus_rbf": {
+          "diff": 0.1170304407951449,
+          "t": 6.362154294704534,
+          "n": 8,
+          "sd": 0.05202830013750296
+        },
+        "law_dict_minus_poly": {
+          "diff": 0.11930043415866698,
+          "t": 3.485200586498944,
+          "n": 8,
+          "sd": 0.09681869826245447
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": 1.0446930689967635,
+          "t": 29.498809393355142,
+          "n": 8,
+          "sd": 0.10016804997053176
+        },
+        "law_gated_minus_mean_query": {
+          "diff": -0.7122554904354216,
+          "t": -68.10529592870334,
+          "n": 8,
+          "sd": 0.029580118864851724
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": -0.7176671214547973,
+          "t": -77.09137334170701,
+          "n": 8,
+          "sd": 0.026330691293614466
+        }
+      }
+    },
+    {
+      "regime": "heldout_shape",
+      "n_context": 8,
+      "span_recovery_mse": {
+        "mean": 0.005626619493647498,
+        "sd": 0.0005087329105402213,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 0.9575,
+        "sd": 0.014880476182856914,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 1.2332440157816935,
+            "sd": 0.023719653498698375,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.1056457574621734,
+            "sd": 0.02061391336634328,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 1.8340363949764793e-17,
+            "sd": 2.076535115114738e-18,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 0.41051079350428676,
+            "sd": 0.061576921290936094,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.28859111717588093,
+            "sd": 0.05851781058117142,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9181892197595793,
+            "sd": 0.026076819685926303,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 0.44528841799664237,
+            "sd": 0.0493103308035821,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.32147337439444224,
+            "sd": 0.04719389364385449,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.8870227161057554,
+            "sd": 0.03556064339299293,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 0.5369822205117225,
+            "sd": 0.03905158879410305,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.41623955344576635,
+            "sd": 0.03878869345842363,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.7849269976718977,
+            "sd": 0.03567871064782237,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.8497934798438527,
+            "sd": 0.049779007365252086,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.7255616002567133,
+            "sd": 0.04951103368594963,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.615323854847085,
+            "sd": 0.03084106298987087,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 0.4455599416507382,
+            "sd": 0.04812878553289589,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.3223944205943693,
+            "sd": 0.04962686176100378,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.8650798928849214,
+            "sd": 0.026165949324347744,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 0.5399292046469532,
+            "sd": 0.039835515311798464,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.4192086324648726,
+            "sd": 0.03952567815211734,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.7829587690331576,
+            "sd": 0.03602067279555629,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 1.524811809543957,
+            "sd": 0.14474869509709812,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.3942898230595022,
+            "sd": 0.1416464226677241,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.2823954050254452,
+            "sd": 0.05489428861464616,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": 0.09476617905132406,
+          "t": 5.4710796343110735,
+          "n": 8,
+          "sd": 0.04899201789283973
+        },
+        "law_wide_minus_rbf": {
+          "diff": 0.40408822586227106,
+          "t": 19.952038629053458,
+          "n": 8,
+          "sd": 0.05728407608208577
+        },
+        "law_proto_minus_rbf": {
+          "diff": 0.000921046199927042,
+          "t": 0.04800676903758796,
+          "n": 8,
+          "sd": 0.05426551520220654
+        },
+        "law_proto_minus_law_dict": {
+          "diff": -0.09384513285139703,
+          "t": -5.523810854572703,
+          "n": 8,
+          "sd": 0.048052716914188026
+        },
+        "law_gated_minus_rbf": {
+          "diff": 0.09773525807043036,
+          "t": 5.695052299610859,
+          "n": 8,
+          "sd": 0.04853986239763998
+        },
+        "law_dict_minus_poly": {
+          "diff": 0.12764843626988537,
+          "t": 7.129804485687333,
+          "n": 8,
+          "sd": 0.050638737752480394
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": 0.9780502696137359,
+          "t": 19.61399373192499,
+          "n": 8,
+          "sd": 0.14103929825561926
+        },
+        "law_gated_minus_mean_query": {
+          "diff": -0.6933148111347402,
+          "t": -41.91794846836621,
+          "n": 8,
+          "sd": 0.04678164102619817
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": -0.6894062040164072,
+          "t": -44.692618019875496,
+          "n": 8,
+          "sd": 0.0436299168364034
+        }
+      }
+    },
+    {
+      "regime": "ood",
+      "n_context": 8,
+      "span_recovery_mse": {
+        "mean": 0.482620494863324,
+        "sd": 0.03911258910848648,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 0.74875,
+        "sd": 0.0415546112277051,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 1.2685869119624649,
+            "sd": 0.036431316348720766,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.14644731267823,
+            "sd": 0.031299873666077026,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 1.5859709379117956e-17,
+            "sd": 4.94269439595121e-18,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 1.2755458928223926,
+            "sd": 0.07228963251480763,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.1530842277809144,
+            "sd": 0.07782522626363307,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.5091093164146816,
+            "sd": 0.03459221902759281,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 1.090026521539969,
+            "sd": 0.12639905704015883,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.9649345408722507,
+            "sd": 0.12918261208897475,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.8409837483896221,
+            "sd": 0.04720732788023036,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 1.3067497952666738,
+            "sd": 0.1389113330577021,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.179762683325031,
+            "sd": 0.14074404887315048,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.5746152711768422,
+            "sd": 0.04175957331099353,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.9184085645692719,
+            "sd": 0.04172139219348968,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.7950643771208167,
+            "sd": 0.045788846636308486,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.6051206127211535,
+            "sd": 0.03589769858690938,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 1.2927462389883715,
+            "sd": 0.1232244021604883,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.1684708162468702,
+            "sd": 0.1246688544161224,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.6544294859639991,
+            "sd": 0.034934635349066656,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 1.3088007519671512,
+            "sd": 0.13468290112124084,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.1817414522692609,
+            "sd": 0.13594373694786616,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.5583499246239442,
+            "sd": 0.03970029334079804,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 1.5309623666103378,
+            "sd": 0.1139331437303967,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.40855763910935,
+            "sd": 0.11586977386831783,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.2586498628600853,
+            "sd": 0.04290101710573899,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": 0.21482814245278026,
+          "t": 5.059503122827747,
+          "n": 8,
+          "sd": 0.1200959324505133
+        },
+        "law_wide_minus_rbf": {
+          "diff": -0.1698701637514341,
+          "t": -3.901221231718974,
+          "n": 8,
+          "sd": 0.12315768583775713
+        },
+        "law_proto_minus_rbf": {
+          "diff": 0.2035362753746194,
+          "t": 4.280670109155413,
+          "n": 8,
+          "sd": 0.13448537435952246
+        },
+        "law_proto_minus_law_dict": {
+          "diff": -0.011291867078160836,
+          "t": -0.19611513466876457,
+          "n": 8,
+          "sd": 0.16285445377197322
+        },
+        "law_gated_minus_rbf": {
+          "diff": 0.21680691139701028,
+          "t": 5.1009218562218495,
+          "n": 8,
+          "sd": 0.12021798535881696
+        },
+        "law_dict_minus_poly": {
+          "diff": 0.026678455544116478,
+          "t": 0.9549021381016444,
+          "n": 8,
+          "sd": 0.07902178065840954
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": 0.22879495578431902,
+          "t": 4.6336467323152,
+          "n": 8,
+          "sd": 0.13965886834496227
+        },
+        "law_gated_minus_mean_query": {
+          "diff": 0.040213840004686224,
+          "t": 0.8409597608075091,
+          "n": 8,
+          "sd": 0.13525250690977217
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": 0.03331537064680111,
+          "t": 0.7084339664744017,
+          "n": 8,
+          "sd": 0.13301182956730825
+        }
+      }
+    },
+    {
+      "regime": "null",
+      "n_context": 8,
+      "span_recovery_mse": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 0.44375,
+        "sd": 0.04749060057376767,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 0.13704412280536307,
+            "sd": 0.0020446403614004633,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.014530720388567512,
+            "sd": 0.0021730669772111375,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 4.852346822958875e-18,
+            "sd": 9.5331312651452e-19,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 0.1797176562574362,
+            "sd": 0.012594898716772033,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.05746557535846759,
+            "sd": 0.011951402852167937,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.10579819741869895,
+            "sd": 0.014052271877601356,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 0.2325313639514602,
+            "sd": 0.0224066934578387,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.11008564856226322,
+            "sd": 0.021920236275972466,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.2128157208978244,
+            "sd": 0.022651656424516137,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 0.18440549722583277,
+            "sd": 0.01748954685081208,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.06131071669937958,
+            "sd": 0.01589778889561157,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.10574713287415896,
+            "sd": 0.013081041910934428,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.16983689899060328,
+            "sd": 0.009407338814215065,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.04769155933175403,
+            "sd": 0.007575543840571721,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.10442008172613224,
+            "sd": 0.00911344198392798,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 0.19100634261073784,
+            "sd": 0.011245580208883015,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.0683971836427483,
+            "sd": 0.01021283896975298,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.1646965884200377,
+            "sd": 0.011535996323164526,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 0.1833471834637641,
+            "sd": 0.016385956374471905,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.06031957365037005,
+            "sd": 0.01514292286846746,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.09458056917617584,
+            "sd": 0.013518002555445214,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 0.18912185426823824,
+            "sd": 0.01883729261063356,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.06726754720583665,
+            "sd": 0.01828954484136914,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.12083684244698494,
+            "sd": 0.019813641282459535,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": -0.048774931862883626,
+          "t": -8.906433791933758,
+          "n": 8,
+          "sd": 0.015489515052991185
+        },
+        "law_wide_minus_rbf": {
+          "diff": -0.06239408923050918,
+          "t": -6.5832969363953815,
+          "n": 8,
+          "sd": 0.026806801532490897
+        },
+        "law_proto_minus_rbf": {
+          "diff": -0.04168846491951492,
+          "t": -5.994562129843008,
+          "n": 8,
+          "sd": 0.019669957940776906
+        },
+        "law_proto_minus_law_dict": {
+          "diff": 0.0070864669433687135,
+          "t": 1.245953516968823,
+          "n": 8,
+          "sd": 0.016086920618036855
+        },
+        "law_gated_minus_rbf": {
+          "diff": -0.049766074911893166,
+          "t": -9.069022591257182,
+          "n": 8,
+          "sd": 0.015520935663854915
+        },
+        "law_dict_minus_poly": {
+          "diff": 0.003845141340911992,
+          "t": 0.4531140977082252,
+          "n": 8,
+          "sd": 0.02400212688619905
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": 0.005956830506457074,
+          "t": 0.658806410357298,
+          "n": 8,
+          "sd": 0.02557422137535237
+        },
+        "law_gated_minus_mean_query": {
+          "diff": 0.04630306065840101,
+          "t": 7.8743706223055305,
+          "n": 8,
+          "sd": 0.016631784177647015
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": 0.04677999631081207,
+          "t": 8.11109596873235,
+          "n": 8,
+          "sd": 0.016312692017341073
+        }
+      }
+    },
+    {
+      "regime": "in_family",
+      "n_context": 24,
+      "span_recovery_mse": {
+        "mean": 0.004016498419383977,
+        "sd": 0.0009081923602298971,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 1.1530735966771801,
+            "sd": 0.02201596761874181,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.0281126545466721,
+            "sd": 0.010292437146263596,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 2.307182223049153e-18,
+            "sd": 9.832334661056309e-19,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 0.17688967800976432,
+            "sd": 0.007359862309519675,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.05488610992371555,
+            "sd": 0.005313973079056276,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9519342455993587,
+            "sd": 0.015960807894647325,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 0.1871237723830953,
+            "sd": 0.008472212419331764,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.06481834430686025,
+            "sd": 0.007201211292263727,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9647530102139226,
+            "sd": 0.011616294841502438,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 0.16628800999305446,
+            "sd": 0.010863048231059018,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.04426879957372099,
+            "sd": 0.00890020805548394,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9504789141671155,
+            "sd": 0.014624575161582172,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.26506889003405376,
+            "sd": 0.02753380843870178,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.14327759511793953,
+            "sd": 0.024572483278526798,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.929445003715394,
+            "sd": 0.01804645557675388,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 0.17475853673507877,
+            "sd": 0.009785754888791224,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.05248141131681583,
+            "sd": 0.008577839050809399,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9540131562833472,
+            "sd": 0.011283574370526224,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 0.16628800999305446,
+            "sd": 0.010863048231059018,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.04426879957372099,
+            "sd": 0.00890020805548394,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9504789141671155,
+            "sd": 0.014624575161582172,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 1.2090238271013631,
+            "sd": 0.041814402654408306,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.083998182638711,
+            "sd": 0.032356495266782005,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.1627557477197346,
+            "sd": 0.0252607447163723,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": -0.020549544733139254,
+          "t": -9.062126530493595,
+          "n": 8,
+          "sd": 0.006413824561907816
+        },
+        "law_wide_minus_rbf": {
+          "diff": 0.07845925081107925,
+          "t": 12.125350241612342,
+          "n": 8,
+          "sd": 0.01830184438052259
+        },
+        "law_proto_minus_rbf": {
+          "diff": -0.01233693299004442,
+          "t": -2.7783776573671366,
+          "n": 8,
+          "sd": 0.012559169489681376
+        },
+        "law_proto_minus_law_dict": {
+          "diff": 0.008212611743094834,
+          "t": 1.5436027471855611,
+          "n": 8,
+          "sd": 0.0150484144068358
+        },
+        "law_gated_minus_rbf": {
+          "diff": -0.020549544733139254,
+          "t": -9.062126530493595,
+          "n": 8,
+          "sd": 0.006413824561907816
+        },
+        "law_dict_minus_poly": {
+          "diff": -0.010617310349994559,
+          "t": -3.8740153178467103,
+          "n": 8,
+          "sd": 0.007751721694911826
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": 1.0397293830649899,
+          "t": 91.88485052659192,
+          "n": 8,
+          "sd": 0.032005262811039326
+        },
+        "law_gated_minus_mean_query": {
+          "diff": -0.9867855866841257,
+          "t": -116.05524789786848,
+          "n": 8,
+          "sd": 0.02404933141965419
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": -0.9838438549729513,
+          "t": -239.03000883145845,
+          "n": 8,
+          "sd": 0.011641762720606656
+        }
+      }
+    },
+    {
+      "regime": "heldout_shape",
+      "n_context": 24,
+      "span_recovery_mse": {
+        "mean": 0.005962051199143268,
+        "sd": 0.0006774865317278765,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 1.1236791920388518,
+            "sd": 0.021207357507753374,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.0019336521662252,
+            "sd": 0.014849875949006996,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 2.9750507613002243e-18,
+            "sd": 4.954493807585172e-19,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 0.15219344050267042,
+            "sd": 0.006270347669159453,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.02838931459046275,
+            "sd": 0.005304185946106554,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9558108667142664,
+            "sd": 0.01718807496760992,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 0.18565019286160572,
+            "sd": 0.017418195509410605,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.06248826412669416,
+            "sd": 0.0158879190877617,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9423088782088483,
+            "sd": 0.015282748750750811,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 0.1727726423747283,
+            "sd": 0.006442117890300259,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.050172768259250725,
+            "sd": 0.007185016497995446,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9349636954226013,
+            "sd": 0.016226610877793084,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.28289779039008556,
+            "sd": 0.030945539813059385,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.1602832432112966,
+            "sd": 0.032843248072486834,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9055195763265248,
+            "sd": 0.014771831379987253,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 0.28082191997093864,
+            "sd": 0.022569001738247108,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.15757425222822558,
+            "sd": 0.022947031348241005,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.886273471242888,
+            "sd": 0.016561468624365312,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 0.1727726423747283,
+            "sd": 0.006442117890300259,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.050172768259250725,
+            "sd": 0.007185016497995446,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9349636954226013,
+            "sd": 0.016226610877793084,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 1.1672221882941962,
+            "sd": 0.02633057591616021,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.0453263519284701,
+            "sd": 0.020268281441764322,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.1545039222466297,
+            "sd": 0.012268773732213018,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": -0.012315495867443432,
+          "t": -2.205372000860735,
+          "n": 8,
+          "sd": 0.015794833049744647
+        },
+        "law_wide_minus_rbf": {
+          "diff": 0.09779497908460244,
+          "t": 8.978781842676021,
+          "n": 8,
+          "sd": 0.030806625704187584
+        },
+        "law_proto_minus_rbf": {
+          "diff": 0.09508598810153143,
+          "t": 8.322563646333494,
+          "n": 8,
+          "sd": 0.03231501726612186
+        },
+        "law_proto_minus_law_dict": {
+          "diff": 0.10740148396897486,
+          "t": 14.109972749786614,
+          "n": 8,
+          "sd": 0.021529259898849604
+        },
+        "law_gated_minus_rbf": {
+          "diff": -0.012315495867443432,
+          "t": -2.205372000860735,
+          "n": 8,
+          "sd": 0.015794833049744647
+        },
+        "law_dict_minus_poly": {
+          "diff": 0.021783453668787974,
+          "t": 9.107335314127411,
+          "n": 8,
+          "sd": 0.00676519630630895
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": 0.9951535836692194,
+          "t": 105.73200865223372,
+          "n": 8,
+          "sd": 0.026621260914434855
+        },
+        "law_gated_minus_mean_query": {
+          "diff": -0.9509065496641236,
+          "t": -113.98331886897668,
+          "n": 8,
+          "sd": 0.0235961709560367
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": -0.9517608839069744,
+          "t": -143.78725997491438,
+          "n": 8,
+          "sd": 0.01872200847825148
+        }
+      }
+    },
+    {
+      "regime": "ood",
+      "n_context": 24,
+      "span_recovery_mse": {
+        "mean": 0.5088470712966318,
+        "sd": 0.035885575808526485,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 0.82375,
+        "sd": 0.04718883039751794,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 1.161407028034873,
+            "sd": 0.01647082780695587,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.0386801158747203,
+            "sd": 0.019433052963984218,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 1.8735013540549518e-18,
+            "sd": 1.0352016458772164e-18,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 0.8874877920252976,
+            "sd": 0.03442039729169432,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.7639801652628638,
+            "sd": 0.03430713130046795,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.5430308312943977,
+            "sd": 0.04575682934830178,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 0.33770395806461073,
+            "sd": 0.012882656951639218,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.21413463962662765,
+            "sd": 0.015735472211188397,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.9483514925486043,
+            "sd": 0.028872766770310584,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 0.7642398405991421,
+            "sd": 0.02732171572960673,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.6384929675818414,
+            "sd": 0.026830145419444718,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.5768740043212214,
+            "sd": 0.044626433347027546,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.443208744928677,
+            "sd": 0.029992284571370986,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.32078360086051116,
+            "sd": 0.031327465836667796,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.8686400339215482,
+            "sd": 0.020013970146746194,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 0.9013177069901228,
+            "sd": 0.02877613979697214,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.7788265535441883,
+            "sd": 0.03142094147836168,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.5465069037888644,
+            "sd": 0.031075958585817947,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 0.7663432532219492,
+            "sd": 0.02748394397826405,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.6407883217728519,
+            "sd": 0.02715144035939939,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.5610222788514285,
+            "sd": 0.04711871708761112,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 1.2076191410254824,
+            "sd": 0.0258575602609383,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 1.0827670072690847,
+            "sd": 0.03139479831800353,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.15462433141910759,
+            "sd": 0.021447252974358913,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": 0.42435832795521367,
+          "t": 93.12179352397864,
+          "n": 8,
+          "sd": 0.01288921271787361
+        },
+        "law_wide_minus_rbf": {
+          "diff": 0.10664896123388354,
+          "t": 8.788576101768408,
+          "n": 8,
+          "sd": 0.034322831285402915
+        },
+        "law_proto_minus_rbf": {
+          "diff": 0.5646919139175606,
+          "t": 76.1648528072278,
+          "n": 8,
+          "sd": 0.020970170197685996
+        },
+        "law_proto_minus_law_dict": {
+          "diff": 0.14033358596234688,
+          "t": 20.808581138845582,
+          "n": 8,
+          "sd": 0.019074982498822293
+        },
+        "law_gated_minus_rbf": {
+          "diff": 0.4266536821462243,
+          "t": 90.72443674139913,
+          "n": 8,
+          "sd": 0.013301364999321677
+        },
+        "law_dict_minus_poly": {
+          "diff": -0.12548719768102254,
+          "t": -21.61302823648469,
+          "n": 8,
+          "sd": 0.016422103827645772
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": 0.4442740396872435,
+          "t": 41.92033650330959,
+          "n": 8,
+          "sd": 0.029975826758278937
+        },
+        "law_gated_minus_mean_query": {
+          "diff": -0.3950637748129239,
+          "t": -43.38207320719461,
+          "n": 8,
+          "sd": 0.025757392721843922
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": -0.4001871482928788,
+          "t": -46.464532064734904,
+          "n": 8,
+          "sd": 0.024360520485376427
+        }
+      }
+    },
+    {
+      "regime": "null",
+      "n_context": 24,
+      "span_recovery_mse": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "n": 8
+      },
+      "gated_law_rate": {
+        "mean": 0.36875,
+        "sd": 0.039074105418879575,
+        "n": 8
+      },
+      "methods": {
+        "mean": {
+          "query_mse": {
+            "mean": 0.12651392806952064,
+            "sd": 0.003371163914466486,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.005002201341077061,
+            "sd": 0.0006282456970255256,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 9.627715291671278e-19,
+            "sd": 3.6845741311069483e-19,
+            "n": 8
+          }
+        },
+        "poly": {
+          "query_mse": {
+            "mean": 0.13506593877095946,
+            "sd": 0.004449671215948547,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.012959629493199964,
+            "sd": 0.0017504356989371213,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.05715641053381672,
+            "sd": 0.006311765227398034,
+            "n": 8
+          }
+        },
+        "rbf": {
+          "query_mse": {
+            "mean": 0.15700810041916247,
+            "sd": 0.007574221358803107,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.03456316380598842,
+            "sd": 0.005106787218886133,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.12520363314442357,
+            "sd": 0.006489023417957978,
+            "n": 8
+          }
+        },
+        "law_dict": {
+          "query_mse": {
+            "mean": 0.1345077425774156,
+            "sd": 0.004856555605075813,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.01264466678773872,
+            "sd": 0.0030096141991923257,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.05413682545746537,
+            "sd": 0.0035796463416605663,
+            "n": 8
+          }
+        },
+        "law_wide": {
+          "query_mse": {
+            "mean": 0.14101667177077426,
+            "sd": 0.009304782974118506,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.01925643753245024,
+            "sd": 0.010625544161412955,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.07437801235301841,
+            "sd": 0.00832675109052251,
+            "n": 8
+          }
+        },
+        "law_proto": {
+          "query_mse": {
+            "mean": 0.13807030057613068,
+            "sd": 0.004071129429839333,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.016071704813115918,
+            "sd": 0.0011051732279258482,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.08749464796514383,
+            "sd": 0.004239779941513568,
+            "n": 8
+          }
+        },
+        "law_gated": {
+          "query_mse": {
+            "mean": 0.1337202208033511,
+            "sd": 0.004870866832056088,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.011992398140164376,
+            "sd": 0.0030945009533511003,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.03682636171284343,
+            "sd": 0.004306309470176556,
+            "n": 8
+          }
+        },
+        "law_permuted": {
+          "query_mse": {
+            "mean": 0.13305987598357594,
+            "sd": 0.004745165291147185,
+            "n": 8
+          },
+          "recovery_mse": {
+            "mean": 0.012019330424037925,
+            "sd": 0.0030924634263025897,
+            "n": 8
+          },
+          "pred_sd": {
+            "mean": 0.05303601689966596,
+            "sd": 0.006616052704712512,
+            "n": 8
+          }
+        }
+      },
+      "paired": {
+        "law_dict_minus_rbf": {
+          "diff": -0.021918497018249702,
+          "t": -15.763845364097644,
+          "n": 8,
+          "sd": 0.003932725173851302
+        },
+        "law_wide_minus_rbf": {
+          "diff": -0.015306726273538181,
+          "t": -3.963710785011586,
+          "n": 8,
+          "sd": 0.010922582935882396
+        },
+        "law_proto_minus_rbf": {
+          "diff": -0.01849145899287251,
+          "t": -8.882972455700997,
+          "n": 8,
+          "sd": 0.00588786517715765
+        },
+        "law_proto_minus_law_dict": {
+          "diff": 0.0034270380253771967,
+          "t": 2.9431321828204156,
+          "n": 8,
+          "sd": 0.00329347331563767
+        },
+        "law_gated_minus_rbf": {
+          "diff": -0.022570765665824048,
+          "t": -16.2201618504551,
+          "n": 8,
+          "sd": 0.0039358279173839165
+        },
+        "law_dict_minus_poly": {
+          "diff": -0.000314962705461245,
+          "t": -0.2735183138395517,
+          "n": 8,
+          "sd": 0.0032569996754682044
+        },
+        "law_permuted_minus_law_dict": {
+          "diff": -0.0006253363637007935,
+          "t": -0.6093911800030345,
+          "n": 8,
+          "sd": 0.0029024350716278275
+        },
+        "law_gated_minus_mean_query": {
+          "diff": 0.007206292733830477,
+          "t": 6.045400473581465,
+          "n": 8,
+          "sd": 0.0033715671817440987
+        },
+        "law_dict_minus_mean_recovery": {
+          "diff": 0.007642465446661658,
+          "t": 6.907665166598752,
+          "n": 8,
+          "sd": 0.0031292999947067305
+        }
+      }
+    }
+  ]
+}
