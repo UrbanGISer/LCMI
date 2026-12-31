@@ -1,0 +1,2118 @@
+{
+  "elapsed_sec": 380.3705177307129,
+  "seeds": 8,
+  "runs": [
+    {
+      "seed": 0,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.43359375,
+      "threshold": 0.0,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.465417697807944,
+        "hop2_mean": 2.499594820664097,
+        "pna": 2.4694260933005348,
+        "pna_2hop": 2.4191145514664893,
+        "nonlinear_mean_gnn": 2.638943026565751,
+        "global_pairwise": 2.221312500087568,
+        "local_std_head": 2.242285157075047,
+        "local_pairwise_head": 0.9425235320526457,
+        "local_bank_head": 1.0005522597269758,
+        "detected_repair": 0.8733481723475185
+      },
+      "cmi_mean": {
+        "std": 0.022124248172446202,
+        "min": 0.025093225673463476,
+        "max": 0.021276996632573097,
+        "pairwise": 0.361591590805846,
+        "noise": 0.010203925394318056
+      },
+      "global_cmi": {
+        "std": 0.003760464226886735,
+        "min": 3.705921273821868e-05,
+        "max": 0.00787692369326942,
+        "pairwise": 0.030708164052917278
+      },
+      "select_ok": 0.82421875,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.8828125,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.913227066377539,
+      "bank_slope_abs": 4.6790736533817086
+    },
+    {
+      "seed": 1,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.84375,
+      "threshold": 0.02,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 2.8381428177557884,
+        "hop2_mean": 2.825047150796905,
+        "pna": 2.84094269908192,
+        "pna_2hop": 2.851678197177938,
+        "nonlinear_mean_gnn": 2.824409548621655,
+        "global_pairwise": 2.870377262966495,
+        "local_std_head": 2.5151071886985297,
+        "local_pairwise_head": 1.0743682063713829,
+        "local_bank_head": 1.0637039538963562,
+        "detected_repair": 1.02637441724044
+      },
+      "cmi_mean": {
+        "std": 0.027468330133134787,
+        "min": 0.017701707051310623,
+        "max": 0.013964716865058041,
+        "pairwise": 0.37250952500299045,
+        "noise": 0.011760386844345327
+      },
+      "global_cmi": {
+        "std": 8.634075854462824e-05,
+        "min": 0.0005331436810927789,
+        "max": 2.147359748508104e-05,
+        "pairwise": 0.00034035840289204955
+      },
+      "select_ok": 0.76953125,
+      "repair_rate": 0.86328125,
+      "slope_sign_acc": 0.923828125,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9138096695301285,
+      "bank_slope_abs": 4.795887166803151
+    },
+    {
+      "seed": 2,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.55078125,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 2.4905039175894075,
+        "hop2_mean": 2.4756206449451694,
+        "pna": 2.4668635714879583,
+        "pna_2hop": 2.4498812442474067,
+        "nonlinear_mean_gnn": 2.4789866337556563,
+        "global_pairwise": 2.3254735794289534,
+        "local_std_head": 2.1421687686348885,
+        "local_pairwise_head": 0.8975564736070551,
+        "local_bank_head": 0.944424470929028,
+        "detected_repair": 0.9543893317962489
+      },
+      "cmi_mean": {
+        "std": 0.016048702069870392,
+        "min": 0.021790171375173785,
+        "max": 0.01456032363342756,
+        "pairwise": 0.35823156337322576,
+        "noise": 0.019487884157821992
+      },
+      "global_cmi": {
+        "std": 0.0069658104912753436,
+        "min": 0.002270817657863727,
+        "max": 0.00010127365970731276,
+        "pairwise": 0.02160272042318065
+      },
+      "select_ok": 0.861328125,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.916015625,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.921882847150949,
+      "bank_slope_abs": 4.758670730231623
+    },
+    {
+      "seed": 3,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.85546875,
+      "threshold": 0.02,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 3.1217953623716195,
+        "hop2_mean": 3.1593011123824817,
+        "pna": 3.042755098585783,
+        "pna_2hop": 3.0589162525933853,
+        "nonlinear_mean_gnn": 3.0798518420336762,
+        "global_pairwise": 3.071539641092413,
+        "local_std_head": 2.829368817266558,
+        "local_pairwise_head": 1.0962070313267356,
+        "local_bank_head": 1.172693416405889,
+        "detected_repair": 1.3032590520878917
+      },
+      "cmi_mean": {
+        "std": 0.02278890926610691,
+        "min": 0.0237232605050314,
+        "max": 0.03464036412655831,
+        "pairwise": 0.39579582110770084,
+        "noise": 0.0194009173707669
+      },
+      "global_cmi": {
+        "std": 0.0023544672681018626,
+        "min": 0.007908564999880642,
+        "max": 0.0015709277932804396,
+        "pairwise": 0.003394604542263702
+      },
+      "select_ok": 0.80078125,
+      "repair_rate": 0.947265625,
+      "slope_sign_acc": 0.951171875,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9149292824426751,
+      "bank_slope_abs": 4.784808071669868
+    },
+    {
+      "seed": 4,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.57421875,
+      "threshold": 0.05,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.8896011670512083,
+        "hop2_mean": 2.889279431373409,
+        "pna": 2.9303400475669856,
+        "pna_2hop": 2.9383539232988682,
+        "nonlinear_mean_gnn": 2.914071674742258,
+        "global_pairwise": 2.853711262289233,
+        "local_std_head": 2.6819817377017503,
+        "local_pairwise_head": 1.19242138898559,
+        "local_bank_head": 1.4666654785399402,
+        "detected_repair": 1.5774479696547947
+      },
+      "cmi_mean": {
+        "std": 0.02540640738264132,
+        "min": 0.024266413441176873,
+        "max": 0.023142105057494245,
+        "pairwise": 0.33730014343063625,
+        "noise": 0.011275751158611232
+      },
+      "global_cmi": {
+        "std": 0.005214735193718876,
+        "min": 0.0008768753088555377,
+        "max": 0.00456160102046745,
+        "pairwise": 0.00012388274485969537
+      },
+      "select_ok": 0.73828125,
+      "repair_rate": 0.837890625,
+      "slope_sign_acc": 0.953125,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.91854701543923,
+      "bank_slope_abs": 5.083270747443292
+    },
+    {
+      "seed": 5,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.84765625,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 2.8759162093603927,
+        "hop2_mean": 2.875446605377201,
+        "pna": 2.8387858010105402,
+        "pna_2hop": 2.939991658074459,
+        "nonlinear_mean_gnn": 2.887756477931609,
+        "global_pairwise": 2.597730253098115,
+        "local_std_head": 2.7535551519151062,
+        "local_pairwise_head": 0.9985152023246782,
+        "local_bank_head": 1.1590265408149825,
+        "detected_repair": 1.1134102206100962
+      },
+      "cmi_mean": {
+        "std": 0.04530486580615064,
+        "min": 0.020258855745031022,
+        "max": 0.031516757196917045,
+        "pairwise": 0.384660758054343,
+        "noise": 0.030348599467436715
+      },
+      "global_cmi": {
+        "std": 0.0172318401517602,
+        "min": 0.003459481009747385,
+        "max": 0.003343540791404383,
+        "pairwise": 0.011805310228465885
+      },
+      "select_ok": 0.76953125,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.919921875,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.918782904112804,
+      "bank_slope_abs": 4.970337807009212
+    },
+    {
+      "seed": 6,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.9453125,
+      "threshold": 0.02,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.0968430177785247,
+        "hop2_mean": 2.0990537959813698,
+        "pna": 2.096360644926838,
+        "pna_2hop": 2.090715087942426,
+        "nonlinear_mean_gnn": 2.1963467763586455,
+        "global_pairwise": 2.042993775946495,
+        "local_std_head": 1.9979733323542506,
+        "local_pairwise_head": 0.9952647905613344,
+        "local_bank_head": 1.0419744287258552,
+        "detected_repair": 1.0863731020853853
+      },
+      "cmi_mean": {
+        "std": 0.02617886103540702,
+        "min": 0.03544007767790623,
+        "max": 0.021390802567366897,
+        "pairwise": 0.4243048335513063,
+        "noise": 0.015553829075763083
+      },
+      "global_cmi": {
+        "std": 0.00010204137347854092,
+        "min": 0.004841627321223007,
+        "max": 0.005216879786913783,
+        "pairwise": 0.0036657469954679877
+      },
+      "select_ok": 0.783203125,
+      "repair_rate": 0.884765625,
+      "slope_sign_acc": 0.931640625,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9136108777710347,
+      "bank_slope_abs": 5.326317338276872
+    },
+    {
+      "seed": 7,
+      "task": "signed_pairwise",
+      "n": 512,
+      "mean_degree": 20.734375,
+      "threshold": 0.05,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.5579104605531566,
+        "hop2_mean": 2.5032440659707387,
+        "pna": 2.5848789510654835,
+        "pna_2hop": 2.583525801599616,
+        "nonlinear_mean_gnn": 2.428237748253522,
+        "global_pairwise": 2.6596279113788888,
+        "local_std_head": 2.4415611824785164,
+        "local_pairwise_head": 1.0727972604059537,
+        "local_bank_head": 1.2097942624202085,
+        "detected_repair": 1.1265860670885222
+      },
+      "cmi_mean": {
+        "std": 0.018905844027293513,
+        "min": 0.0188242738011288,
+        "max": 0.01804670209026168,
+        "pairwise": 0.3830122022787296,
+        "noise": 0.01267031778158937
+      },
+      "global_cmi": {
+        "std": 0.0006696287623173461,
+        "min": 0.0007477030228366466,
+        "max": 0.001140957807340684,
+        "pairwise": 0.00729469226215721
+      },
+      "select_ok": 0.78125,
+      "repair_rate": 0.826171875,
+      "slope_sign_acc": 0.939453125,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9146886876535846,
+      "bank_slope_abs": 5.279849992400862
+    },
+    {
+      "seed": 0,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.43359375,
+      "threshold": 0.0,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.8687756599468552,
+        "hop2_mean": 2.749107942407111,
+        "pna": 0.09867889181073801,
+        "pna_2hop": 0.09889220440497046,
+        "nonlinear_mean_gnn": 2.5253561012975645,
+        "global_pairwise": 2.8267219753892427,
+        "local_std_head": 0.1453985680839273,
+        "local_pairwise_head": 2.394417133599134,
+        "local_bank_head": 0.20913992731424838,
+        "detected_repair": 0.1453985680839273
+      },
+      "cmi_mean": {
+        "std": 1.5963756469518653,
+        "min": 0.2735834417101451,
+        "max": 0.23761940747699012,
+        "pairwise": 0.02414080896793062,
+        "noise": 0.020536608657848017
+      },
+      "global_cmi": {
+        "std": 1.5914439998700225,
+        "min": 0.24057986081065147,
+        "max": 0.22295000476487997,
+        "pairwise": 0.0011286888758589599
+      },
+      "select_ok": 1.0,
+      "repair_rate": 1.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.913227066377539,
+      "bank_slope_abs": 0.3146493925614027
+    },
+    {
+      "seed": 1,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.84375,
+      "threshold": 0.8,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 3.1157282331761595,
+        "hop2_mean": 3.1605992805959278,
+        "pna": 0.09656566414355372,
+        "pna_2hop": 0.09859843653328967,
+        "nonlinear_mean_gnn": 3.131461125246086,
+        "global_pairwise": 3.0934364396734146,
+        "local_std_head": 0.14964871106396724,
+        "local_pairwise_head": 2.5112335891584032,
+        "local_bank_head": 0.1689759922960033,
+        "detected_repair": 0.14964871106396724
+      },
+      "cmi_mean": {
+        "std": 1.5745038710898092,
+        "min": 0.2041181539456428,
+        "max": 0.21511769989618001,
+        "pairwise": 0.02944112914443759,
+        "noise": 0.01176178010324904
+      },
+      "global_cmi": {
+        "std": 1.6375309290306792,
+        "min": 0.19244609734255405,
+        "max": 0.19567684918412942,
+        "pairwise": 0.0007533062208854178
+      },
+      "select_ok": 0.998046875,
+      "repair_rate": 0.998046875,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9138096695301285,
+      "bank_slope_abs": 0.4197055847201441
+    },
+    {
+      "seed": 2,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.55078125,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 2.625107033163126,
+        "hop2_mean": 2.6351940492530463,
+        "pna": 0.09849738603091625,
+        "pna_2hop": 0.0987727608749594,
+        "nonlinear_mean_gnn": 2.4826780182584183,
+        "global_pairwise": 2.6090714183062658,
+        "local_std_head": 0.1565154954380009,
+        "local_pairwise_head": 2.3067883389731962,
+        "local_bank_head": 0.14439659994669152,
+        "detected_repair": 0.1565154954380009
+      },
+      "cmi_mean": {
+        "std": 1.6319466908875748,
+        "min": 0.16785501729957264,
+        "max": 0.15659796538338494,
+        "pairwise": 0.011148972914276942,
+        "noise": 0.02188780621863063
+      },
+      "global_cmi": {
+        "std": 1.64477265998522,
+        "min": 0.16383208584387493,
+        "max": 0.1572087095490846,
+        "pairwise": 0.00017269969288986206
+      },
+      "select_ok": 1.0,
+      "repair_rate": 1.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.921882847150949,
+      "bank_slope_abs": 0.45765934089957433
+    },
+    {
+      "seed": 3,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.85546875,
+      "threshold": 0.0,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 3.0041227933927805,
+        "hop2_mean": 2.8616484525634913,
+        "pna": 0.0981243665172847,
+        "pna_2hop": 0.09812869210002928,
+        "nonlinear_mean_gnn": 2.7741755213178303,
+        "global_pairwise": 2.9535838523186206,
+        "local_std_head": 0.17116032479311752,
+        "local_pairwise_head": 2.6741735160796494,
+        "local_bank_head": 0.21402436086574442,
+        "detected_repair": 0.17116032479311752
+      },
+      "cmi_mean": {
+        "std": 1.5177851997210503,
+        "min": 0.20543977768633798,
+        "max": 0.24435489019144674,
+        "pairwise": 0.019992779677071554,
+        "noise": 0.01476111361128502
+      },
+      "global_cmi": {
+        "std": 1.5641677844502486,
+        "min": 0.23459875387502827,
+        "max": 0.24848969440515845,
+        "pairwise": 0.005628895081845514
+      },
+      "select_ok": 1.0,
+      "repair_rate": 1.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9149292824426751,
+      "bank_slope_abs": 0.3704668698125313
+    },
+    {
+      "seed": 4,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.57421875,
+      "threshold": 0.0,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.242766879968943,
+        "hop2_mean": 2.228940509008414,
+        "pna": 0.08543587045345118,
+        "pna_2hop": 0.0853628975080684,
+        "nonlinear_mean_gnn": 2.2128166493405756,
+        "global_pairwise": 2.242468560251919,
+        "local_std_head": 0.21268643793073144,
+        "local_pairwise_head": 2.3938547450747847,
+        "local_bank_head": 0.24800304562446096,
+        "detected_repair": 0.21268643793073144
+      },
+      "cmi_mean": {
+        "std": 1.5980583360457283,
+        "min": 0.1590592968927579,
+        "max": 0.2706858301402853,
+        "pairwise": 0.01825869074824451,
+        "noise": 0.01027312323468288
+      },
+      "global_cmi": {
+        "std": 1.5919417909491984,
+        "min": 0.13532503078425986,
+        "max": 0.2378077958880711,
+        "pairwise": 4.311512842703666e-07
+      },
+      "select_ok": 1.0,
+      "repair_rate": 1.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.91854701543923,
+      "bank_slope_abs": 0.4190434524867943
+    },
+    {
+      "seed": 5,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.84765625,
+      "threshold": 0.0,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.786759552961153,
+        "hop2_mean": 2.8574322774289262,
+        "pna": 0.09425448989968015,
+        "pna_2hop": 0.0946563683484014,
+        "nonlinear_mean_gnn": 2.8156590242485797,
+        "global_pairwise": 2.7509293659157277,
+        "local_std_head": 0.1617414303098727,
+        "local_pairwise_head": 2.74518205475239,
+        "local_bank_head": 0.2021502760622496,
+        "detected_repair": 0.1617414303098727
+      },
+      "cmi_mean": {
+        "std": 1.4753156275902473,
+        "min": 0.22984543693676712,
+        "max": 0.244673497882254,
+        "pairwise": 0.027485373683295053,
+        "noise": 0.0161353275829269
+      },
+      "global_cmi": {
+        "std": 1.4942857586201352,
+        "min": 0.20800773234433223,
+        "max": 0.19587307209574908,
+        "pairwise": 0.0007060624596316806
+      },
+      "select_ok": 1.0,
+      "repair_rate": 1.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.918782904112804,
+      "bank_slope_abs": 0.35731005953158823
+    },
+    {
+      "seed": 6,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.9453125,
+      "threshold": 0.8,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.254178716454865,
+        "hop2_mean": 1.992026615778138,
+        "pna": 0.1186499113704329,
+        "pna_2hop": 0.11750779293263436,
+        "nonlinear_mean_gnn": 1.8304571990442353,
+        "global_pairwise": 2.240116928077761,
+        "local_std_head": 0.1727226543515671,
+        "local_pairwise_head": 2.1031753248945484,
+        "local_bank_head": 0.1726054399259948,
+        "detected_repair": 0.1847088580703945
+      },
+      "cmi_mean": {
+        "std": 1.4232342407815644,
+        "min": 0.2071775354114565,
+        "max": 0.2438765476171565,
+        "pairwise": 0.02583718369065092,
+        "noise": 0.0150153537305386
+      },
+      "global_cmi": {
+        "std": 1.4659364848713679,
+        "min": 0.2162497361671228,
+        "max": 0.2214684406998781,
+        "pairwise": 0.014105151753052627
+      },
+      "select_ok": 0.9921875,
+      "repair_rate": 0.9921875,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9136108777710347,
+      "bank_slope_abs": 0.3029085137247345
+    },
+    {
+      "seed": 7,
+      "task": "moment",
+      "n": 512,
+      "mean_degree": 20.734375,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 2.314425382056529,
+        "hop2_mean": 2.3320126134599044,
+        "pna": 0.10484652142107138,
+        "pna_2hop": 0.10588485446520307,
+        "nonlinear_mean_gnn": 2.207369297627317,
+        "global_pairwise": 2.30308674919675,
+        "local_std_head": 0.15096968677679581,
+        "local_pairwise_head": 2.0311181110001586,
+        "local_bank_head": 0.19919101817339405,
+        "detected_repair": 0.15096968677679581
+      },
+      "cmi_mean": {
+        "std": 1.5924167513266525,
+        "min": 0.22745898960287658,
+        "max": 0.1196778374288993,
+        "pairwise": 0.018956751005536406,
+        "noise": 0.02146712082070003
+      },
+      "global_cmi": {
+        "std": 1.6520700241594184,
+        "min": 0.2161964287877255,
+        "max": 0.1099262751565781,
+        "pairwise": 0.0014114311294699336
+      },
+      "select_ok": 1.0,
+      "repair_rate": 1.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9146886876535846,
+      "bank_slope_abs": 0.31106541313171776
+    },
+    {
+      "seed": 0,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.43359375,
+      "threshold": 0.4,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 0.09871731110758548,
+        "hop2_mean": 0.09770031841090192,
+        "pna": 0.09829833130067991,
+        "pna_2hop": 0.09757143992445029,
+        "nonlinear_mean_gnn": 0.11142830413045149,
+        "global_pairwise": 0.09878243160661429,
+        "local_std_head": 0.11842916462318893,
+        "local_pairwise_head": 0.11549188653878072,
+        "local_bank_head": 0.12417495945823313,
+        "detected_repair": 0.09871731110758548
+      },
+      "cmi_mean": {
+        "std": 0.009804668799297943,
+        "min": 0.013044640689900069,
+        "max": 0.009496627567783352,
+        "pairwise": 0.013947468841116051,
+        "noise": 0.012407732712604484
+      },
+      "global_cmi": {
+        "std": 1.4237283888244773e-05,
+        "min": 0.0005698304823390244,
+        "max": 2.5309080645485943e-05,
+        "pairwise": 0.00010066773563245243
+      },
+      "select_ok": 1.0,
+      "repair_rate": 0.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.913227066377539,
+      "bank_slope_abs": 0.3291387127171633
+    },
+    {
+      "seed": 1,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.84375,
+      "threshold": 0.4,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 0.09884337925765949,
+        "hop2_mean": 0.09733041824282317,
+        "pna": 0.09520495002222536,
+        "pna_2hop": 0.0968494867788078,
+        "nonlinear_mean_gnn": 0.1084349096355224,
+        "global_pairwise": 0.09874777675739795,
+        "local_std_head": 0.12466083811140262,
+        "local_pairwise_head": 0.12312252573247731,
+        "local_bank_head": 0.13378079787116678,
+        "detected_repair": 0.09884337925765949
+      },
+      "cmi_mean": {
+        "std": 0.016514176484398745,
+        "min": 0.02215970393290722,
+        "max": 0.017354376457112713,
+        "pairwise": 0.014599648920723785,
+        "noise": 0.01361497363677282
+      },
+      "global_cmi": {
+        "std": 0.005523587897956372,
+        "min": 0.013791272862263875,
+        "max": 1.588095066967578e-05,
+        "pairwise": 0.0004217341540811029
+      },
+      "select_ok": 0.99609375,
+      "repair_rate": 0.00390625,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9138096695301285,
+      "bank_slope_abs": 0.26288897700734615
+    },
+    {
+      "seed": 2,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.55078125,
+      "threshold": 0.4,
+      "base_alpha": 1.0,
+      "mse": {
+        "mean_gnn": 0.09713517396037952,
+        "hop2_mean": 0.097294266353863,
+        "pna": 0.09789845789352984,
+        "pna_2hop": 0.09891698002418993,
+        "nonlinear_mean_gnn": 0.10505383179428132,
+        "global_pairwise": 0.09668068821731014,
+        "local_std_head": 0.09423852875696133,
+        "local_pairwise_head": 0.09167037226134021,
+        "local_bank_head": 0.09780969529159546,
+        "detected_repair": 0.09713517396037952
+      },
+      "cmi_mean": {
+        "std": 0.009645310873209594,
+        "min": 0.013311415065981247,
+        "max": 0.012543107898477662,
+        "pairwise": 0.022332352605140646,
+        "noise": 0.016222783049912527
+      },
+      "global_cmi": {
+        "std": 4.933916967212404e-05,
+        "min": 0.0024999496238566677,
+        "max": 0.0024689622691043997,
+        "pairwise": 0.006196282491845278
+      },
+      "select_ok": 1.0,
+      "repair_rate": 0.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.921882847150949,
+      "bank_slope_abs": 0.31845707429261133
+    },
+    {
+      "seed": 3,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.85546875,
+      "threshold": 0.8,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 0.09816658838732352,
+        "hop2_mean": 0.09805762297389946,
+        "pna": 0.09813816126493066,
+        "pna_2hop": 0.0981558894432155,
+        "nonlinear_mean_gnn": 0.12100631878442968,
+        "global_pairwise": 0.10002757169700585,
+        "local_std_head": 0.11740131995187171,
+        "local_pairwise_head": 0.1201507161434844,
+        "local_bank_head": 0.1449604492908762,
+        "detected_repair": 0.09816658838732352
+      },
+      "cmi_mean": {
+        "std": 0.025291468166247374,
+        "min": 0.019270841808663952,
+        "max": 0.02782574339730909,
+        "pairwise": 0.028376202409789535,
+        "noise": 0.02230644460971634
+      },
+      "global_cmi": {
+        "std": 0.006131059111156911,
+        "min": 0.002510755699613278,
+        "max": 0.010477792972543932,
+        "pairwise": 0.007981365976132401
+      },
+      "select_ok": 1.0,
+      "repair_rate": 0.0,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9149292824426751,
+      "bank_slope_abs": 0.4773346843213393
+    },
+    {
+      "seed": 4,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.57421875,
+      "threshold": 0.1,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 0.0839519967472016,
+        "hop2_mean": 0.08388049607885528,
+        "pna": 0.08518929415112414,
+        "pna_2hop": 0.08511122199324918,
+        "nonlinear_mean_gnn": 0.09284848713510895,
+        "global_pairwise": 0.08492172294445884,
+        "local_std_head": 0.10342318440835731,
+        "local_pairwise_head": 0.10500943985140285,
+        "local_bank_head": 0.13741295792838376,
+        "detected_repair": 0.1065048975946398
+      },
+      "cmi_mean": {
+        "std": 0.013733740139565586,
+        "min": 0.015199069955224135,
+        "max": 0.010818516716327085,
+        "pairwise": 0.011387221570472741,
+        "noise": 0.010754105669239313
+      },
+      "global_cmi": {
+        "std": 0.002465673762276081,
+        "min": 0.0017970885940050212,
+        "max": 0.0014201892140194101,
+        "pairwise": 0.001711868109068036
+      },
+      "select_ok": 0.951171875,
+      "repair_rate": 0.048828125,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.91854701543923,
+      "bank_slope_abs": 0.3031057642692098
+    },
+    {
+      "seed": 5,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.84765625,
+      "threshold": 0.2,
+      "base_alpha": 3.0,
+      "mse": {
+        "mean_gnn": 0.09329125594918135,
+        "hop2_mean": 0.09401492907336322,
+        "pna": 0.09317163701416478,
+        "pna_2hop": 0.09422785104353092,
+        "nonlinear_mean_gnn": 0.10375529950939946,
+        "global_pairwise": 0.09328835008223633,
+        "local_std_head": 0.11302232051600952,
+        "local_pairwise_head": 0.11543691912837682,
+        "local_bank_head": 0.151914247516651,
+        "detected_repair": 0.09205966167728448
+      },
+      "cmi_mean": {
+        "std": 0.013964000041114281,
+        "min": 0.011576072437958577,
+        "max": 0.014911308600026173,
+        "pairwise": 0.015259565176979382,
+        "noise": 0.024017258938979488
+      },
+      "global_cmi": {
+        "std": 0.0005068555732893095,
+        "min": 0.0011946885241079543,
+        "max": 0.0003819692040306771,
+        "pairwise": 2.0260773592835528e-05
+      },
+      "select_ok": 0.984375,
+      "repair_rate": 0.015625,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.918782904112804,
+      "bank_slope_abs": 0.3528164213880708
+    },
+    {
+      "seed": 6,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.9453125,
+      "threshold": 0.4,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 0.11207224722087084,
+        "hop2_mean": 0.11038884281628557,
+        "pna": 0.11319307683071367,
+        "pna_2hop": 0.11166542805964538,
+        "nonlinear_mean_gnn": 0.11905735546898684,
+        "global_pairwise": 0.11416192881627098,
+        "local_std_head": 0.1222401725512489,
+        "local_pairwise_head": 0.11713572268594409,
+        "local_bank_head": 0.14568675961099758,
+        "detected_repair": 0.11132090980517505
+      },
+      "cmi_mean": {
+        "std": 0.013149897897316664,
+        "min": 0.015661359403336815,
+        "max": 0.02285458370154235,
+        "pairwise": 0.01383734617219843,
+        "noise": 0.015947675338664744
+      },
+      "global_cmi": {
+        "std": 0.0024698270496938636,
+        "min": 0.0014475821914511884,
+        "max": 0.00811049715750904,
+        "pairwise": 0.0021770885799607944
+      },
+      "select_ok": 0.994140625,
+      "repair_rate": 0.005859375,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9136108777710347,
+      "bank_slope_abs": 0.3948678683879138
+    },
+    {
+      "seed": 7,
+      "task": "mean",
+      "n": 512,
+      "mean_degree": 20.734375,
+      "threshold": 0.4,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 0.10328893577600487,
+        "hop2_mean": 0.10346520826163791,
+        "pna": 0.10481669968116,
+        "pna_2hop": 0.10581864128939851,
+        "nonlinear_mean_gnn": 0.12349275211667578,
+        "global_pairwise": 0.10238739311700192,
+        "local_std_head": 0.11436298005450136,
+        "local_pairwise_head": 0.1170301906506763,
+        "local_bank_head": 0.12948654468806095,
+        "detected_repair": 0.10328893577600487
+      },
+      "cmi_mean": {
+        "std": 0.018112712691611042,
+        "min": 0.031201090750099907,
+        "max": 0.014343919789267495,
+        "pairwise": 0.01571371210299754,
+        "noise": 0.0199808189811063
+      },
+      "global_cmi": {
+        "std": 0.0032465240246193,
+        "min": 0.01156921822765381,
+        "max": 8.29485608085397e-06,
+        "pairwise": 0.003368840541303386
+      },
+      "select_ok": 0.998046875,
+      "repair_rate": 0.001953125,
+      "slope_sign_acc": NaN,
+      "auroc_pairwise_cmi": NaN,
+      "auroc_noise_cmi": NaN,
+      "hop_purity": 0.9146886876535846,
+      "bank_slope_abs": 0.2335274904440041
+    },
+    {
+      "seed": 0,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.43359375,
+      "threshold": 0.05,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 3.107867730158474,
+        "hop2_mean": 3.0105306093731614,
+        "pna": 2.977230932077511,
+        "pna_2hop": 2.8045269765169176,
+        "nonlinear_mean_gnn": 3.001892349203246,
+        "global_pairwise": 2.5499759261529387,
+        "local_std_head": 1.9860015338903172,
+        "local_pairwise_head": 0.8136534461386178,
+        "local_bank_head": 0.8759350231432346,
+        "detected_repair": 1.2754138505812813
+      },
+      "cmi_mean": {
+        "std": 0.022571544971018275,
+        "min": 0.0304749973281285,
+        "max": 0.022145081586960356,
+        "pairwise": 0.23658921602924596,
+        "noise": 0.01199255378169032
+      },
+      "global_cmi": {
+        "std": 8.34139981218338e-05,
+        "min": 0.007373947271731638,
+        "max": 0.001642784703029002,
+        "pairwise": 0.030433211936058798
+      },
+      "select_ok": 0.732421875,
+      "repair_rate": 0.6640625,
+      "slope_sign_acc": 0.93359375,
+      "auroc_pairwise_cmi": 0.82470703125,
+      "auroc_noise_cmi": 0.5712890625,
+      "mse_pair_nodes": {
+        "mean_gnn": 4.874367030927311,
+        "pna": 4.6882091012999485,
+        "detected_repair": 1.68458811698895,
+        "local_bank_head": 1.1269837581558175
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 1.0428051672878604,
+        "pna": 0.9770733539724082,
+        "detected_repair": 0.7970833701328789,
+        "local_bank_head": 0.5824555160158489
+      },
+      "hop_purity": 0.913227066377539,
+      "bank_slope_abs": 3.4983423666744216
+    },
+    {
+      "seed": 1,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.84375,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 2.2757402835754608,
+        "hop2_mean": 2.153752965932951,
+        "pna": 2.2613995307415045,
+        "pna_2hop": 2.1433722580945727,
+        "nonlinear_mean_gnn": 2.1948148191151096,
+        "global_pairwise": 2.3400381370591705,
+        "local_std_head": 1.657752458968155,
+        "local_pairwise_head": 0.957104529865655,
+        "local_bank_head": 1.008520833267406,
+        "detected_repair": 1.0193186079253325
+      },
+      "cmi_mean": {
+        "std": 0.017051008387795052,
+        "min": 0.020668777836815193,
+        "max": 0.016931575025606355,
+        "pairwise": 0.12449652557136025,
+        "noise": 0.018245174730025515
+      },
+      "global_cmi": {
+        "std": 0.0002288429038868846,
+        "min": 3.0278124082034194e-06,
+        "max": 0.0005167301140924795,
+        "pairwise": 0.007834049170133018
+      },
+      "select_ok": 0.71484375,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.92578125,
+      "auroc_pairwise_cmi": 0.8199005126953125,
+      "auroc_noise_cmi": 0.4656982421875,
+      "mse_pair_nodes": {
+        "mean_gnn": 3.657336436876406,
+        "pna": 3.5984917608333418,
+        "detected_repair": 1.5086610738452928,
+        "local_bank_head": 1.4527086536318594
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 0.4817273680951299,
+        "pna": 0.5251752916670286,
+        "detected_repair": 0.38390376411881694,
+        "local_bank_head": 0.43173963368968304
+      },
+      "hop_purity": 0.9138096695301285,
+      "bank_slope_abs": 2.5164257955601
+    },
+    {
+      "seed": 2,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.55078125,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 1.9049859022966575,
+        "hop2_mean": 1.9118464304298017,
+        "pna": 1.8447638793389702,
+        "pna_2hop": 1.8250958641646602,
+        "nonlinear_mean_gnn": 1.9588932248451836,
+        "global_pairwise": 1.942056917671207,
+        "local_std_head": 1.5446864670208484,
+        "local_pairwise_head": 0.9232706137946788,
+        "local_bank_head": 0.951570935761216,
+        "detected_repair": 0.934499219290184
+      },
+      "cmi_mean": {
+        "std": 0.011904581492225497,
+        "min": 0.016034012188810037,
+        "max": 0.01935288351310577,
+        "pairwise": 0.13356428330084974,
+        "noise": 0.01943132350027728
+      },
+      "global_cmi": {
+        "std": 0.0002638322606133561,
+        "min": 0.0002609028614542751,
+        "max": 0.00545498039578192,
+        "pairwise": 0.011801994159835313
+      },
+      "select_ok": 0.6640625,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.93359375,
+      "auroc_pairwise_cmi": 0.7407989501953125,
+      "auroc_noise_cmi": 0.62652587890625,
+      "mse_pair_nodes": {
+        "mean_gnn": 3.4174990273354617,
+        "pna": 3.2596266353535968,
+        "detected_repair": 1.5623970205153515,
+        "local_bank_head": 1.586876384877007
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 0.3118054105891169,
+        "pna": 0.3544417763368972,
+        "detected_repair": 0.2731135353330081,
+        "local_bank_head": 0.28238252935924973
+      },
+      "hop_purity": 0.921882847150949,
+      "bank_slope_abs": 2.6657199487627103
+    },
+    {
+      "seed": 3,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.85546875,
+      "threshold": 0.0,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 2.263775240535524,
+        "hop2_mean": 2.2495189133797444,
+        "pna": 2.181926365830083,
+        "pna_2hop": 2.2104342174019864,
+        "nonlinear_mean_gnn": 2.2136287185265817,
+        "global_pairwise": 2.2138079219738116,
+        "local_std_head": 1.6194813914988408,
+        "local_pairwise_head": 0.7507382314618035,
+        "local_bank_head": 0.902191962184701,
+        "detected_repair": 0.8791565278192228
+      },
+      "cmi_mean": {
+        "std": 0.022239675199518336,
+        "min": 0.020206444803861058,
+        "max": 0.0371407588506943,
+        "pairwise": 0.19624779632408343,
+        "noise": 0.022040795930119567
+      },
+      "global_cmi": {
+        "std": 0.007674773015092168,
+        "min": 7.944617083716735e-07,
+        "max": 0.007906599510198935,
+        "pairwise": 0.002855170928507337
+      },
+      "select_ok": 0.751953125,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.9765625,
+      "auroc_pairwise_cmi": 0.8968048095703125,
+      "auroc_noise_cmi": 0.3920135498046875,
+      "mse_pair_nodes": {
+        "mean_gnn": 3.7430193328133234,
+        "pna": 3.5387841408867415,
+        "detected_repair": 1.1848031691062897,
+        "local_bank_head": 1.1811827764708518
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 0.9306293302110862,
+        "pna": 0.9590792352234644,
+        "detected_repair": 0.6036972091284094,
+        "local_bank_head": 0.6507557962231083
+      },
+      "hop_purity": 0.9149292824426751,
+      "bank_slope_abs": 3.4006705780824653
+    },
+    {
+      "seed": 4,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.57421875,
+      "threshold": 0.0,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 1.8739985773547259,
+        "hop2_mean": 1.8691050671349314,
+        "pna": 1.891406320833427,
+        "pna_2hop": 1.8987063261209283,
+        "nonlinear_mean_gnn": 1.8025563398014803,
+        "global_pairwise": 1.794043313706222,
+        "local_std_head": 1.5762246790520233,
+        "local_pairwise_head": 0.6155403436867978,
+        "local_bank_head": 0.6886869930064446,
+        "detected_repair": 0.7231232440279729
+      },
+      "cmi_mean": {
+        "std": 0.02916629272484668,
+        "min": 0.02846229809557922,
+        "max": 0.02561520551284672,
+        "pairwise": 0.2265338483792215,
+        "noise": 0.013009149523357834
+      },
+      "global_cmi": {
+        "std": 0.010765732478938252,
+        "min": 0.0005993718844124461,
+        "max": 0.006993587013857688,
+        "pairwise": 0.0036360499680387465
+      },
+      "select_ok": 0.75390625,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.99609375,
+      "auroc_pairwise_cmi": 0.8944244384765625,
+      "auroc_noise_cmi": 0.505218505859375,
+      "mse_pair_nodes": {
+        "mean_gnn": 2.9058412209824755,
+        "pna": 2.9006415601952966,
+        "detected_repair": 0.7595678079834173,
+        "local_bank_head": 0.8528827028404277
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 0.9440663182828036,
+        "pna": 0.9818486359764327,
+        "detected_repair": 0.6902781431792392,
+        "local_bank_head": 0.5407081434029787
+      },
+      "hop_purity": 0.91854701543923,
+      "bank_slope_abs": 4.252624108294306
+    },
+    {
+      "seed": 5,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.84765625,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 2.1235180085471383,
+        "hop2_mean": 2.111264356576884,
+        "pna": 1.9944704338760593,
+        "pna_2hop": 2.0007904617738017,
+        "nonlinear_mean_gnn": 2.0829378236296647,
+        "global_pairwise": 1.9602816201969155,
+        "local_std_head": 1.7376148539023089,
+        "local_pairwise_head": 0.7444717907959981,
+        "local_bank_head": 0.8490123833605815,
+        "detected_repair": 0.7885046889426766
+      },
+      "cmi_mean": {
+        "std": 0.030571002036785668,
+        "min": 0.01767762325207705,
+        "max": 0.022727244720601485,
+        "pairwise": 0.19862678809164322,
+        "noise": 0.031404551029476535
+      },
+      "global_cmi": {
+        "std": 0.009251613228149626,
+        "min": 0.004015990442503496,
+        "max": 0.00046574507552614094,
+        "pairwise": 0.010969585769162444
+      },
+      "select_ok": 0.623046875,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.97265625,
+      "auroc_pairwise_cmi": 0.8120574951171875,
+      "auroc_noise_cmi": 0.7999725341796875,
+      "mse_pair_nodes": {
+        "mean_gnn": 3.7359194839797696,
+        "pna": 3.562362433443744,
+        "detected_repair": 1.075362976936772,
+        "local_bank_head": 1.1176713062566748
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 0.8146273990782962,
+        "pna": 0.7217110459917039,
+        "detected_repair": 0.5556432551592344,
+        "local_bank_head": 0.6309245518331646
+      },
+      "hop_purity": 0.918782904112804,
+      "bank_slope_abs": 3.614408485713497
+    },
+    {
+      "seed": 6,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.9453125,
+      "threshold": 0.02,
+      "base_alpha": 10.0,
+      "mse": {
+        "mean_gnn": 1.6997352149915634,
+        "hop2_mean": 1.7127946755641497,
+        "pna": 1.6922429263263217,
+        "pna_2hop": 1.7142339810869778,
+        "nonlinear_mean_gnn": 1.734146139408956,
+        "global_pairwise": 1.5493140407459784,
+        "local_std_head": 1.3538687622828418,
+        "local_pairwise_head": 0.7304096101006199,
+        "local_bank_head": 0.8104141788628318,
+        "detected_repair": 0.8351901148773585
+      },
+      "cmi_mean": {
+        "std": 0.014839712676529672,
+        "min": 0.017312648390410957,
+        "max": 0.013001441836879766,
+        "pairwise": 0.20707681558236088,
+        "noise": 0.017467723147744006
+      },
+      "global_cmi": {
+        "std": 3.097896960542167e-05,
+        "min": 0.002541578474712361,
+        "max": 1.84492298365664e-05,
+        "pairwise": 0.045293841635902554
+      },
+      "select_ok": 0.61328125,
+      "repair_rate": 0.763671875,
+      "slope_sign_acc": 0.80859375,
+      "auroc_pairwise_cmi": 0.7224273681640625,
+      "auroc_noise_cmi": 0.4963836669921875,
+      "mse_pair_nodes": {
+        "mean_gnn": 2.867844887229724,
+        "pna": 2.85003419447553,
+        "detected_repair": 1.1839139060744859,
+        "local_bank_head": 1.212309442234503
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 0.7515050104688217,
+        "pna": 0.752388838064023,
+        "detected_repair": 0.5521084490820433,
+        "local_bank_head": 0.4841697885964166
+      },
+      "hop_purity": 0.9136108777710347,
+      "bank_slope_abs": 3.7595702490512988
+    },
+    {
+      "seed": 7,
+      "task": "mixed",
+      "n": 512,
+      "mean_degree": 20.734375,
+      "threshold": 0.0,
+      "base_alpha": 0.1,
+      "mse": {
+        "mean_gnn": 1.8534124883743728,
+        "hop2_mean": 1.8642698841754266,
+        "pna": 1.9364921028496889,
+        "pna_2hop": 2.048188581770289,
+        "nonlinear_mean_gnn": 1.7969668728871058,
+        "global_pairwise": 1.8602105713666621,
+        "local_std_head": 1.5639171653517825,
+        "local_pairwise_head": 0.9027322662257646,
+        "local_bank_head": 1.0308425101243623,
+        "detected_repair": 0.987924712107906
+      },
+      "cmi_mean": {
+        "std": 0.016238425788137015,
+        "min": 0.024211210656304022,
+        "max": 0.026712637077458412,
+        "pairwise": 0.17127918468380504,
+        "noise": 0.018734629276519234
+      },
+      "global_cmi": {
+        "std": 9.090912797895261e-05,
+        "min": 0.005599455858502045,
+        "max": 0.009939208743529507,
+        "pairwise": 3.117094536388402e-05
+      },
+      "select_ok": 0.755859375,
+      "repair_rate": 1.0,
+      "slope_sign_acc": 0.99609375,
+      "auroc_pairwise_cmi": 0.8642425537109375,
+      "auroc_noise_cmi": 0.4861907958984375,
+      "mse_pair_nodes": {
+        "mean_gnn": 2.908039212261261,
+        "pna": 3.0578552521269624,
+        "detected_repair": 1.3087579063845256,
+        "local_bank_head": 1.404397652618465
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": 0.771032429648356,
+        "pna": 0.7856193970124877,
+        "detected_repair": 0.6586485390345336,
+        "local_bank_head": 0.6474569691435722
+      },
+      "hop_purity": 0.9146886876535846,
+      "bank_slope_abs": 3.339801922303133
+    }
+  ],
+  "summaries": [
+    {
+      "task": "signed_pairwise",
+      "n_seeds": 8,
+      "mean_degree": {
+        "mean": 20.72314453125,
+        "std": 0.1823540198153834,
+        "n": 8
+      },
+      "hop_purity": {
+        "mean": 0.9161847938097432,
+        "std": 0.003153844211149201,
+        "n": 8
+      },
+      "mse": {
+        "mean_gnn": {
+          "mean": 2.6670163312835053,
+          "std": 0.32471784440659796,
+          "n": 8
+        },
+        "hop2_mean": {
+          "mean": 2.6658234534364214,
+          "std": 0.3325691752181876,
+          "n": 8
+        },
+        "pna": {
+          "mean": 2.6587941133782556,
+          "std": 0.3119594261665181,
+          "n": 8
+        },
+        "pna_2hop": {
+          "mean": 2.6665220895500736,
+          "std": 0.33456153540299943,
+          "n": 8
+        },
+        "nonlinear_mean_gnn": {
+          "mean": 2.681075466032847,
+          "std": 0.29714724198910414,
+          "n": 8
+        },
+        "global_pairwise": {
+          "mean": 2.58034577328602,
+          "std": 0.3564343546901418,
+          "n": 8
+        },
+        "local_std_head": {
+          "mean": 2.450500167015581,
+          "std": 0.30152558431099596,
+          "n": 8
+        },
+        "local_pairwise_head": {
+          "mean": 1.0337067357044218,
+          "std": 0.09399509873442785,
+          "n": 8
+        },
+        "local_bank_head": {
+          "mean": 1.1323543514324044,
+          "std": 0.16286293722257195,
+          "n": 8
+        },
+        "detected_repair": {
+          "mean": 1.1326485416138623,
+          "std": 0.22032767067759956,
+          "n": 8
+        }
+      },
+      "cmi_mean": {
+        "std": {
+          "mean": 0.02552827098663135,
+          "std": 0.008848937708090527,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.02338724815877778,
+          "std": 0.005536250673112551,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.022317346021207107,
+          "std": 0.007438156338621234,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.3771758047005973,
+          "std": 0.026380547392050528,
+          "n": 8
+        },
+        "noise": {
+          "mean": 0.016337701406331583,
+          "std": 0.006696211332304867,
+          "n": 8
+        }
+      },
+      "global_cmi": {
+        "std": {
+          "mean": 0.004548166028260442,
+          "std": 0.0056985794891343125,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.0025844090267797427,
+          "std": 0.0027069118596920734,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.0029791972687335695,
+          "std": 0.0027780932789427744,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.009866934956525557,
+          "std": 0.011009656425756891,
+          "n": 8
+        }
+      },
+      "select_ok": {
+        "mean": 0.791015625,
+        "std": 0.03780048418145829,
+        "n": 8
+      },
+      "repair_rate": {
+        "mean": 0.919921875,
+        "std": 0.07554327971020983,
+        "n": 8
+      },
+      "slope_sign_acc": {
+        "mean": 0.92724609375,
+        "std": 0.022603029779603306,
+        "n": 8
+      },
+      "threshold": {
+        "mean": 0.02,
+        "std": 0.020701966780270628,
+        "n": 8
+      },
+      "paired": {
+        "repair_minus_mean": {
+          "mean_diff": -1.534367789669643,
+          "t": -15.517155780369615,
+          "n": 8
+        },
+        "repair_minus_pna": {
+          "mean_diff": -1.5261455717643932,
+          "t": -16.579237314587132,
+          "n": 8
+        },
+        "repair_minus_pna2": {
+          "mean_diff": -1.5338735479362113,
+          "t": -15.65426929071143,
+          "n": 8
+        },
+        "repair_minus_nonlinear": {
+          "mean_diff": -1.5484269244189843,
+          "t": -16.207563212712834,
+          "n": 8
+        },
+        "repair_minus_bank": {
+          "mean_diff": 0.00029419018145775133,
+          "t": 0.009143762897420157,
+          "n": 8
+        },
+        "bank_minus_pna": {
+          "mean_diff": -1.5264397619458512,
+          "t": -16.8880844936473,
+          "n": 8
+        },
+        "pair_head_minus_pna": {
+          "mean_diff": -1.6250873776738337,
+          "t": -17.50779066393971,
+          "n": 8
+        }
+      }
+    },
+    {
+      "task": "moment",
+      "n_seeds": 8,
+      "mean_degree": {
+        "mean": 20.72314453125,
+        "std": 0.1823540198153834,
+        "n": 8
+      },
+      "hop_purity": {
+        "mean": 0.9161847938097432,
+        "std": 0.003153844211149201,
+        "n": 8
+      },
+      "mse": {
+        "mean_gnn": {
+          "mean": 2.6514830313900513,
+          "std": 0.3473568350919297,
+          "n": 8
+        },
+        "hop2_mean": {
+          "mean": 2.60212021756187,
+          "std": 0.3875882759779884,
+          "n": 8
+        },
+        "pna": {
+          "mean": 0.09938163770589103,
+          "std": 0.00950706191418787,
+          "n": 8
+        },
+        "pna_2hop": {
+          "mean": 0.09972550089594451,
+          "std": 0.009192778192915411,
+          "n": 8
+        },
+        "nonlinear_mean_gnn": {
+          "mean": 2.497496617047576,
+          "std": 0.41245664767344825,
+          "n": 8
+        },
+        "global_pairwise": {
+          "mean": 2.6274269111412125,
+          "std": 0.3342902993330702,
+          "n": 8
+        },
+        "local_std_head": {
+          "mean": 0.1651054135934975,
+          "std": 0.02161622884545525,
+          "n": 8
+        },
+        "local_pairwise_head": {
+          "mean": 2.3949928516915326,
+          "std": 0.25055087564816225,
+          "n": 8
+        },
+        "local_bank_head": {
+          "mean": 0.19481083252609838,
+          "std": 0.03202467998622918,
+          "n": 8
+        },
+        "detected_repair": {
+          "mean": 0.16660368905835093,
+          "std": 0.022612081126618302,
+          "n": 8
+        }
+      },
+      "cmi_mean": {
+        "std": {
+          "mean": 1.5512045455493115,
+          "std": 0.07196098550329669,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.2093172061856946,
+          "std": 0.03619845089921353,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.21657545950207463,
+          "std": 0.051638717377487986,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.021907711228930447,
+          "std": 0.005972928367271273,
+          "n": 8
+        },
+        "noise": {
+          "mean": 0.01647977924498264,
+          "std": 0.004417130483414433,
+          "n": 8
+        }
+      },
+      "global_cmi": {
+        "std": {
+          "mean": 1.5802686789920362,
+          "std": 0.06926188744176044,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.20090446574444365,
+          "std": 0.03580859337794494,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.19867510521794113,
+          "std": 0.04587922872883671,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.0029883332956147832,
+          "std": 0.004833817996669697,
+          "n": 8
+        }
+      },
+      "select_ok": {
+        "mean": 0.998779296875,
+        "std": 0.0027497772522917167,
+        "n": 8
+      },
+      "repair_rate": {
+        "mean": 0.998779296875,
+        "std": 0.0027497772522917167,
+        "n": 8
+      },
+      "slope_sign_acc": null,
+      "threshold": {
+        "mean": 0.2,
+        "std": 0.37032803990902063,
+        "n": 8
+      },
+      "paired": {
+        "repair_minus_mean": {
+          "mean_diff": -2.4848793423317,
+          "t": -19.46925222011279,
+          "n": 8
+        },
+        "repair_minus_pna": {
+          "mean_diff": 0.06722205135245987,
+          "t": 7.269311159277208,
+          "n": 8
+        },
+        "repair_minus_pna2": {
+          "mean_diff": 0.06687818816240641,
+          "t": 7.138229917177571,
+          "n": 8
+        },
+        "repair_minus_nonlinear": {
+          "mean_diff": -2.330892927989225,
+          "t": -15.5473394835718,
+          "n": 8
+        },
+        "repair_minus_bank": {
+          "mean_diff": -0.028207143467747456,
+          "t": -2.8704871078927203,
+          "n": 8
+        },
+        "bank_minus_pna": {
+          "mean_diff": 0.09542919482020734,
+          "t": 7.136892401080382,
+          "n": 8
+        },
+        "pair_head_minus_pna": {
+          "mean_diff": 2.2956112139856417,
+          "t": 25.327501780957554,
+          "n": 8
+        }
+      }
+    },
+    {
+      "task": "mean",
+      "n_seeds": 8,
+      "mean_degree": {
+        "mean": 20.72314453125,
+        "std": 0.1823540198153834,
+        "n": 8
+      },
+      "hop_purity": {
+        "mean": 0.9161847938097432,
+        "std": 0.003153844211149201,
+        "n": 8
+      },
+      "mse": {
+        "mean_gnn": {
+          "mean": 0.09818336105077582,
+          "std": 0.007993320236137755,
+          "n": 8
+        },
+        "hop2_mean": {
+          "mean": 0.09776651277645369,
+          "std": 0.00755169335638019,
+          "n": 8
+        },
+        "pna": {
+          "mean": 0.09823882601981604,
+          "std": 0.00821321803934112,
+          "n": 8
+        },
+        "pna_2hop": {
+          "mean": 0.09853961731956093,
+          "std": 0.00782183560301295,
+          "n": 8
+        },
+        "nonlinear_mean_gnn": {
+          "mean": 0.11063465732185698,
+          "std": 0.010310408055232192,
+          "n": 8
+        },
+        "global_pairwise": {
+          "mean": 0.09862473290478704,
+          "std": 0.008260048489655067,
+          "n": 8
+        },
+        "local_std_head": {
+          "mean": 0.11347231362169272,
+          "std": 0.010099399923601067,
+          "n": 8
+        },
+        "local_pairwise_head": {
+          "mean": 0.11313097162406033,
+          "std": 0.010126047199272578,
+          "n": 8
+        },
+        "local_bank_head": {
+          "mean": 0.1331533014569956,
+          "std": 0.016946276718546035,
+          "n": 8
+        },
+        "detected_repair": {
+          "mean": 0.10075460719575652,
+          "std": 0.006027780867516062,
+          "n": 8
+        }
+      },
+      "cmi_mean": {
+        "std": {
+          "mean": 0.015026996886595152,
+          "std": 0.005066048710457358,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.01767802425550899,
+          "std": 0.006474977490510102,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.01626852301598074,
+          "std": 0.006246262870921428,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.016931689724927264,
+          "std": 0.005594430621672893,
+          "n": 8
+        },
+        "noise": {
+          "mean": 0.016906474117124502,
+          "std": 0.00477322224460389,
+          "n": 8
+        }
+      },
+      "global_cmi": {
+        "std": {
+          "mean": 0.002550887984069026,
+          "std": 0.002361074926466022,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.004422548275661352,
+          "std": 0.005171421508429915,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.002863611963075435,
+          "std": 0.00410960018977175,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.0027472635452020356,
+          "std": 0.002950161292408443,
+          "n": 8
+        }
+      },
+      "select_ok": {
+        "mean": 0.990478515625,
+        "std": 0.016718094816726585,
+        "n": 8
+      },
+      "repair_rate": {
+        "mean": 0.009521484375,
+        "std": 0.016718094816726585,
+        "n": 8
+      },
+      "slope_sign_acc": null,
+      "threshold": {
+        "mean": 0.3875,
+        "std": 0.203100960115899,
+        "n": 8
+      },
+      "paired": {
+        "repair_minus_mean": {
+          "mean_diff": 0.0025712461449806934,
+          "t": 0.8992662353681243,
+          "n": 8
+        },
+        "repair_minus_pna": {
+          "mean_diff": 0.002515781175940479,
+          "t": 0.9134346637493791,
+          "n": 8
+        },
+        "repair_minus_pna2": {
+          "mean_diff": 0.002214989876195587,
+          "t": 0.7918955677566917,
+          "n": 8
+        },
+        "repair_minus_nonlinear": {
+          "mean_diff": -0.009880050126100463,
+          "t": -2.53845592980101,
+          "n": 8
+        },
+        "repair_minus_bank": {
+          "mean_diff": -0.032398694261239085,
+          "t": -5.33321730597831,
+          "n": 8
+        },
+        "bank_minus_pna": {
+          "mean_diff": 0.034914475437179564,
+          "t": 5.289040376589619,
+          "n": 8
+        },
+        "pair_head_minus_pna": {
+          "mean_diff": 0.01489214560424429,
+          "t": 3.76221078287761,
+          "n": 8
+        }
+      }
+    },
+    {
+      "task": "mixed",
+      "n_seeds": 8,
+      "mean_degree": {
+        "mean": 20.72314453125,
+        "std": 0.1823540198153834,
+        "n": 8
+      },
+      "hop_purity": {
+        "mean": 0.9161847938097432,
+        "std": 0.003153844211149201,
+        "n": 8
+      },
+      "mse": {
+        "mean_gnn": {
+          "mean": 2.1378791807292394,
+          "std": 0.44283231534408596,
+          "n": 8
+        },
+        "hop2_mean": {
+          "mean": 2.1103853628208813,
+          "std": 0.40493142339959254,
+          "n": 8
+        },
+        "pna": {
+          "mean": 2.097491561484196,
+          "std": 0.39911320649500387,
+          "n": 8
+        },
+        "pna_2hop": {
+          "mean": 2.0806685833662666,
+          "std": 0.334851631186557,
+          "n": 8
+        },
+        "nonlinear_mean_gnn": {
+          "mean": 2.0982295359271657,
+          "std": 0.40876803815008333,
+          "n": 8
+        },
+        "global_pairwise": {
+          "mean": 2.026216056109113,
+          "std": 0.3225627411964761,
+          "n": 8
+        },
+        "local_std_head": {
+          "mean": 1.6299434139958897,
+          "std": 0.18125926535184853,
+          "n": 8
+        },
+        "local_pairwise_head": {
+          "mean": 0.8047401040087419,
+          "std": 0.1163838200507908,
+          "n": 8
+        },
+        "local_bank_head": {
+          "mean": 0.8896468524638472,
+          "std": 0.11120191734351904,
+          "n": 8
+        },
+        "detected_repair": {
+          "mean": 0.9303913706964919,
+          "std": 0.17115394906633855,
+          "n": 8
+        }
+      },
+      "cmi_mean": {
+        "std": {
+          "mean": 0.020572780409607024,
+          "std": 0.006758927787881409,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.021881001568998255,
+          "std": 0.005339866946674903,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.022953353515519144,
+          "std": 0.007284722901644717,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.18680180724532125,
+          "std": 0.040803865191984756,
+          "n": 8
+        },
+        "noise": {
+          "mean": 0.019040737614901288,
+          "std": 0.005991359692617914,
+          "n": 8
+        }
+      },
+      "global_cmi": {
+        "std": {
+          "mean": 0.003548761997798312,
+          "std": 0.004777685465129629,
+          "n": 8
+        },
+        "min": {
+          "mean": 0.0025493836334291044,
+          "std": 0.002847286330364883,
+          "n": 8
+        },
+        "max": {
+          "mean": 0.00411726059823153,
+          "std": 0.003919504131750617,
+          "n": 8
+        },
+        "pairwise": {
+          "mean": 0.014106884314125262,
+          "std": 0.015711888287859098,
+          "n": 8
+        }
+      },
+      "select_ok": {
+        "mean": 0.701171875,
+        "std": 0.05942490853559882,
+        "n": 8
+      },
+      "repair_rate": {
+        "mean": 0.928466796875,
+        "std": 0.13510260300848892,
+        "n": 8
+      },
+      "slope_sign_acc": {
+        "mean": 0.94287109375,
+        "std": 0.06115807934316866,
+        "n": 8
+      },
+      "threshold": {
+        "mean": 0.00875,
+        "std": 0.018077215335491094,
+        "n": 8
+      },
+      "paired": {
+        "repair_minus_mean": {
+          "mean_diff": -1.2074878100327477,
+          "t": -10.542949088960867,
+          "n": 8
+        },
+        "repair_minus_pna": {
+          "mean_diff": -1.1671001907877039,
+          "t": -12.0963102734168,
+          "n": 8
+        },
+        "repair_minus_pna2": {
+          "mean_diff": -1.150277212669775,
+          "t": -14.971825197990754,
+          "n": 8
+        },
+        "repair_minus_nonlinear": {
+          "mean_diff": -1.1678381652306742,
+          "t": -11.422656510135578,
+          "n": 8
+        },
+        "repair_minus_bank": {
+          "mean_diff": 0.04074451823264458,
+          "t": 0.7755990594175324,
+          "n": 8
+        },
+        "bank_minus_pna": {
+          "mean_diff": -1.2078447090203486,
+          "t": -8.59470085893091,
+          "n": 8
+        },
+        "pair_head_minus_pna": {
+          "mean_diff": -1.292751457475454,
+          "t": -9.24842212161919,
+          "n": 8
+        }
+      },
+      "auroc_pairwise_cmi": {
+        "mean": 0.8219203948974609,
+        "std": 0.06463562732771742,
+        "n": 8
+      },
+      "auroc_noise_cmi": {
+        "mean": 0.5429115295410156,
+        "std": 0.12502110883908166,
+        "n": 8
+      },
+      "mse_pair_nodes": {
+        "mean_gnn": {
+          "mean": 3.5137333290507167,
+          "std": 0.6694044027014682,
+          "n": 8
+        },
+        "pna": {
+          "mean": 3.4320006348268954,
+          "std": 0.5885698027496358,
+          "n": 8
+        },
+        "detected_repair": {
+          "mean": 1.2835064972293857,
+          "std": 0.299398232900404,
+          "n": 8
+        },
+        "local_bank_head": {
+          "mean": 1.2418765846357007,
+          "std": 0.2312665833773494,
+          "n": 8
+        }
+      },
+      "mse_mean_nodes": {
+        "mean_gnn": {
+          "mean": 0.7560248042076839,
+          "std": 0.2462110600893007,
+          "n": 8
+        },
+        "pna": {
+          "mean": 0.7571671967805558,
+          "std": 0.22605512782338796,
+          "n": 8
+        },
+        "detected_repair": {
+          "mean": 0.5643095331460204,
+          "std": 0.1682125816670702,
+          "n": 8
+        },
+        "local_bank_head": {
+          "mean": 0.5313241160330027,
+          "std": 0.12788723042773192,
+          "n": 8
+        }
+      }
+    }
+  ]
+}
