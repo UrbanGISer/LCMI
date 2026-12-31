@@ -1,0 +1,2664 @@
+{
+  "seeds": 8,
+  "seed0": 83,
+  "elapsed_sec": 33.95965766906738,
+  "n_nodes": 1600,
+  "graph_k": 14,
+  "fp_k": 10,
+  "fp_k_note": "ordered graph neighborhood, train labels only",
+  "link_k": 36,
+  "summary": {
+    "attribute_knn/agree": {
+      "mse": {
+        "global_ridge": {
+          "mean": 2.77500749347287,
+          "sd": 0.149423118826095
+        },
+        "given_graph_linear_head": {
+          "mean": 0.25452968929106723,
+          "sd": 0.02269782668749151
+        },
+        "attribute_knn_linear_head": {
+          "mean": 0.2252087467150204,
+          "sd": 0.017565825791319597
+        },
+        "relationship_link_linear_head": {
+          "mean": 0.2683246129964071,
+          "sd": 0.04695930633383885
+        },
+        "relationship_group_linear_head": {
+          "mean": 0.28542050626553245,
+          "sd": 0.11772785644512672
+        },
+        "attribute_group_linear_head": {
+          "mean": 0.212626070680992,
+          "sd": 0.020965337784236177
+        },
+        "unsigned_dependence_link": {
+          "mean": 3.0895672413730186,
+          "sd": 0.1409005264290699
+        },
+        "shuffled_relationship_link": {
+          "mean": 3.086909385596152,
+          "sd": 0.29074711165475303
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.20881452623947216,
+          "sd": 0.0176518870182431
+        },
+        "given_graph_label_mean": {
+          "mean": 0.3677655172013394,
+          "sd": 0.027893496144870546
+        },
+        "attribute_label_mean": {
+          "mean": 0.4971267859908708,
+          "sd": 0.025419089014531455
+        },
+        "relationship_label_mean": {
+          "mean": 2.9135741799890384,
+          "sd": 0.15659164302266018
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 0.99953125,
+          "sd": 0.0007775208617626772
+        },
+        "attribute": {
+          "mean": 0.9994285300925925,
+          "sd": 0.0007522750676313246
+        },
+        "relationship": {
+          "mean": 0.9902126736111111,
+          "sd": 0.004844690462722465
+        },
+        "unsigned_dependence": {
+          "mean": 0.5144892939814814,
+          "sd": 0.01569456325445013
+        },
+        "shuffled_relationship": {
+          "mean": 0.5173683449074074,
+          "sd": 0.015266106474528014
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.9794270833333334,
+        "sd": 0.007750248011904657
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": -0.04311586628138672,
+          "sd": 0.038218752806843295,
+          "t": -3.190844199274027,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": -0.013794923705339853,
+          "sd": 0.033880574467455925,
+          "t": -1.1516314881102812,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": -0.06021175955051208,
+          "sd": 0.107868582886133,
+          "t": -1.578815345346094,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": -0.0308908169744652,
+          "sd": 0.10509073804295171,
+          "t": -0.8313998575253831,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 2.8185847725997446,
+          "sd": 0.31179412482070806,
+          "t": 25.568671727865134,
+          "n": 8
+        }
+      }
+    },
+    "attribute_knn/disagree": {
+      "mse": {
+        "global_ridge": {
+          "mean": 2.8134734039806326,
+          "sd": 0.2957305755950181
+        },
+        "given_graph_linear_head": {
+          "mean": 3.842788949119101,
+          "sd": 0.46629297121921354
+        },
+        "attribute_knn_linear_head": {
+          "mean": 3.0353097253200207,
+          "sd": 0.39250631903089483
+        },
+        "relationship_link_linear_head": {
+          "mean": 3.0686618191339505,
+          "sd": 0.28889230552637735
+        },
+        "relationship_group_linear_head": {
+          "mean": 2.821262026164845,
+          "sd": 0.3054224704713212
+        },
+        "attribute_group_linear_head": {
+          "mean": 2.8050284558855925,
+          "sd": 0.3273377167333342
+        },
+        "unsigned_dependence_link": {
+          "mean": 3.1737019933192796,
+          "sd": 0.4583109772685432
+        },
+        "shuffled_relationship_link": {
+          "mean": 3.17060323975095,
+          "sd": 0.3238706217639009
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.20436611311184089,
+          "sd": 0.011310242343805317
+        },
+        "given_graph_label_mean": {
+          "mean": 3.065878958877448,
+          "sd": 0.3372846854891479
+        },
+        "attribute_label_mean": {
+          "mean": 2.834182807693804,
+          "sd": 0.3148521838131741
+        },
+        "relationship_label_mean": {
+          "mean": 2.948071653241527,
+          "sd": 0.21831109530989323
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 0.51609375,
+          "sd": 0.015196607514847433
+        },
+        "attribute": {
+          "mean": 0.514945023148148,
+          "sd": 0.011469257108538735
+        },
+        "relationship": {
+          "mean": 0.5150318287037037,
+          "sd": 0.01010173687958639
+        },
+        "unsigned_dependence": {
+          "mean": 0.514402488425926,
+          "sd": 0.010314174527902741
+        },
+        "shuffled_relationship": {
+          "mean": 0.512449363425926,
+          "sd": 0.010005500263080046
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.5122395833333333,
+        "sd": 0.02146187268545472
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": -0.033352093813930284,
+          "sd": 0.2569562696677403,
+          "t": -0.36712070475018743,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": 0.7741271299851501,
+          "sd": 0.2740341945397984,
+          "t": 7.990105673231685,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": 0.21404769915517585,
+          "sd": 0.18181783502118457,
+          "t": 3.3298071017591373,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": 1.0215269229542563,
+          "sd": 0.21036153945690997,
+          "t": 13.734993882444805,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 0.10194142061699918,
+          "sd": 0.21037575812329914,
+          "t": 1.3705660850871009,
+          "n": 8
+        }
+      }
+    },
+    "latent_knn/agree": {
+      "mse": {
+        "global_ridge": {
+          "mean": 2.802225564414721,
+          "sd": 0.2086619889776143
+        },
+        "given_graph_linear_head": {
+          "mean": 0.3319853837662286,
+          "sd": 0.044811379348441586
+        },
+        "attribute_knn_linear_head": {
+          "mean": 0.21120261356973985,
+          "sd": 0.010639211116380944
+        },
+        "relationship_link_linear_head": {
+          "mean": 0.21993363855948977,
+          "sd": 0.009251399899110918
+        },
+        "relationship_group_linear_head": {
+          "mean": 0.19979503460345704,
+          "sd": 0.010056719755208778
+        },
+        "attribute_group_linear_head": {
+          "mean": 0.19816237804030204,
+          "sd": 0.011027722124043886
+        },
+        "unsigned_dependence_link": {
+          "mean": 3.036264397586672,
+          "sd": 0.26475115666314364
+        },
+        "shuffled_relationship_link": {
+          "mean": 3.0433270675120117,
+          "sd": 0.30170125340084825
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.1981645974179898,
+          "sd": 0.011026339217095147
+        },
+        "given_graph_label_mean": {
+          "mean": 3.119893236335046,
+          "sd": 0.15265733696818262
+        },
+        "attribute_label_mean": {
+          "mean": 0.4757512215792442,
+          "sd": 0.04614456206447865
+        },
+        "relationship_label_mean": {
+          "mean": 2.8769697248165578,
+          "sd": 0.1967787616209207
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "attribute": {
+          "mean": 0.9996166087962963,
+          "sd": 0.00041029993479405383
+        },
+        "relationship": {
+          "mean": 0.9991898148148148,
+          "sd": 0.0017322487901731123
+        },
+        "unsigned_dependence": {
+          "mean": 0.5322048611111111,
+          "sd": 0.006764364872488759
+        },
+        "shuffled_relationship": {
+          "mean": 0.5429036458333334,
+          "sd": 0.014186317936673213
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.9981770833333333,
+        "sd": 0.004375354294044376
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": -0.008731024989749953,
+          "sd": 0.009266826075335454,
+          "t": -2.6648895433112623,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": 0.11205174520673884,
+          "sd": 0.04961629873011586,
+          "t": 6.387622689104786,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": 0.011407578966282781,
+          "sd": 0.009337959946942304,
+          "t": 3.4553056512609692,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": 0.1321903491627716,
+          "sd": 0.0509989262146763,
+          "t": 7.331345911633253,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 2.8233934289525218,
+          "sd": 0.3007733561589269,
+          "t": 26.550764536669387,
+          "n": 8
+        }
+      }
+    },
+    "latent_knn/disagree": {
+      "mse": {
+        "global_ridge": {
+          "mean": 2.9390178928555417,
+          "sd": 0.13703125284419965
+        },
+        "given_graph_linear_head": {
+          "mean": 0.3237379817455178,
+          "sd": 0.021401960213147712
+        },
+        "attribute_knn_linear_head": {
+          "mean": 3.085423203916857,
+          "sd": 0.2240871618231498
+        },
+        "relationship_link_linear_head": {
+          "mean": 0.23424694588635186,
+          "sd": 0.02080508543789355
+        },
+        "relationship_group_linear_head": {
+          "mean": 0.22572205081763236,
+          "sd": 0.048225051427993146
+        },
+        "attribute_group_linear_head": {
+          "mean": 2.888380454370386,
+          "sd": 0.15815787722702102
+        },
+        "unsigned_dependence_link": {
+          "mean": 3.047980189937155,
+          "sd": 0.26468257579993565
+        },
+        "shuffled_relationship_link": {
+          "mean": 2.933660841486984,
+          "sd": 0.20802780075942928
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.21430609180386545,
+          "sd": 0.018911583046454253
+        },
+        "given_graph_label_mean": {
+          "mean": 3.287746805874073,
+          "sd": 0.14884946250406042
+        },
+        "attribute_label_mean": {
+          "mean": 2.9172753856869345,
+          "sd": 0.18315470857800545
+        },
+        "relationship_label_mean": {
+          "mean": 3.031837342523035,
+          "sd": 0.15853170562848584
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "attribute": {
+          "mean": 0.5221643518518518,
+          "sd": 0.024446046161148267
+        },
+        "relationship": {
+          "mean": 0.9999059606481482,
+          "sd": 0.000265983453571344
+        },
+        "unsigned_dependence": {
+          "mean": 0.5463179976851852,
+          "sd": 0.01622373742357079
+        },
+        "shuffled_relationship": {
+          "mean": 0.550535300925926,
+          "sd": 0.011680961060531085
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.9997395833333333,
+        "sd": 0.0007365695637359844
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": 2.851176258030505,
+          "sd": 0.2134303595425522,
+          "t": 37.78442899562287,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": 0.08949103585916597,
+          "sd": 0.02106772858654686,
+          "t": 12.014530764713392,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": 2.8597011530992247,
+          "sd": 0.20147112890583754,
+          "t": 40.14697467583131,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": 0.0980159309278855,
+          "sd": 0.04100968052929255,
+          "t": 6.7601335615296705,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 2.6994138956006317,
+          "sd": 0.20192044924842392,
+          "t": 37.8123935027507,
+          "n": 8
+        }
+      }
+    },
+    "latent_knn/scale_confound": {
+      "mse": {
+        "global_ridge": {
+          "mean": 0.21181419441958277,
+          "sd": 0.013497224443981704
+        },
+        "given_graph_linear_head": {
+          "mean": 0.3207148512841426,
+          "sd": 0.02897288014390662
+        },
+        "attribute_knn_linear_head": {
+          "mean": 0.22117111838552136,
+          "sd": 0.013681341380622132
+        },
+        "relationship_link_linear_head": {
+          "mean": 0.2256663791040643,
+          "sd": 0.014100660492680469
+        },
+        "relationship_group_linear_head": {
+          "mean": 0.212898997272148,
+          "sd": 0.013304255909902397
+        },
+        "attribute_group_linear_head": {
+          "mean": 0.2126000837701385,
+          "sd": 0.013866093066369956
+        },
+        "unsigned_dependence_link": {
+          "mean": 0.2313444789503859,
+          "sd": 0.012219657318192186
+        },
+        "shuffled_relationship_link": {
+          "mean": 0.2288815210562612,
+          "sd": 0.012092234964730586
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.21181419441958277,
+          "sd": 0.013497224443981704
+        },
+        "given_graph_label_mean": {
+          "mean": 5.731393074736702,
+          "sd": 0.8698141416722822
+        },
+        "attribute_label_mean": {
+          "mean": 1.1234583519607444,
+          "sd": 0.14532887639821707
+        },
+        "relationship_label_mean": {
+          "mean": 5.306791822361328,
+          "sd": 0.811928651415754
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "attribute": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "relationship": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "unsigned_dependence": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "shuffled_relationship": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.9955729166666667,
+        "sd": 0.007669828217173604
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": -0.004495260718542955,
+          "sd": 0.0041733006108944344,
+          "t": -3.0466334766159897,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": 0.09504847218007828,
+          "sd": 0.02363934757520656,
+          "t": 11.372466013477444,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": 0.008272121113373339,
+          "sd": 0.0023870870812814663,
+          "t": 9.801524175519598,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": 0.10781585401199459,
+          "sd": 0.02463665702952492,
+          "t": 12.37786789010154,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 0.003215141952196878,
+          "sd": 0.00480233146785545,
+          "t": 1.8936207898960449,
+          "n": 8
+        }
+      },
+      "scale_alignment": {
+        "unsigned_dependence": {
+          "mean": 0.2094456720847367,
+          "sd": 0.11710700194468794
+        },
+        "signed_slope_magnitude": {
+          "mean": 0.08235608615976198,
+          "sd": 0.05642802492497414
+        }
+      }
+    },
+    "sbm/agree": {
+      "mse": {
+        "global_ridge": {
+          "mean": 2.8951326780096895,
+          "sd": 0.17856620758637265
+        },
+        "given_graph_linear_head": {
+          "mean": 0.31525281784958026,
+          "sd": 0.019692331872962432
+        },
+        "attribute_knn_linear_head": {
+          "mean": 0.21250595257228105,
+          "sd": 0.016758832365832924
+        },
+        "relationship_link_linear_head": {
+          "mean": 0.2201114553696969,
+          "sd": 0.0084877980563991
+        },
+        "relationship_group_linear_head": {
+          "mean": 0.2028647964171642,
+          "sd": 0.011463431254395324
+        },
+        "attribute_group_linear_head": {
+          "mean": 0.20156304184154358,
+          "sd": 0.012251644406118718
+        },
+        "unsigned_dependence_link": {
+          "mean": 2.910157222325776,
+          "sd": 0.228538762087137
+        },
+        "shuffled_relationship_link": {
+          "mean": 2.9021970964191905,
+          "sd": 0.34313773601132386
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.2015139166622426,
+          "sd": 0.012263125083068245
+        },
+        "given_graph_label_mean": {
+          "mean": 3.297578198722496,
+          "sd": 0.20175587200427134
+        },
+        "attribute_label_mean": {
+          "mean": 0.5190029248685388,
+          "sd": 0.05888511038250507
+        },
+        "relationship_label_mean": {
+          "mean": 2.9973979036203886,
+          "sd": 0.20558211898448495
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "attribute": {
+          "mean": 0.999754050925926,
+          "sd": 0.00020922702934595384
+        },
+        "relationship": {
+          "mean": 0.9998553240740741,
+          "sd": 0.0004092053131866711
+        },
+        "unsigned_dependence": {
+          "mean": 0.5673321759259259,
+          "sd": 0.025151108579674866
+        },
+        "shuffled_relationship": {
+          "mean": 0.5652633101851852,
+          "sd": 0.0219746301244366
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.9997395833333333,
+        "sd": 0.0007365695637359844
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": -0.007605502797415835,
+          "sd": 0.010942551419893393,
+          "t": -1.9658678843798894,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": 0.09514136247988333,
+          "sd": 0.01280228269414594,
+          "t": 21.01972099448032,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": 0.009641156155116837,
+          "sd": 0.011190078146510159,
+          "t": 2.4369184223749687,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": 0.112388021432416,
+          "sd": 0.01358814893058602,
+          "t": 23.394012675300598,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 2.6820856410494933,
+          "sd": 0.34091692351302927,
+          "t": 22.252001161645865,
+          "n": 8
+        }
+      }
+    },
+    "sbm/disagree": {
+      "mse": {
+        "global_ridge": {
+          "mean": 2.8002295237725243,
+          "sd": 0.1387073688085181
+        },
+        "given_graph_linear_head": {
+          "mean": 0.33266251074910136,
+          "sd": 0.06664278640412974
+        },
+        "attribute_knn_linear_head": {
+          "mean": 2.977266791260242,
+          "sd": 0.22345082875481354
+        },
+        "relationship_link_linear_head": {
+          "mean": 0.23926263289993077,
+          "sd": 0.036534678760159485
+        },
+        "relationship_group_linear_head": {
+          "mean": 0.21101125322687844,
+          "sd": 0.018373778222552043
+        },
+        "attribute_group_linear_head": {
+          "mean": 2.7788972578133917,
+          "sd": 0.10574417039415042
+        },
+        "unsigned_dependence_link": {
+          "mean": 2.7109620533099266,
+          "sd": 0.1239040272301577
+        },
+        "shuffled_relationship_link": {
+          "mean": 2.740256172732072,
+          "sd": 0.2327732327873806
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.21104161826575077,
+          "sd": 0.01853254051889746
+        },
+        "given_graph_label_mean": {
+          "mean": 3.1304150526087766,
+          "sd": 0.13431742431657215
+        },
+        "attribute_label_mean": {
+          "mean": 2.795154198566615,
+          "sd": 0.1157368625137698
+        },
+        "relationship_label_mean": {
+          "mean": 2.8909315556578763,
+          "sd": 0.15040467889535383
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "attribute": {
+          "mean": 0.5084707754629629,
+          "sd": 0.009785444626618013
+        },
+        "relationship": {
+          "mean": 0.9995659722222222,
+          "sd": 0.0012044030325049314
+        },
+        "unsigned_dependence": {
+          "mean": 0.5561559606481481,
+          "sd": 0.014115962911405317
+        },
+        "shuffled_relationship": {
+          "mean": 0.5597222222222222,
+          "sd": 0.0102215710100446
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.9984375,
+        "sd": 0.004419417382415906
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": 2.738004158360311,
+          "sd": 0.2153288152220629,
+          "t": 35.96474174247294,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": 0.09339987784917064,
+          "sd": 0.05245671866525628,
+          "t": 5.036051714221048,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": 2.7662555380333638,
+          "sd": 0.22154873134626055,
+          "t": 35.31571654781671,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": 0.12165125752222294,
+          "sd": 0.05508236482914129,
+          "t": 6.246676547069801,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 2.500993539832141,
+          "sd": 0.21220322113101556,
+          "t": 33.33539391708273,
+          "n": 8
+        }
+      }
+    },
+    "sbm_leaky/disagree": {
+      "mse": {
+        "global_ridge": {
+          "mean": 2.7936641745896074,
+          "sd": 0.207845089033002
+        },
+        "given_graph_linear_head": {
+          "mean": 1.0363131219002932,
+          "sd": 0.09919554624032802
+        },
+        "attribute_knn_linear_head": {
+          "mean": 3.0505316608966906,
+          "sd": 0.30009015447107085
+        },
+        "relationship_link_linear_head": {
+          "mean": 0.6095110576676559,
+          "sd": 0.12617005785584764
+        },
+        "relationship_group_linear_head": {
+          "mean": 0.6466896638785129,
+          "sd": 0.16485390653982232
+        },
+        "attribute_group_linear_head": {
+          "mean": 2.763181915824158,
+          "sd": 0.23537010338553954
+        },
+        "unsigned_dependence_link": {
+          "mean": 3.135556973710239,
+          "sd": 0.24742069710895487
+        },
+        "shuffled_relationship_link": {
+          "mean": 3.2029539609031454,
+          "sd": 0.30053233207230834
+        },
+        "oracle_mechanism_group": {
+          "mean": 0.20011867714731102,
+          "sd": 0.018596410616868002
+        },
+        "given_graph_label_mean": {
+          "mean": 3.1705889176260973,
+          "sd": 0.19951587668593201
+        },
+        "attribute_label_mean": {
+          "mean": 2.842464895998046,
+          "sd": 0.22572601199140926
+        },
+        "relationship_label_mean": {
+          "mean": 2.9213043288982043,
+          "sd": 0.1716529910842809
+        }
+      },
+      "purity": {
+        "given_graph": {
+          "mean": 0.8414843750000001,
+          "sd": 0.006564920660886176
+        },
+        "attribute": {
+          "mean": 0.5138888888888888,
+          "sd": 0.015721854673398043
+        },
+        "relationship": {
+          "mean": 0.934396701388889,
+          "sd": 0.008091034533785518
+        },
+        "unsigned_dependence": {
+          "mean": 0.5152777777777778,
+          "sd": 0.01367875931591357
+        },
+        "shuffled_relationship": {
+          "mean": 0.5156684027777778,
+          "sd": 0.012700093206925873
+        }
+      },
+      "fingerprint_sign_accuracy": {
+        "mean": 0.9424479166666666,
+        "sd": 0.010850347216666473
+      },
+      "contrasts": {
+        "attribute_minus_relationship_link": {
+          "delta": 2.441020603229035,
+          "sd": 0.27924656947961185,
+          "t": 24.724561161498528,
+          "n": 8
+        },
+        "given_graph_minus_relationship_link": {
+          "delta": 0.4268020642326374,
+          "sd": 0.09820988830824953,
+          "t": 12.291822709178822,
+          "n": 8
+        },
+        "attribute_minus_relationship_group": {
+          "delta": 2.403841997018178,
+          "sd": 0.30369600711660266,
+          "t": 22.387821204905688,
+          "n": 8
+        },
+        "given_graph_minus_relationship_group": {
+          "delta": 0.3896234580217802,
+          "sd": 0.12745740926469318,
+          "t": 8.646194548153911,
+          "n": 8
+        },
+        "shuffled_minus_relationship_link": {
+          "delta": 2.5934429032354895,
+          "sd": 0.30128295191994847,
+          "t": 24.3470936780412,
+          "n": 8
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.7665404647980467,
+        "given_graph_linear_head": 0.29555269507826887,
+        "attribute_knn_linear_head": 2.728085211796434,
+        "relationship_link_linear_head": 0.21843204114879852,
+        "relationship_group_linear_head": 0.1974615193591403,
+        "attribute_group_linear_head": 2.5901522420052667,
+        "unsigned_dependence_link": 2.6061155119817556,
+        "shuffled_relationship_link": 2.6636898183847957,
+        "oracle_mechanism_group": 0.1974615193591403,
+        "given_graph_label_mean": 3.123385706502169,
+        "attribute_label_mean": 2.5924717848719894,
+        "relationship_label_mean": 2.8027975431289804
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5588541666666667,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5586226851851852,
+        "shuffled_relationship": 0.5640625
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 83
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.7207349657158164,
+        "given_graph_linear_head": 0.2963600193485892,
+        "attribute_knn_linear_head": 0.2154476556653749,
+        "relationship_link_linear_head": 0.22631377969812894,
+        "relationship_group_linear_head": 0.20649216349609134,
+        "attribute_group_linear_head": 0.20649216349609134,
+        "unsigned_dependence_link": 3.039461993007235,
+        "shuffled_relationship_link": 2.938061121107723,
+        "oracle_mechanism_group": 0.20649216349609134,
+        "given_graph_label_mean": 3.0663550651531812,
+        "attribute_label_mean": 0.46543934191286085,
+        "relationship_label_mean": 2.7652531111556775
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9999421296296296,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5254629629629629,
+        "shuffled_relationship": 0.5345486111111111
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 83
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.2195929574279086,
+        "given_graph_linear_head": 0.317762290627946,
+        "attribute_knn_linear_head": 0.22605273540753817,
+        "relationship_link_linear_head": 0.23202785576470233,
+        "relationship_group_linear_head": 0.22196710838972292,
+        "attribute_group_linear_head": 0.22044806516169171,
+        "unsigned_dependence_link": 0.23341426534591297,
+        "shuffled_relationship_link": 0.22588549397657404,
+        "oracle_mechanism_group": 0.2195929574279086,
+        "given_graph_label_mean": 5.053071094106057,
+        "attribute_label_mean": 1.0536832918959187,
+        "relationship_label_mean": 4.553533841347979
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 0.98125,
+      "scale_alignment": {
+        "unsigned_dependence": 0.2971423224733693,
+        "signed_slope_magnitude": 0.14390160718223666
+      },
+      "seed": 83
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.768377694416997,
+        "given_graph_linear_head": 0.2691920390081683,
+        "attribute_knn_linear_head": 3.0165955668785234,
+        "relationship_link_linear_head": 0.21890756758177032,
+        "relationship_group_linear_head": 0.19999643485298405,
+        "attribute_group_linear_head": 2.73760451657298,
+        "unsigned_dependence_link": 2.657177435959982,
+        "shuffled_relationship_link": 2.5529395202256753,
+        "oracle_mechanism_group": 0.19999643485298405,
+        "given_graph_label_mean": 3.14497664519761,
+        "attribute_label_mean": 2.7468849468397765,
+        "relationship_label_mean": 2.9297720824306994
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5077546296296296,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5691550925925926,
+        "shuffled_relationship": 0.5516782407407408
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 83
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.810999969525261,
+        "given_graph_linear_head": 0.312405033612544,
+        "attribute_knn_linear_head": 0.22228593634221375,
+        "relationship_link_linear_head": 0.22482832850913564,
+        "relationship_group_linear_head": 0.21576803628707328,
+        "attribute_group_linear_head": 0.21576803628707328,
+        "unsigned_dependence_link": 2.7370718698586307,
+        "shuffled_relationship_link": 2.913742252333408,
+        "oracle_mechanism_group": 0.21576803628707328,
+        "given_graph_label_mean": 3.3253745293494017,
+        "attribute_label_mean": 0.4789445863210896,
+        "relationship_label_mean": 2.9319042327498246
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.999537037037037,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5644097222222222,
+        "shuffled_relationship": 0.5317708333333333
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 83
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.6299308970866595,
+        "given_graph_linear_head": 1.0288895505968665,
+        "attribute_knn_linear_head": 2.9046295460514653,
+        "relationship_link_linear_head": 0.5828808387075864,
+        "relationship_group_linear_head": 0.5337926493064766,
+        "attribute_group_linear_head": 2.6094432459199073,
+        "unsigned_dependence_link": 3.0221430632638686,
+        "shuffled_relationship_link": 2.847599097814108,
+        "oracle_mechanism_group": 0.22098350195699404,
+        "given_graph_label_mean": 3.1326972459277327,
+        "attribute_label_mean": 2.69186213583377,
+        "relationship_label_mean": 2.7590801220896197
+      },
+      "purity": {
+        "given_graph": 0.8425,
+        "attribute": 0.506712962962963,
+        "relationship": 0.9402199074074075,
+        "unsigned_dependence": 0.4994212962962963,
+        "shuffled_relationship": 0.5020254629629629
+      },
+      "fingerprint_sign_accuracy": 0.9583333333333334,
+      "seed": 83
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.113102363550517,
+        "given_graph_linear_head": 4.375857931002139,
+        "attribute_knn_linear_head": 3.583638564162525,
+        "relationship_link_linear_head": 3.173027650768219,
+        "relationship_group_linear_head": 3.087139286252534,
+        "attribute_group_linear_head": 3.122955549472756,
+        "unsigned_dependence_link": 3.752210782682574,
+        "shuffled_relationship_link": 3.582212763912388,
+        "oracle_mechanism_group": 0.20865156941658494,
+        "given_graph_label_mean": 3.620780931769169,
+        "attribute_label_mean": 3.134602686807493,
+        "relationship_label_mean": 3.183671985282188
+      },
+      "purity": {
+        "given_graph": 0.49,
+        "attribute": 0.5001157407407407,
+        "relationship": 0.5045138888888889,
+        "unsigned_dependence": 0.5075810185185186,
+        "shuffled_relationship": 0.5024884259259259
+      },
+      "fingerprint_sign_accuracy": 0.48333333333333334,
+      "seed": 83
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.9876966929569386,
+        "given_graph_linear_head": 0.22663591011827447,
+        "attribute_knn_linear_head": 0.22170410692658662,
+        "relationship_link_linear_head": 0.20343426258835387,
+        "relationship_group_linear_head": 0.18663550656692918,
+        "attribute_group_linear_head": 0.1833505239521977,
+        "unsigned_dependence_link": 3.218219011293498,
+        "shuffled_relationship_link": 3.245270643463313,
+        "oracle_mechanism_group": 0.18285303520139495,
+        "given_graph_label_mean": 0.3847366998837528,
+        "attribute_label_mean": 0.5249715757545081,
+        "relationship_label_mean": 3.1839710577882445
+      },
+      "purity": {
+        "given_graph": 0.9997916666666666,
+        "attribute": 0.9996527777777777,
+        "relationship": 0.9954282407407408,
+        "unsigned_dependence": 0.5081018518518519,
+        "shuffled_relationship": 0.5128472222222222
+      },
+      "fingerprint_sign_accuracy": 0.98125,
+      "seed": 83
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.8887927179695385,
+        "given_graph_linear_head": 0.33191146478664335,
+        "attribute_knn_linear_head": 3.071977562702315,
+        "relationship_link_linear_head": 0.21705358157459506,
+        "relationship_group_linear_head": 0.19490508678122312,
+        "attribute_group_linear_head": 2.8909185007735987,
+        "unsigned_dependence_link": 2.814377904042027,
+        "shuffled_relationship_link": 3.0109994164489375,
+        "oracle_mechanism_group": 0.19490508678122312,
+        "given_graph_label_mean": 3.15542645521402,
+        "attribute_label_mean": 2.9565311821462417,
+        "relationship_label_mean": 2.9144345236624094
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5013888888888889,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5481481481481482,
+        "shuffled_relationship": 0.5451967592592593
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 84
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.5030493208214066,
+        "given_graph_linear_head": 0.43418300003628413,
+        "attribute_knn_linear_head": 0.19558624346268644,
+        "relationship_link_linear_head": 0.2066454300430069,
+        "relationship_group_linear_head": 0.18317442569608638,
+        "attribute_group_linear_head": 0.1810844815859614,
+        "unsigned_dependence_link": 2.9468319970006984,
+        "shuffled_relationship_link": 2.5275794633717674,
+        "oracle_mechanism_group": 0.1810844815859614,
+        "given_graph_label_mean": 3.188264859407952,
+        "attribute_label_mean": 0.4466951327733048,
+        "relationship_label_mean": 2.7724561861620853
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9999421296296296,
+        "relationship": 0.9951388888888889,
+        "unsigned_dependence": 0.533449074074074,
+        "shuffled_relationship": 0.5670717592592592
+      },
+      "fingerprint_sign_accuracy": 0.9875,
+      "seed": 84
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.20893862008778621,
+        "given_graph_linear_head": 0.2902351427249161,
+        "attribute_knn_linear_head": 0.2182529944683095,
+        "relationship_link_linear_head": 0.22391407540792926,
+        "relationship_group_linear_head": 0.20935248798960698,
+        "attribute_group_linear_head": 0.21052236687004225,
+        "unsigned_dependence_link": 0.22611130645929414,
+        "shuffled_relationship_link": 0.23019774289943207,
+        "oracle_mechanism_group": 0.20893862008778621,
+        "given_graph_label_mean": 5.361823410513868,
+        "attribute_label_mean": 0.9921516932702195,
+        "relationship_label_mean": 4.919363203379306
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 0.9854166666666667,
+      "scale_alignment": {
+        "unsigned_dependence": 0.28748513104831885,
+        "signed_slope_magnitude": 0.03413871171282054
+      },
+      "seed": 84
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.6983561234719824,
+        "given_graph_linear_head": 0.31812595307745034,
+        "attribute_knn_linear_head": 3.3342901600654735,
+        "relationship_link_linear_head": 0.2457021045753555,
+        "relationship_group_linear_head": 0.2241517567509721,
+        "attribute_group_linear_head": 2.770639438386025,
+        "unsigned_dependence_link": 2.5175318647934746,
+        "shuffled_relationship_link": 2.745357644778923,
+        "oracle_mechanism_group": 0.22387161412098341,
+        "given_graph_label_mean": 2.9271920936547025,
+        "attribute_label_mean": 2.7803815708025184,
+        "relationship_label_mean": 2.680814272223001
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.4978587962962963,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5704861111111111,
+        "shuffled_relationship": 0.5572916666666666
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 84
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 3.0819518433574165,
+        "given_graph_linear_head": 0.2993959103137437,
+        "attribute_knn_linear_head": 0.21494789618555252,
+        "relationship_link_linear_head": 0.21540559766247663,
+        "relationship_group_linear_head": 0.19879691483288056,
+        "attribute_group_linear_head": 0.19916693775906807,
+        "unsigned_dependence_link": 2.687461994224959,
+        "shuffled_relationship_link": 2.582026350935962,
+        "oracle_mechanism_group": 0.19879691483288056,
+        "given_graph_label_mean": 3.705597393700821,
+        "attribute_label_mean": 0.5386877495487705,
+        "relationship_label_mean": 3.254359196832945
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9997685185185186,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5780092592592593,
+        "shuffled_relationship": 0.6003472222222223
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 84
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.509920993535695,
+        "given_graph_linear_head": 0.8175400324053027,
+        "attribute_knn_linear_head": 2.7045843529622347,
+        "relationship_link_linear_head": 0.4446788025374139,
+        "relationship_group_linear_head": 0.47023042498291157,
+        "attribute_group_linear_head": 2.5177762203467067,
+        "unsigned_dependence_link": 2.757474297007979,
+        "shuffled_relationship_link": 3.0334691817929267,
+        "oracle_mechanism_group": 0.1880358880061809,
+        "given_graph_label_mean": 2.9513015143201273,
+        "attribute_label_mean": 2.6716782899837255,
+        "relationship_label_mean": 2.703004362149294
+      },
+      "purity": {
+        "given_graph": 0.8335416666666666,
+        "attribute": 0.503125,
+        "relationship": 0.9432870370370371,
+        "unsigned_dependence": 0.5118634259259259,
+        "shuffled_relationship": 0.5184027777777778
+      },
+      "fingerprint_sign_accuracy": 0.9520833333333333,
+      "seed": 84
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.2005567335528093,
+        "given_graph_linear_head": 4.509479002052253,
+        "attribute_knn_linear_head": 3.4583847682454976,
+        "relationship_link_linear_head": 3.511767341388073,
+        "relationship_group_linear_head": 3.1900912827953665,
+        "attribute_group_linear_head": 3.208433001142417,
+        "unsigned_dependence_link": 3.663852582438166,
+        "shuffled_relationship_link": 3.3758734206426433,
+        "oracle_mechanism_group": 0.19616967164188337,
+        "given_graph_label_mean": 3.3443532982076145,
+        "attribute_label_mean": 3.220744747594544,
+        "relationship_label_mean": 3.1722427345102875
+      },
+      "purity": {
+        "given_graph": 0.5114583333333333,
+        "attribute": 0.50625,
+        "relationship": 0.5105324074074075,
+        "unsigned_dependence": 0.5142361111111111,
+        "shuffled_relationship": 0.5141782407407407
+      },
+      "fingerprint_sign_accuracy": 0.5145833333333333,
+      "seed": 84
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.617184225140067,
+        "given_graph_linear_head": 0.289727276370374,
+        "attribute_knn_linear_head": 0.2475680416508481,
+        "relationship_link_linear_head": 0.2715709425743531,
+        "relationship_group_linear_head": 0.24689493172083035,
+        "attribute_group_linear_head": 0.24262033949814596,
+        "unsigned_dependence_link": 3.0499171280104336,
+        "shuffled_relationship_link": 3.1878950809354234,
+        "oracle_mechanism_group": 0.21355146458175206,
+        "given_graph_label_mean": 0.407219747983762,
+        "attribute_label_mean": 0.531823980692958,
+        "relationship_label_mean": 2.990073888218859
+      },
+      "purity": {
+        "given_graph": 0.9979166666666667,
+        "attribute": 0.9979166666666667,
+        "relationship": 0.9858796296296296,
+        "unsigned_dependence": 0.5390625,
+        "shuffled_relationship": 0.53125
+      },
+      "fingerprint_sign_accuracy": 0.9770833333333333,
+      "seed": 84
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.868535881616513,
+        "given_graph_linear_head": 0.30661333701658305,
+        "attribute_knn_linear_head": 2.8385782740963066,
+        "relationship_link_linear_head": 0.2444865698136279,
+        "relationship_group_linear_head": 0.2252530187233591,
+        "attribute_group_linear_head": 2.7736095366097278,
+        "unsigned_dependence_link": 3.1292642985041823,
+        "shuffled_relationship_link": 2.911473398957184,
+        "oracle_mechanism_group": 0.2252530187233591,
+        "given_graph_label_mean": 3.4047608303467474,
+        "attribute_label_mean": 2.7118060450959547,
+        "relationship_label_mean": 3.098431853849317
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5543402777777777,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5546875,
+        "shuffled_relationship": 0.5545138888888889
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 85
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.789735320396079,
+        "given_graph_linear_head": 0.3381517995361515,
+        "attribute_knn_linear_head": 0.22308212036162695,
+        "relationship_link_linear_head": 0.22837306008638578,
+        "relationship_group_linear_head": 0.2061512793085257,
+        "attribute_group_linear_head": 0.20367776879680624,
+        "unsigned_dependence_link": 2.668509535855462,
+        "shuffled_relationship_link": 2.925429795899015,
+        "oracle_mechanism_group": 0.20367776879680624,
+        "given_graph_label_mean": 3.072170290292077,
+        "attribute_label_mean": 0.44914652595781296,
+        "relationship_label_mean": 2.7673215968805893
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9998842592592593,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5253472222222222,
+        "shuffled_relationship": 0.5404513888888889
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 85
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.20181005007405908,
+        "given_graph_linear_head": 0.3629486781813281,
+        "attribute_knn_linear_head": 0.2088542280858229,
+        "relationship_link_linear_head": 0.2196335777494195,
+        "relationship_group_linear_head": 0.20305989793781395,
+        "attribute_group_linear_head": 0.20141213115869977,
+        "unsigned_dependence_link": 0.2333168374543216,
+        "shuffled_relationship_link": 0.22041750828028475,
+        "oracle_mechanism_group": 0.20181005007405908,
+        "given_graph_label_mean": 6.490866934449941,
+        "attribute_label_mean": 1.2871101296606537,
+        "relationship_label_mean": 5.9634820855197255
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "scale_alignment": {
+        "unsigned_dependence": 0.34593579702719846,
+        "signed_slope_magnitude": 0.005289458074137428
+      },
+      "seed": 85
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.5858324293383617,
+        "given_graph_linear_head": 0.3661377674774696,
+        "attribute_knn_linear_head": 2.6072609376290274,
+        "relationship_link_linear_head": 0.24613017951086494,
+        "relationship_group_linear_head": 0.23021489194633457,
+        "attribute_group_linear_head": 2.5761276817399996,
+        "unsigned_dependence_link": 2.6428017647358435,
+        "shuffled_relationship_link": 2.8401089885104627,
+        "oracle_mechanism_group": 0.23030462867846438,
+        "given_graph_label_mean": 3.0000879104344254,
+        "attribute_label_mean": 2.603122516456129,
+        "relationship_label_mean": 2.8026039000575573
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5138888888888888,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5542824074074074,
+        "shuffled_relationship": 0.5520833333333334
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 85
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 3.03905224440263,
+        "given_graph_linear_head": 0.3611930997839756,
+        "attribute_knn_linear_head": 0.24400735403103094,
+        "relationship_link_linear_head": 0.23912800822983554,
+        "relationship_group_linear_head": 0.2251762786068704,
+        "attribute_group_linear_head": 0.2251762786068704,
+        "unsigned_dependence_link": 3.1680483311244076,
+        "shuffled_relationship_link": 3.20551381630982,
+        "oracle_mechanism_group": 0.2251762786068704,
+        "given_graph_label_mean": 3.402570379843947,
+        "attribute_label_mean": 0.6102078832895277,
+        "relationship_label_mean": 3.1891202326758292
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.999537037037037,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5456018518518518,
+        "shuffled_relationship": 0.564699074074074
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 85
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.128310375183601,
+        "given_graph_linear_head": 1.0128265468609816,
+        "attribute_knn_linear_head": 3.644585626562282,
+        "relationship_link_linear_head": 0.7020003726423717,
+        "relationship_group_linear_head": 0.6870212873640716,
+        "attribute_group_linear_head": 3.166998712069234,
+        "unsigned_dependence_link": 3.4987852498916823,
+        "shuffled_relationship_link": 3.710981161714549,
+        "oracle_mechanism_group": 0.18584412733375105,
+        "given_graph_label_mean": 3.330115337549366,
+        "attribute_label_mean": 3.275856152917457,
+        "relationship_label_mean": 3.1301135799902466
+      },
+      "purity": {
+        "given_graph": 0.8441666666666666,
+        "attribute": 0.49583333333333335,
+        "relationship": 0.940162037037037,
+        "unsigned_dependence": 0.5226851851851851,
+        "shuffled_relationship": 0.4966435185185185
+      },
+      "fingerprint_sign_accuracy": 0.9375,
+      "seed": 85
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.571885538492409,
+        "given_graph_linear_head": 3.2821310019296694,
+        "attribute_knn_linear_head": 2.527909652803021,
+        "relationship_link_linear_head": 2.936785782749517,
+        "relationship_group_linear_head": 2.5874062334510115,
+        "attribute_group_linear_head": 2.4156825068429346,
+        "unsigned_dependence_link": 2.730072062007679,
+        "shuffled_relationship_link": 2.894456826606835,
+        "oracle_mechanism_group": 0.1948709788593185,
+        "given_graph_label_mean": 2.6569167454715834,
+        "attribute_label_mean": 2.5055462247047444,
+        "relationship_label_mean": 2.764000483680737
+      },
+      "purity": {
+        "given_graph": 0.5414583333333334,
+        "attribute": 0.5291087962962963,
+        "relationship": 0.5267939814814815,
+        "unsigned_dependence": 0.5201967592592592,
+        "shuffled_relationship": 0.5189236111111111
+      },
+      "fingerprint_sign_accuracy": 0.5,
+      "seed": 85
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.690244232236898,
+        "given_graph_linear_head": 0.24785734012647243,
+        "attribute_knn_linear_head": 0.22387361113520496,
+        "relationship_link_linear_head": 0.2732210579397803,
+        "relationship_group_linear_head": 0.23078773751340112,
+        "attribute_group_linear_head": 0.20792991031915786,
+        "unsigned_dependence_link": 3.1743672943414043,
+        "shuffled_relationship_link": 2.93066552244597,
+        "oracle_mechanism_group": 0.20792991031915786,
+        "given_graph_label_mean": 0.3542718068801903,
+        "attribute_label_mean": 0.5011966090995956,
+        "relationship_label_mean": 2.836541525149111
+      },
+      "purity": {
+        "given_graph": 0.9997916666666666,
+        "attribute": 0.9997106481481481,
+        "relationship": 0.9906828703703704,
+        "unsigned_dependence": 0.49525462962962963,
+        "shuffled_relationship": 0.5072337962962963
+      },
+      "fingerprint_sign_accuracy": 0.9895833333333334,
+      "seed": 85
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.1279497261947804,
+        "given_graph_linear_head": 0.35022799985115693,
+        "attribute_knn_linear_head": 3.3622814930246467,
+        "relationship_link_linear_head": 0.2763326157107047,
+        "relationship_group_linear_head": 0.3405264021775223,
+        "attribute_group_linear_head": 3.0442538200712668,
+        "unsigned_dependence_link": 3.195713225800366,
+        "shuffled_relationship_link": 3.18449848504722,
+        "oracle_mechanism_group": 0.2477236777004045,
+        "given_graph_label_mean": 3.3672592504169336,
+        "attribute_label_mean": 3.0948103089587957,
+        "relationship_label_mean": 3.2392405273553697
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5320601851851852,
+        "relationship": 0.9992476851851851,
+        "unsigned_dependence": 0.5511574074074074,
+        "shuffled_relationship": 0.540162037037037
+      },
+      "fingerprint_sign_accuracy": 0.9979166666666667,
+      "seed": 86
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.8226596371964985,
+        "given_graph_linear_head": 0.28892858307044494,
+        "attribute_knn_linear_head": 0.22379806460843576,
+        "relationship_link_linear_head": 0.21382238310109028,
+        "relationship_group_linear_head": 0.19377525693533046,
+        "attribute_group_linear_head": 0.19377525693533046,
+        "unsigned_dependence_link": 2.9479649384773983,
+        "shuffled_relationship_link": 3.1006416458511525,
+        "oracle_mechanism_group": 0.19377525693533046,
+        "given_graph_label_mean": 3.079435410222187,
+        "attribute_label_mean": 0.47218710577734446,
+        "relationship_label_mean": 2.8811704969444114
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9990740740740741,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.529050925925926,
+        "shuffled_relationship": 0.5288194444444444
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 86
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.1971761710171887,
+        "given_graph_linear_head": 0.28801509898447286,
+        "attribute_knn_linear_head": 0.20895436011405136,
+        "relationship_link_linear_head": 0.21548681715537088,
+        "relationship_group_linear_head": 0.1993480973114899,
+        "attribute_group_linear_head": 0.19712452907186584,
+        "unsigned_dependence_link": 0.21037951339557892,
+        "shuffled_relationship_link": 0.21995560233450612,
+        "oracle_mechanism_group": 0.1971761710171887,
+        "given_graph_label_mean": 7.070638290316771,
+        "attribute_label_mean": 1.1751421855665336,
+        "relationship_label_mean": 6.753211349295606
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 0.9979166666666667,
+      "scale_alignment": {
+        "unsigned_dependence": 0.2622873635989571,
+        "signed_slope_magnitude": 0.07636510326118273
+      },
+      "seed": 86
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.814354619776689,
+        "given_graph_linear_head": 0.2735306651989224,
+        "attribute_knn_linear_head": 2.944573395200327,
+        "relationship_link_linear_head": 0.19455323161207744,
+        "relationship_group_linear_head": 0.17621852791183076,
+        "attribute_group_linear_head": 2.739927771967986,
+        "unsigned_dependence_link": 2.8043502896393893,
+        "shuffled_relationship_link": 2.612124121755472,
+        "oracle_mechanism_group": 0.17621852791183076,
+        "given_graph_label_mean": 3.219295026527832,
+        "attribute_label_mean": 2.7906268311177973,
+        "relationship_label_mean": 2.8704128114334697
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5057870370370371,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5377314814814815,
+        "shuffled_relationship": 0.5750578703703704
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 86
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.8100528730536514,
+        "given_graph_linear_head": 0.3075286599892719,
+        "attribute_knn_linear_head": 0.2028290088732811,
+        "relationship_link_linear_head": 0.21266711764588073,
+        "relationship_group_linear_head": 0.19365803971065024,
+        "attribute_group_linear_head": 0.19504971730189943,
+        "unsigned_dependence_link": 2.9337751140754205,
+        "shuffled_relationship_link": 2.7814644454298736,
+        "oracle_mechanism_group": 0.1950597405530998,
+        "given_graph_label_mean": 3.1943949657156896,
+        "attribute_label_mean": 0.5493364830013509,
+        "relationship_label_mean": 2.9131686642373933
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9999421296296296,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5736111111111111,
+        "shuffled_relationship": 0.5670717592592592
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 86
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.6600675289968105,
+        "given_graph_linear_head": 1.108999262675033,
+        "attribute_knn_linear_head": 2.8223350575155877,
+        "relationship_link_linear_head": 0.7996412969717223,
+        "relationship_group_linear_head": 0.9165491758931262,
+        "attribute_group_linear_head": 2.538170404493347,
+        "unsigned_dependence_link": 3.0700607717432558,
+        "shuffled_relationship_link": 2.8681078867982417,
+        "oracle_mechanism_group": 0.18511921139464135,
+        "given_graph_label_mean": 2.939382377219556,
+        "attribute_label_mean": 2.6130934442103553,
+        "relationship_label_mean": 2.7863495579698916
+      },
+      "purity": {
+        "given_graph": 0.838125,
+        "attribute": 0.5351851851851852,
+        "relationship": 0.9349537037037037,
+        "unsigned_dependence": 0.5097800925925926,
+        "shuffled_relationship": 0.5282986111111111
+      },
+      "fingerprint_sign_accuracy": 0.95,
+      "seed": 86
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.751646396850935,
+        "given_graph_linear_head": 3.644531993123871,
+        "attribute_knn_linear_head": 2.7615950259743367,
+        "relationship_link_linear_head": 3.098110846363744,
+        "relationship_group_linear_head": 2.7552662603751346,
+        "attribute_group_linear_head": 2.7524409215417176,
+        "unsigned_dependence_link": 3.205931666445637,
+        "shuffled_relationship_link": 3.240820890151675,
+        "oracle_mechanism_group": 0.19057577874646991,
+        "given_graph_label_mean": 3.0480612852016247,
+        "attribute_label_mean": 2.76390968023499,
+        "relationship_label_mean": 3.0002742755079868
+      },
+      "purity": {
+        "given_graph": 0.514375,
+        "attribute": 0.5263888888888889,
+        "relationship": 0.5215856481481481,
+        "unsigned_dependence": 0.5214699074074074,
+        "shuffled_relationship": 0.5170138888888889
+      },
+      "fingerprint_sign_accuracy": 0.5270833333333333,
+      "seed": 86
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.9095186705358853,
+        "given_graph_linear_head": 0.23719246403042776,
+        "attribute_knn_linear_head": 0.21002585040063634,
+        "relationship_link_linear_head": 0.24390055735802832,
+        "relationship_group_linear_head": 0.2247879983724726,
+        "attribute_group_linear_head": 0.19734355507173768,
+        "unsigned_dependence_link": 3.014576807414497,
+        "shuffled_relationship_link": 3.1027729051685653,
+        "oracle_mechanism_group": 0.19734355507173768,
+        "given_graph_label_mean": 0.3371608886616136,
+        "attribute_label_mean": 0.4687939933407329,
+        "relationship_label_mean": 2.985450398971843
+      },
+      "purity": {
+        "given_graph": 0.99875,
+        "attribute": 0.9986111111111111,
+        "relationship": 0.9946759259259259,
+        "unsigned_dependence": 0.5085069444444444,
+        "shuffled_relationship": 0.5157407407407407
+      },
+      "fingerprint_sign_accuracy": 0.9854166666666667,
+      "seed": 86
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.0260581099464283,
+        "given_graph_linear_head": 0.3292441105021021,
+        "attribute_knn_linear_head": 3.2951311382788635,
+        "relationship_link_linear_head": 0.24722267368580042,
+        "relationship_group_linear_head": 0.23129124711689894,
+        "attribute_group_linear_head": 3.013439432822518,
+        "unsigned_dependence_link": 3.0854290095669006,
+        "shuffled_relationship_link": 2.8208943760131593,
+        "oracle_mechanism_group": 0.23129124711689894,
+        "given_graph_label_mean": 3.3055044152846804,
+        "attribute_label_mean": 3.062944246904655,
+        "relationship_label_mean": 3.0669076454113595
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5009259259259259,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5449074074074074,
+        "shuffled_relationship": 0.5427083333333333
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 87
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 3.0716482462237886,
+        "given_graph_linear_head": 0.3198996434007037,
+        "attribute_knn_linear_head": 0.20727419002819758,
+        "relationship_link_linear_head": 0.21022325159858962,
+        "relationship_group_linear_head": 0.19310372905569997,
+        "attribute_group_linear_head": 0.1921424799962938,
+        "unsigned_dependence_link": 3.209167360198803,
+        "shuffled_relationship_link": 3.1898464724367455,
+        "oracle_mechanism_group": 0.19216023501779608,
+        "given_graph_label_mean": 3.2384199361774297,
+        "attribute_label_mean": 0.5384473859444234,
+        "relationship_label_mean": 3.1369679956200542
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9993055555555556,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5330439814814815,
+        "shuffled_relationship": 0.5559606481481482
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 87
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.19622666095052863,
+        "given_graph_linear_head": 0.29727555244871456,
+        "attribute_knn_linear_head": 0.20691513942072698,
+        "relationship_link_linear_head": 0.20329942284663727,
+        "relationship_group_linear_head": 0.19704638344331774,
+        "attribute_group_linear_head": 0.1981080151354287,
+        "unsigned_dependence_link": 0.22474185914105174,
+        "shuffled_relationship_link": 0.21327489400598304,
+        "oracle_mechanism_group": 0.19622666095052863,
+        "given_graph_label_mean": 5.446554869690415,
+        "attribute_label_mean": 1.269984300261335,
+        "relationship_label_mean": 5.431302044455441
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "scale_alignment": {
+        "unsigned_dependence": 0.24762770040825452,
+        "signed_slope_magnitude": 0.05522576056386493
+      },
+      "seed": 87
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.854883747649516,
+        "given_graph_linear_head": 0.31080111663042476,
+        "attribute_knn_linear_head": 2.794661136628113,
+        "relationship_link_linear_head": 0.21615029014897846,
+        "relationship_group_linear_head": 0.19978199073485198,
+        "attribute_group_linear_head": 2.851645103042796,
+        "unsigned_dependence_link": 2.93927504621244,
+        "shuffled_relationship_link": 2.487960525065534,
+        "oracle_mechanism_group": 0.19930024841666333,
+        "given_graph_label_mean": 3.0809794082371735,
+        "attribute_label_mean": 2.791651675668759,
+        "relationship_label_mean": 2.762360309493608
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5096064814814815,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5586805555555555,
+        "shuffled_relationship": 0.571412037037037
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 87
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 3.0562740637821095,
+        "given_graph_linear_head": 0.3208338592378059,
+        "attribute_knn_linear_head": 0.20240525034653994,
+        "relationship_link_linear_head": 0.21689303153462045,
+        "relationship_group_linear_head": 0.194361383303391,
+        "attribute_group_linear_head": 0.1945141080079034,
+        "unsigned_dependence_link": 3.2231044193325857,
+        "shuffled_relationship_link": 3.197523348640678,
+        "oracle_mechanism_group": 0.1945141080079034,
+        "given_graph_label_mean": 3.3023768414691594,
+        "attribute_label_mean": 0.5547532161866471,
+        "relationship_label_mean": 3.147402931289848
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9998263888888889,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5464699074074074,
+        "shuffled_relationship": 0.5447916666666667
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 87
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.7615124592416103,
+        "given_graph_linear_head": 1.0172570542636765,
+        "attribute_knn_linear_head": 3.0664054935052163,
+        "relationship_link_linear_head": 0.47284706960940664,
+        "relationship_group_linear_head": 0.489743924177476,
+        "attribute_group_linear_head": 2.7839076841061186,
+        "unsigned_dependence_link": 3.0499984498349733,
+        "shuffled_relationship_link": 3.083501943953695,
+        "oracle_mechanism_group": 0.19531753985355493,
+        "given_graph_label_mean": 3.13866898900647,
+        "attribute_label_mean": 2.8662767836078324,
+        "relationship_label_mean": 2.8815090268697725
+      },
+      "purity": {
+        "given_graph": 0.8325,
+        "attribute": 0.5070023148148148,
+        "relationship": 0.9180555555555555,
+        "unsigned_dependence": 0.5059606481481481,
+        "shuffled_relationship": 0.5096064814814815
+      },
+      "fingerprint_sign_accuracy": 0.9270833333333334,
+      "seed": 87
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.387016427165811,
+        "given_graph_linear_head": 3.4922847476258174,
+        "attribute_knn_linear_head": 2.729536069613478,
+        "relationship_link_linear_head": 2.6075546950350175,
+        "relationship_group_linear_head": 2.4045044636062367,
+        "attribute_group_linear_head": 2.3758325835558094,
+        "unsigned_dependence_link": 2.5094603129012514,
+        "shuffled_relationship_link": 2.5609715959923367,
+        "oracle_mechanism_group": 0.20493670330524555,
+        "given_graph_label_mean": 2.882038220286384,
+        "attribute_label_mean": 2.5078360618275806,
+        "relationship_label_mean": 2.6386030466876615
+      },
+      "purity": {
+        "given_graph": 0.5189583333333333,
+        "attribute": 0.5236689814814814,
+        "relationship": 0.5285300925925925,
+        "unsigned_dependence": 0.5336805555555556,
+        "shuffled_relationship": 0.5314814814814814
+      },
+      "fingerprint_sign_accuracy": 0.4895833333333333,
+      "seed": 87
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.5512905901090215,
+        "given_graph_linear_head": 0.27548160127490984,
+        "attribute_knn_linear_head": 0.2429341443628461,
+        "relationship_link_linear_head": 0.353943172124286,
+        "relationship_group_linear_head": 0.5363973837530694,
+        "attribute_group_linear_head": 0.2360713980225554,
+        "unsigned_dependence_link": 2.7986949966213843,
+        "shuffled_relationship_link": 2.6397570758546114,
+        "oracle_mechanism_group": 0.2360713980225554,
+        "given_graph_label_mean": 0.3966618732802305,
+        "attribute_label_mean": 0.5181322372598048,
+        "relationship_label_mean": 2.7117927861350832
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9998842592592593,
+        "relationship": 0.9882523148148148,
+        "unsigned_dependence": 0.5381944444444444,
+        "shuffled_relationship": 0.5486689814814815
+      },
+      "fingerprint_sign_accuracy": 0.9708333333333333,
+      "seed": 87
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.9044119063795497,
+        "given_graph_linear_head": 0.3511291856523616,
+        "attribute_knn_linear_head": 3.2590283389250367,
+        "relationship_link_linear_head": 0.23132263607797562,
+        "relationship_group_linear_head": 0.21227554666889067,
+        "attribute_group_linear_head": 2.907617899134599,
+        "unsigned_dependence_link": 3.029319493936194,
+        "shuffled_relationship_link": 2.90285990414889,
+        "oracle_mechanism_group": 0.2137505990358734,
+        "given_graph_label_mean": 3.280889852556833,
+        "attribute_label_mean": 2.9052603025991757,
+        "relationship_label_mean": 2.9923246230969958
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5205439814814815,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5656828703703703,
+        "shuffled_relationship": 0.5694444444444444
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 88
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 3.1331863651700624,
+        "given_graph_linear_head": 0.3300057037390879,
+        "attribute_knn_linear_head": 0.1970871028330403,
+        "relationship_link_linear_head": 0.21609917301663853,
+        "relationship_group_linear_head": 0.19435753042934475,
+        "attribute_group_linear_head": 0.18761402391234014,
+        "unsigned_dependence_link": 3.495742717656414,
+        "shuffled_relationship_link": 3.512234069334255,
+        "oracle_mechanism_group": 0.18761402391234014,
+        "given_graph_label_mean": 3.406775918796581,
+        "attribute_label_mean": 0.5402144653469947,
+        "relationship_label_mean": 3.22957135707957
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9998842592592593,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5373842592592593,
+        "shuffled_relationship": 0.5243055555555556
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 88
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.2134598028616633,
+        "given_graph_linear_head": 0.31648802169101486,
+        "attribute_knn_linear_head": 0.22173703807492232,
+        "relationship_link_linear_head": 0.2241424828478945,
+        "relationship_group_linear_head": 0.21468749801075504,
+        "attribute_group_linear_head": 0.21344966463209433,
+        "unsigned_dependence_link": 0.2303751761986529,
+        "shuffled_relationship_link": 0.23019512037808643,
+        "oracle_mechanism_group": 0.2134598028616633,
+        "given_graph_label_mean": 5.978647437365493,
+        "attribute_label_mean": 1.2270478880614373,
+        "relationship_label_mean": 5.207015750393341
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "scale_alignment": {
+        "unsigned_dependence": 0.044078433443471156,
+        "signed_slope_magnitude": 0.05868865585103702
+      },
+      "seed": 88
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.888297283269088,
+        "given_graph_linear_head": 0.46987312567727113,
+        "attribute_knn_linear_head": 3.1569755856561965,
+        "relationship_link_linear_head": 0.25950958592817186,
+        "relationship_group_linear_head": 0.22902269446591877,
+        "attribute_group_linear_head": 2.891839636757244,
+        "unsigned_dependence_link": 2.73270849356267,
+        "shuffled_relationship_link": 3.214532024703027,
+        "oracle_mechanism_group": 0.22993776299294488,
+        "given_graph_label_mean": 3.0853101161234733,
+        "attribute_label_mean": 2.986638718422944,
+        "relationship_label_mean": 3.0092073361578904
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5015046296296296,
+        "relationship": 0.9999421296296296,
+        "unsigned_dependence": 0.5520833333333334,
+        "shuffled_relationship": 0.5487847222222222
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 88
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.5560838282393084,
+        "given_graph_linear_head": 0.30324090984515306,
+        "attribute_knn_linear_head": 0.2021252970042004,
+        "relationship_link_linear_head": 0.2196857860698184,
+        "relationship_group_linear_head": 0.1975788489557487,
+        "attribute_group_linear_head": 0.19762450432024384,
+        "unsigned_dependence_link": 2.8180541906264502,
+        "shuffled_relationship_link": 2.2812768010927513,
+        "oracle_mechanism_group": 0.1975788489557487,
+        "given_graph_label_mean": 3.032450848674666,
+        "attribute_label_mean": 0.4346604724997679,
+        "relationship_label_mean": 2.612890197640327
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5315972222222223,
+        "shuffled_relationship": 0.5545717592592593
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 88
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.909402161121404,
+        "given_graph_linear_head": 1.1151228759767,
+        "attribute_knn_linear_head": 3.2575344423695314,
+        "relationship_link_linear_head": 0.7379614326072482,
+        "relationship_group_linear_head": 0.8571060732774473,
+        "attribute_group_linear_head": 2.8727847794807615,
+        "unsigned_dependence_link": 3.120921200697271,
+        "shuffled_relationship_link": 3.428252253537965,
+        "oracle_mechanism_group": 0.2361307476297288,
+        "given_graph_label_mean": 3.3434548533076422,
+        "attribute_label_mean": 2.962400607099927,
+        "relationship_label_mean": 3.16861789422931
+      },
+      "purity": {
+        "given_graph": 0.849375,
+        "attribute": 0.5298611111111111,
+        "relationship": 0.9287037037037037,
+        "unsigned_dependence": 0.5361111111111111,
+        "shuffled_relationship": 0.5300347222222223
+      },
+      "fingerprint_sign_accuracy": 0.93125,
+      "seed": 88
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.1198423657931356,
+        "given_graph_linear_head": 4.269467867377144,
+        "attribute_knn_linear_head": 3.395191917497525,
+        "relationship_link_linear_head": 3.383086022570991,
+        "relationship_group_linear_head": 3.2238736759588513,
+        "attribute_group_linear_head": 3.1603383199928703,
+        "unsigned_dependence_link": 3.574449378752083,
+        "shuffled_relationship_link": 3.3199139817958097,
+        "oracle_mechanism_group": 0.20477510711536773,
+        "given_graph_label_mean": 3.349236950914807,
+        "attribute_label_mean": 3.23960084696393,
+        "relationship_label_mean": 3.1928086866122602
+      },
+      "purity": {
+        "given_graph": 0.50875,
+        "attribute": 0.5007523148148149,
+        "relationship": 0.508275462962963,
+        "unsigned_dependence": 0.5015625,
+        "shuffled_relationship": 0.5046296296296297
+      },
+      "fingerprint_sign_accuracy": 0.5125,
+      "seed": 88
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.762396760058069,
+        "given_graph_linear_head": 0.23371330953007374,
+        "attribute_knn_linear_head": 0.19798665734229146,
+        "relationship_link_linear_head": 0.22027635789133537,
+        "relationship_group_linear_head": 0.2012178347949652,
+        "attribute_group_linear_head": 0.19609713243028487,
+        "unsigned_dependence_link": 3.163823547974889,
+        "shuffled_relationship_link": 3.0228437840931806,
+        "oracle_mechanism_group": 0.1943006301761893,
+        "given_graph_label_mean": 0.32868038047477927,
+        "attribute_label_mean": 0.48439574500920285,
+        "relationship_label_mean": 2.897493669170753
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 0.9965856481481481,
+        "unsigned_dependence": 0.5103009259259259,
+        "shuffled_relationship": 0.5092592592592593
+      },
+      "fingerprint_sign_accuracy": 0.9875,
+      "seed": 88
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.8093752279490767,
+        "given_graph_linear_head": 0.32530051198591,
+        "attribute_knn_linear_head": 2.9898883233079543,
+        "relationship_link_linear_head": 0.2196360617639687,
+        "relationship_group_linear_head": 0.2049219518402218,
+        "attribute_group_linear_head": 2.8282219200478194,
+        "unsigned_dependence_link": 3.0179323948123122,
+        "shuffled_relationship_link": 2.7217261355487095,
+        "oracle_mechanism_group": 0.2049219518402218,
+        "given_graph_label_mean": 3.1247566970059846,
+        "attribute_label_mean": 2.916327290038777,
+        "relationship_label_mean": 2.9022251615046057
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.4945601851851852,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5138888888888888,
+        "shuffled_relationship": 0.5517939814814815
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 89
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.6852487535710194,
+        "given_graph_linear_head": 0.33363932062868334,
+        "attribute_knn_linear_head": 0.21229313412781828,
+        "relationship_link_linear_head": 0.22890451733081835,
+        "relationship_group_linear_head": 0.2104304144674468,
+        "attribute_group_linear_head": 0.20974190289851702,
+        "unsigned_dependence_link": 3.2086227276019885,
+        "shuffled_relationship_link": 2.8535069054794713,
+        "oracle_mechanism_group": 0.20974190289851702,
+        "given_graph_label_mean": 2.963651210088898,
+        "attribute_label_mean": 0.40518084927142384,
+        "relationship_label_mean": 2.7576255272122627
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9998842592592593,
+        "relationship": 0.9983796296296297,
+        "unsigned_dependence": 0.5454282407407407,
+        "shuffled_relationship": 0.5487268518518519
+      },
+      "fingerprint_sign_accuracy": 0.9979166666666667,
+      "seed": 89
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.222361321365491,
+        "given_graph_linear_head": 0.33678650870662546,
+        "attribute_knn_linear_head": 0.23168550764682513,
+        "relationship_link_linear_head": 0.23726007922860556,
+        "relationship_group_linear_head": 0.22181426930693926,
+        "attribute_group_linear_head": 0.2225123805117851,
+        "unsigned_dependence_link": 0.23973767704719684,
+        "shuffled_relationship_link": 0.24009913662750212,
+        "oracle_mechanism_group": 0.222361321365491,
+        "given_graph_label_mean": 4.310069978938393,
+        "attribute_label_mean": 0.8705797814272922,
+        "relationship_label_mean": 4.157077111699942
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "scale_alignment": {
+        "unsigned_dependence": 0.15039618170200234,
+        "signed_slope_magnitude": 0.1139725032698913
+      },
+      "seed": 89
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.0509214171134795,
+        "given_graph_linear_head": 0.36462775449985635,
+        "attribute_knn_linear_head": 3.0736588138686556,
+        "relationship_link_linear_head": 0.3135082788400316,
+        "relationship_group_linear_head": 0.21726989744201014,
+        "attribute_group_linear_head": 2.90325657104187,
+        "unsigned_dependence_link": 2.6769698129896424,
+        "shuffled_relationship_link": 2.8551885563693786,
+        "oracle_mechanism_group": 0.21726989744201014,
+        "given_graph_label_mean": 3.329583240932625,
+        "attribute_label_mean": 2.9177885156056105,
+        "relationship_label_mean": 3.1621946359544904
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5292245370370371,
+        "relationship": 0.9965856481481481,
+        "unsigned_dependence": 0.5712962962962963,
+        "shuffled_relationship": 0.568113425925926
+      },
+      "fingerprint_sign_accuracy": 0.9875,
+      "seed": 89
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.8251719601226597,
+        "given_graph_linear_head": 0.31216271438189536,
+        "attribute_knn_linear_head": 0.22116088286563867,
+        "relationship_link_linear_head": 0.2167755968354454,
+        "relationship_group_linear_head": 0.1955647249765703,
+        "attribute_group_linear_head": 0.19555207137149583,
+        "unsigned_dependence_link": 2.62568415103902,
+        "shuffled_relationship_link": 2.9861741418706527,
+        "oracle_mechanism_group": 0.1955647249765703,
+        "given_graph_label_mean": 3.1382792257502192,
+        "attribute_label_mean": 0.5331385100258411,
+        "relationship_label_mean": 2.8971526871342754
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9994791666666667,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5967592592592592,
+        "shuffled_relationship": 0.5727430555555556
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 89
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.0121147700972557,
+        "given_graph_linear_head": 1.0659563263595155,
+        "attribute_knn_linear_head": 3.137445389347613,
+        "relationship_link_linear_head": 0.5572409793278363,
+        "relationship_group_linear_head": 0.6203902395190813,
+        "attribute_group_linear_head": 3.0002061420148824,
+        "unsigned_dependence_link": 3.4895930050726833,
+        "shuffled_relationship_link": 3.4026134049365404,
+        "oracle_mechanism_group": 0.19884183704171254,
+        "given_graph_label_mean": 3.490001728853389,
+        "attribute_label_mean": 2.985924601338358,
+        "relationship_label_mean": 3.0083261013944838
+      },
+      "purity": {
+        "given_graph": 0.8414583333333333,
+        "attribute": 0.5014467592592593,
+        "relationship": 0.9373263888888889,
+        "unsigned_dependence": 0.5036458333333333,
+        "shuffled_relationship": 0.5120949074074074
+      },
+      "fingerprint_sign_accuracy": 0.9375,
+      "seed": 89
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.6857822709075077,
+        "given_graph_linear_head": 3.5601933749868597,
+        "attribute_knn_linear_head": 2.9953272938235824,
+        "relationship_link_linear_head": 2.9563996337171923,
+        "relationship_group_linear_head": 2.660498236473383,
+        "attribute_group_linear_head": 2.714711576594713,
+        "unsigned_dependence_link": 3.0723065699923655,
+        "shuffled_relationship_link": 3.347499445748334,
+        "oracle_mechanism_group": 0.2271031099347383,
+        "given_graph_label_mean": 2.789049255413824,
+        "attribute_label_mean": 2.6895829323462843,
+        "relationship_label_mean": 2.794645192428306
+      },
+      "purity": {
+        "given_graph": 0.5302083333333333,
+        "attribute": 0.5189236111111111,
+        "relationship": 0.5021412037037037,
+        "unsigned_dependence": 0.507175925925926,
+        "shuffled_relationship": 0.5081018518518519
+      },
+      "fingerprint_sign_accuracy": 0.5208333333333334,
+      "seed": 89
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.8723714320586264,
+        "given_graph_linear_head": 0.2519816152183409,
+        "attribute_knn_linear_head": 0.2158558966885973,
+        "relationship_link_linear_head": 0.288589227430199,
+        "relationship_group_linear_head": 0.2765779390738853,
+        "attribute_group_linear_head": 0.2097032462828211,
+        "unsigned_dependence_link": 3.0743984792003056,
+        "shuffled_relationship_link": 2.9289045133941745,
+        "oracle_mechanism_group": 0.2097032462828211,
+        "given_graph_label_mean": 0.35901471813411,
+        "attribute_label_mean": 0.47817750222213806,
+        "relationship_label_mean": 2.9799559000788163
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9999421296296296,
+        "relationship": 0.9859375,
+        "unsigned_dependence": 0.5111111111111111,
+        "shuffled_relationship": 0.5120370370370371
+      },
+      "fingerprint_sign_accuracy": 0.96875,
+      "seed": 89
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 3.1204791079903997,
+        "given_graph_linear_head": 0.29992454909111677,
+        "attribute_knn_linear_head": 3.1384152892033006,
+        "relationship_link_linear_head": 0.21948938731534404,
+        "relationship_group_linear_head": 0.19914163387380246,
+        "attribute_group_linear_head": 3.058830283498291,
+        "unsigned_dependence_link": 3.5056896808535,
+        "shuffled_relationship_link": 3.2531451973469743,
+        "oracle_mechanism_group": 0.19914163387380246,
+        "given_graph_label_mean": 3.5399912396652167,
+        "attribute_label_mean": 3.098051924879887,
+        "relationship_label_mean": 3.2383368621752435
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5146412037037037,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.533449074074074,
+        "shuffled_relationship": 0.536400462962963
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 90
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.6915419062230987,
+        "given_graph_linear_head": 0.31471500036988437,
+        "attribute_knn_linear_head": 0.21505239747073848,
+        "relationship_link_linear_head": 0.22908751360125992,
+        "relationship_group_linear_head": 0.21087547743913101,
+        "attribute_group_linear_head": 0.21077094670107582,
+        "unsigned_dependence_link": 2.773813910895375,
+        "shuffled_relationship_link": 3.299317066615964,
+        "oracle_mechanism_group": 0.21077094670107582,
+        "given_graph_label_mean": 2.944073200542064,
+        "attribute_label_mean": 0.48869896564978876,
+        "relationship_label_mean": 2.705391527477813
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9990162037037037,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5284722222222222,
+        "shuffled_relationship": 0.5433449074074074
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 90
+    },
+    {
+      "graph": "latent_knn",
+      "regime": "scale_confound",
+      "mse": {
+        "global_ridge": 0.23494797157203653,
+        "given_graph_linear_head": 0.35620751690812286,
+        "attribute_knn_linear_head": 0.24691694386597446,
+        "relationship_link_linear_head": 0.24956672183195516,
+        "relationship_group_linear_head": 0.23591623578753834,
+        "attribute_group_linear_head": 0.23722351761950022,
+        "unsigned_dependence_link": 0.252679196561078,
+        "shuffled_relationship_link": 0.25102666994772094,
+        "oracle_mechanism_group": 0.23494797157203653,
+        "given_graph_label_mean": 6.139472582512678,
+        "attribute_label_mean": 1.1119675455425653,
+        "relationship_label_mean": 5.469349192799285
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 1.0,
+        "relationship": 1.0,
+        "unsigned_dependence": 1.0,
+        "shuffled_relationship": 1.0
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "scale_alignment": {
+        "unsigned_dependence": 0.04061244697632188,
+        "signed_slope_magnitude": 0.17126688936292522
+      },
+      "seed": 90
+    },
+    {
+      "graph": "sbm",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.7408128751440812,
+        "given_graph_linear_head": 0.28901166442324827,
+        "attribute_knn_linear_head": 2.8901187341556196,
+        "relationship_link_linear_head": 0.21963982500219598,
+        "relationship_group_linear_head": 0.21143383171012528,
+        "attribute_group_linear_head": 2.7601373429982337,
+        "unsigned_dependence_link": 2.716881718585971,
+        "shuffled_relationship_link": 2.613838000448099,
+        "oracle_mechanism_group": 0.21143383171012528,
+        "given_graph_label_mean": 3.2558959797623714,
+        "attribute_label_mean": 2.7441388136193834,
+        "relationship_label_mean": 2.910087097512294
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.5021412037037037,
+        "relationship": 1.0,
+        "unsigned_dependence": 0.5355324074074074,
+        "shuffled_relationship": 0.5533564814814815
+      },
+      "fingerprint_sign_accuracy": 1.0,
+      "seed": 90
+    },
+    {
+      "graph": "sbm",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.981474641594479,
+        "given_graph_linear_head": 0.3052623556322523,
+        "attribute_knn_linear_head": 0.19028599492979126,
+        "relationship_link_linear_head": 0.21550817647036247,
+        "relationship_group_linear_head": 0.2020141446641294,
+        "attribute_group_linear_head": 0.1896526810777945,
+        "unsigned_dependence_link": 3.0880577083247327,
+        "shuffled_relationship_link": 3.2698556147403783,
+        "oracle_mechanism_group": 0.1896526810777945,
+        "given_graph_label_mean": 3.279581405276063,
+        "attribute_label_mean": 0.4522944980753158,
+        "relationship_label_mean": 3.0331850864026677
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9999421296296296,
+        "relationship": 0.9988425925925926,
+        "unsigned_dependence": 0.602199074074074,
+        "shuffled_relationship": 0.5861111111111111
+      },
+      "fingerprint_sign_accuracy": 0.9979166666666667,
+      "seed": 90
+    },
+    {
+      "graph": "sbm_leaky",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.738054211453823,
+        "given_graph_linear_head": 1.12391332606427,
+        "attribute_knn_linear_head": 2.866733378859597,
+        "relationship_link_linear_head": 0.5788376689376611,
+        "relationship_group_linear_head": 0.598683536507513,
+        "attribute_group_linear_head": 2.61616813816231,
+        "unsigned_dependence_link": 3.075479752170197,
+        "shuffled_relationship_link": 3.2491067566771337,
+        "oracle_mechanism_group": 0.19067656396192453,
+        "given_graph_label_mean": 3.039089294824493,
+        "attribute_label_mean": 2.672627152992942,
+        "relationship_label_mean": 2.9334339864930192
+      },
+      "purity": {
+        "given_graph": 0.8502083333333333,
+        "attribute": 0.5319444444444444,
+        "relationship": 0.9324652777777778,
+        "unsigned_dependence": 0.5327546296296296,
+        "shuffled_relationship": 0.5282407407407408
+      },
+      "fingerprint_sign_accuracy": 0.9458333333333333,
+      "seed": 90
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "disagree",
+      "mse": {
+        "global_ridge": 2.677955135531936,
+        "given_graph_linear_head": 3.6083656748550537,
+        "attribute_knn_linear_head": 2.830894510440199,
+        "relationship_link_linear_head": 2.882562580478853,
+        "relationship_group_linear_head": 2.66131677040624,
+        "attribute_group_linear_head": 2.6898331879415207,
+        "unsigned_dependence_link": 2.8813325913344823,
+        "shuffled_relationship_link": 3.043076993157579,
+        "oracle_mechanism_group": 0.2078459858751189,
+        "given_graph_label_mean": 2.8365949837545776,
+        "attribute_label_mean": 2.6116392810708673,
+        "relationship_label_mean": 2.8383268212227906
+      },
+      "purity": {
+        "given_graph": 0.5135416666666667,
+        "attribute": 0.5143518518518518,
+        "relationship": 0.5178819444444445,
+        "unsigned_dependence": 0.5093171296296296,
+        "shuffled_relationship": 0.5027777777777778
+      },
+      "fingerprint_sign_accuracy": 0.55,
+      "seed": 90
+    },
+    {
+      "graph": "attribute_knn",
+      "regime": "agree",
+      "mse": {
+        "global_ridge": 2.8093573446874545,
+        "given_graph_linear_head": 0.2736479976596649,
+        "attribute_knn_linear_head": 0.2417216652131522,
+        "relationship_link_linear_head": 0.2916613260649209,
+        "relationship_group_linear_head": 0.3800647183287065,
+        "attribute_group_linear_head": 0.22789245987103554,
+        "unsigned_dependence_link": 3.222540666127738,
+        "shuffled_relationship_link": 3.6371655594139765,
+        "oracle_mechanism_group": 0.22876297026016895,
+        "given_graph_label_mean": 0.3743780223122766,
+        "attribute_label_mean": 0.46952264454802645,
+        "relationship_label_mean": 2.723314214399595
+      },
+      "purity": {
+        "given_graph": 1.0,
+        "attribute": 0.9997106481481481,
+        "relationship": 0.9842592592592593,
+        "unsigned_dependence": 0.5053819444444444,
+        "shuffled_relationship": 0.5019097222222222
+      },
+      "fingerprint_sign_accuracy": 0.975,
+      "seed": 90
+    }
+  ]
+}
