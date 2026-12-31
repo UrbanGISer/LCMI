@@ -1,0 +1,3918 @@
+{
+  "args": {
+    "seeds": 8,
+    "n": 150,
+    "n_dict": 3,
+    "n_train": 6,
+    "n_test": 5,
+    "codebook": 8,
+    "noise": 0.7,
+    "hops": 2,
+    "cap": 24,
+    "out": "results",
+    "settings": "all"
+  },
+  "settings": {
+    "sbm_heldout": {
+      "summary": {
+        "eval": {
+          "continuous_features": {
+            "acc_mean": 0.20416666666666666,
+            "acc_std": 0.07650604291933155,
+            "retrieval_mean": 0.17916666666666667,
+            "retrieval_std": 0.050198020576923845
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.9875,
+            "acc_std": 0.017251638983558852,
+            "retrieval_mean": 0.9958333333333333,
+            "retrieval_std": 0.01178511301977579
+          },
+          "tokens": {
+            "acc_mean": 0.9791666666666667,
+            "acc_std": 0.024800793638094825,
+            "retrieval_mean": 0.9875,
+            "retrieval_std": 0.017251638983558852
+          },
+          "graph_embedding": {
+            "acc_mean": 0.18333333333333335,
+            "acc_std": 0.047140452079103175,
+            "retrieval_mean": 0.1625,
+            "retrieval_std": 0.04859126579037751
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.9375,
+            "acc_std": 0.041547448491940815,
+            "retrieval_mean": 0.8833333333333333,
+            "retrieval_std": 0.03984095364447978
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.9958333333333333,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 1.0,
+            "retrieval_std": 0.0
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.775,
+              "t": 25.79355912447315
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.7958333333333334,
+              "t": 35.82249651101116
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.04166666666666666,
+              "t": 2.3759548165574578
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": -0.008333333333333331,
+              "t": -0.6831300510639733
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": -0.016666666666666663,
+              "t": -2.6457513110645907
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.7833333333333333,
+              "t": 34.488571128151094
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.8041666666666667,
+              "t": 46.809375632012255
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.04999999999999999,
+              "t": 3.2403703492039297
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.016666666666666663,
+              "t": 2.6457513110645907
+            }
+          }
+        },
+        "null": {
+          "continuous_features": {
+            "acc_mean": 0.15,
+            "acc_std": 0.07559289460184546,
+            "retrieval_mean": 0.15833333333333335,
+            "retrieval_std": 0.06107502542086029
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.16249999999999998,
+            "acc_std": 0.06770032003863301,
+            "retrieval_mean": 0.17500000000000002,
+            "retrieval_std": 0.06606874726434099
+          },
+          "tokens": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.04154744849194083,
+            "retrieval_mean": 0.1875,
+            "retrieval_std": 0.04341567268764398
+          },
+          "graph_embedding": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.08986321174650294,
+            "retrieval_mean": 0.17500000000000002,
+            "retrieval_std": 0.08309489698388166
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.18333333333333335,
+            "acc_std": 0.0734630886692453,
+            "retrieval_mean": 0.18333333333333335,
+            "retrieval_std": 0.05039526306789696
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.17500000000000002,
+            "acc_std": 0.03450327796711772,
+            "retrieval_mean": 0.17500000000000002,
+            "retrieval_std": 0.06107502542086029
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.020833333333333332,
+              "t": 0.6759578833420167
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.0,
+              "t": 0.0
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": -0.012499999999999997,
+              "t": -0.34062016887952157
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": 0.008333333333333331,
+              "t": 0.33333333333333326
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": -0.004166666666666666,
+              "t": -0.22771001702132435
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.0125,
+              "t": 0.48215383927046285
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": -0.008333333333333331,
+              "t": -0.29767027889379355
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": -0.020833333333333336,
+              "t": -0.7060987881136029
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.004166666666666666,
+              "t": 0.22771001702132435
+            }
+          }
+        },
+        "node_token_acc": {
+          "mean": 0.7176111111111112,
+          "std": 0.028957123323660076
+        },
+        "tokens_used": {
+          "mean": 8.0,
+          "std": 0.0
+        },
+        "quant_mse": {
+          "mean": 0.08256638552714728,
+          "std": 0.0025491527462015375
+        },
+        "pca_mse_3": {
+          "mean": 0.003467148948568412,
+          "std": 0.0001819184937894373
+        },
+        "pca_mse_5": {
+          "mean": 3.7641858582557114e-31,
+          "std": 3.028779201653943e-31
+        }
+      },
+      "runs": [
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.06666666666666667
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.6875555555555556,
+          "tokens_used": 8,
+          "quant_mse": 0.08133633239890044,
+          "pca_mse_3": 0.0034440956440973777,
+          "pca_mse_5": 5.113751454848499e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9,
+              "retrieval": 0.8
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.03333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            }
+          },
+          "node_token_acc": 0.7522222222222222,
+          "tokens_used": 8,
+          "quant_mse": 0.07876470721154502,
+          "pca_mse_3": 0.0034328509332486557,
+          "pca_mse_5": 6.691740979418947e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8666666666666667,
+              "retrieval": 0.8666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.03333333333333333,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.1,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 0.2,
+              "retrieval": 0.26666666666666666
+            }
+          },
+          "node_token_acc": 0.7242222222222222,
+          "tokens_used": 8,
+          "quant_mse": 0.08373006595488044,
+          "pca_mse_3": 0.0035937639102224203,
+          "pca_mse_5": 2.865588015918776e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "tokens": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            }
+          },
+          "node_token_acc": 0.7488888888888889,
+          "tokens_used": 8,
+          "quant_mse": 0.08570749761119854,
+          "pca_mse_3": 0.0036843390078566927,
+          "pca_mse_5": 7.707245629827137e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.8666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.3333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.2,
+              "retrieval": 0.23333333333333334
+            }
+          },
+          "node_token_acc": 0.7386666666666667,
+          "tokens_used": 8,
+          "quant_mse": 0.08023100169567791,
+          "pca_mse_3": 0.0033601326226860135,
+          "pca_mse_5": 2.160475607188376e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.3,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 0.9333333333333333,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.13333333333333333
+            }
+          },
+          "node_token_acc": 0.6813333333333333,
+          "tokens_used": 8,
+          "quant_mse": 0.0848022833926046,
+          "pca_mse_3": 0.0035125922371404437,
+          "pca_mse_5": 1.6934601858904984e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.26666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.1,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.3333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.3,
+              "retrieval": 0.1
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            }
+          },
+          "node_token_acc": 0.6864444444444444,
+          "tokens_used": 8,
+          "quant_mse": 0.08104233365154509,
+          "pca_mse_3": 0.003607637901865769,
+          "pca_mse_5": 1.4223616410786323e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.3,
+              "retrieval": 0.26666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 1.0,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.3
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_xy": {
+              "acc": 0.2,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.23333333333333334
+            }
+          },
+          "node_token_acc": 0.7215555555555555,
+          "tokens_used": 8,
+          "quant_mse": 0.08491686230082615,
+          "pca_mse_3": 0.0031017793314299233,
+          "pca_mse_5": 9.395384418719248e-31
+        }
+      ]
+    },
+    "sbm_mixed": {
+      "summary": {
+        "eval": {
+          "continuous_features": {
+            "acc_mean": 0.14583333333333334,
+            "acc_std": 0.08897565210026093,
+            "retrieval_mean": 0.1625,
+            "retrieval_std": 0.07223748312513366
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.6666666666666667,
+            "acc_std": 0.08908708063747481,
+            "retrieval_mean": 0.6333333333333333,
+            "retrieval_std": 0.10389249632986396
+          },
+          "tokens": {
+            "acc_mean": 0.675,
+            "acc_std": 0.07071067811865478,
+            "retrieval_mean": 0.6083333333333333,
+            "retrieval_std": 0.1318368399991155
+          },
+          "graph_embedding": {
+            "acc_mean": 0.18333333333333332,
+            "acc_std": 0.10837911120705754,
+            "retrieval_mean": 0.19583333333333333,
+            "retrieval_std": 0.07440238091428449
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.5874999999999999,
+            "acc_std": 0.06408699444616557,
+            "retrieval_mean": 0.45416666666666666,
+            "retrieval_std": 0.09910312089651148
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.6125,
+            "acc_std": 0.08897565210026091,
+            "retrieval_mean": 0.6083333333333334,
+            "retrieval_std": 0.1601090897948041
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.5291666666666667,
+              "t": 12.601375139837259
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.4916666666666667,
+              "t": 9.482358838985768
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.08750000000000001,
+              "t": 2.072067359729051
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": 0.008333333333333331,
+              "t": 0.2836543144655876
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": 0.06250000000000001,
+              "t": 2.813285066309778
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.5208333333333334,
+              "t": 11.472512013037512
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.4833333333333334,
+              "t": 8.27366233128311
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.07916666666666668,
+              "t": 1.7111860184687733
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": -0.06250000000000001,
+              "t": -2.813285066309778
+            }
+          }
+        },
+        "null": {
+          "continuous_features": {
+            "acc_mean": 0.13333333333333336,
+            "acc_std": 0.05634361698190111,
+            "retrieval_mean": 0.14583333333333334,
+            "retrieval_std": 0.06651769068904283
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.19166666666666668,
+            "acc_std": 0.08309489698388166,
+            "retrieval_mean": 0.1625,
+            "retrieval_std": 0.08986321174650293
+          },
+          "tokens": {
+            "acc_mean": 0.1875,
+            "acc_std": 0.08152806508697111,
+            "retrieval_mean": 0.19166666666666668,
+            "retrieval_std": 0.06606874726434099
+          },
+          "graph_embedding": {
+            "acc_mean": 0.18333333333333332,
+            "acc_std": 0.0816496580927726,
+            "retrieval_mean": 0.1625,
+            "retrieval_std": 0.07000566870471027
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.15416666666666667,
+            "acc_std": 0.07332792187825948,
+            "retrieval_mean": 0.17083333333333334,
+            "retrieval_std": 0.08625819491779428
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.05175491695067656,
+            "retrieval_mean": 0.20833333333333334,
+            "retrieval_std": 0.08116219309075863
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.05416666666666667,
+              "t": 1.7574904966892435
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.0041666666666666675,
+              "t": 0.09603468850667682
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.03333333333333334,
+              "t": 0.7071067811865477
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": -0.004166666666666666,
+              "t": -0.1955795646794894
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": 0.016666666666666666,
+              "t": 0.6236095644623236
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.058333333333333334,
+              "t": 1.9414506867883021
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.008333333333333335,
+              "t": 0.20982172726556333
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.0375,
+              "t": 0.8643121965600912
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": -0.016666666666666666,
+              "t": -0.6236095644623236
+            }
+          }
+        },
+        "node_token_acc": {
+          "mean": 0.40194444444444444,
+          "std": 0.028251266145089948
+        },
+        "tokens_used": {
+          "mean": 8.0,
+          "std": 0.0
+        },
+        "quant_mse": {
+          "mean": 0.08001918241568975,
+          "std": 0.004479648085478347
+        },
+        "pca_mse_3": {
+          "mean": 0.0034215010151951485,
+          "std": 0.00033324682890377335
+        },
+        "pca_mse_5": {
+          "mean": 1.5926312141680832e-31,
+          "std": 1.752839120629763e-31
+        }
+      },
+      "runs": [
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.5666666666666667,
+              "retrieval": 0.6
+            },
+            "tokens": {
+              "acc": 0.6333333333333333,
+              "retrieval": 0.6666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.36666666666666664,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.6,
+              "retrieval": 0.6
+            },
+            "graph_embedding_head": {
+              "acc": 0.5666666666666667,
+              "retrieval": 0.7666666666666667
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.03333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.3562222222222222,
+          "tokens_used": 8,
+          "quant_mse": 0.07909224923355264,
+          "pca_mse_3": 0.003136744770596973,
+          "pca_mse_5": 2.0710437691673904e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.0,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.7,
+              "retrieval": 0.7666666666666667
+            },
+            "tokens": {
+              "acc": 0.7666666666666667,
+              "retrieval": 0.6666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.5333333333333333,
+              "retrieval": 0.4
+            },
+            "graph_embedding_head": {
+              "acc": 0.7,
+              "retrieval": 0.8333333333333334
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.03333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_xy": {
+              "acc": 0.2,
+              "retrieval": 0.1
+            },
+            "graph_embedding_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.26666666666666666
+            }
+          },
+          "node_token_acc": 0.43044444444444446,
+          "tokens_used": 8,
+          "quant_mse": 0.07553115828717291,
+          "pca_mse_3": 0.0035232206932662748,
+          "pca_mse_5": 3.536300840432009e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.6333333333333333,
+              "retrieval": 0.4666666666666667
+            },
+            "tokens": {
+              "acc": 0.7333333333333333,
+              "retrieval": 0.4666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_xy": {
+              "acc": 0.6666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.7,
+              "retrieval": 0.36666666666666664
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.2,
+              "retrieval": 0.26666666666666666
+            }
+          },
+          "node_token_acc": 0.4102222222222222,
+          "tokens_used": 8,
+          "quant_mse": 0.0782967563390843,
+          "pca_mse_3": 0.0034358737745229704,
+          "pca_mse_5": 9.43710946768318e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.8,
+              "retrieval": 0.7666666666666667
+            },
+            "tokens": {
+              "acc": 0.6333333333333333,
+              "retrieval": 0.8
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.6333333333333333,
+              "retrieval": 0.4666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 0.6666666666666666,
+              "retrieval": 0.7333333333333333
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.03333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            },
+            "tokens": {
+              "acc": 0.2,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.42133333333333334,
+          "tokens_used": 8,
+          "quant_mse": 0.08268863262557963,
+          "pca_mse_3": 0.003910767521757457,
+          "pca_mse_5": 1.1416452862080197e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.03333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.7666666666666667,
+              "retrieval": 0.6
+            },
+            "tokens": {
+              "acc": 0.7666666666666667,
+              "retrieval": 0.7333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.4666666666666667,
+              "retrieval": 0.43333333333333335
+            },
+            "graph_embedding_head": {
+              "acc": 0.6333333333333333,
+              "retrieval": 0.6333333333333333
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            }
+          },
+          "node_token_acc": 0.4271111111111111,
+          "tokens_used": 8,
+          "quant_mse": 0.08961431413404897,
+          "pca_mse_3": 0.0028767947031313234,
+          "pca_mse_5": 3.9635278502446904e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.6,
+              "retrieval": 0.7
+            },
+            "tokens": {
+              "acc": 0.6,
+              "retrieval": 0.6
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.6,
+              "retrieval": 0.5
+            },
+            "graph_embedding_head": {
+              "acc": 0.5666666666666667,
+              "retrieval": 0.5333333333333333
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.2
+            },
+            "graph_embedding_head": {
+              "acc": 0.2,
+              "retrieval": 0.26666666666666666
+            }
+          },
+          "node_token_acc": 0.3626666666666667,
+          "tokens_used": 8,
+          "quant_mse": 0.08047429231463069,
+          "pca_mse_3": 0.0037551625275619284,
+          "pca_mse_5": 1.4249922262397597e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.7,
+              "retrieval": 0.6
+            },
+            "tokens": {
+              "acc": 0.6666666666666666,
+              "retrieval": 0.43333333333333335
+            },
+            "graph_embedding": {
+              "acc": 0.3333333333333333,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.5666666666666667,
+              "retrieval": 0.43333333333333335
+            },
+            "graph_embedding_head": {
+              "acc": 0.6333333333333333,
+              "retrieval": 0.5
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.3333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.03333333333333333
+            }
+          },
+          "node_token_acc": 0.4091111111111111,
+          "tokens_used": 8,
+          "quant_mse": 0.0781002912298272,
+          "pca_mse_3": 0.0034938369789154554,
+          "pca_mse_5": 5.700936744851948e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.5666666666666667,
+              "retrieval": 0.5666666666666667
+            },
+            "tokens": {
+              "acc": 0.6,
+              "retrieval": 0.5
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.3
+            },
+            "graph_embedding_xy": {
+              "acc": 0.6333333333333333,
+              "retrieval": 0.5333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.43333333333333335,
+              "retrieval": 0.5
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.3333333333333333,
+              "retrieval": 0.36666666666666664
+            },
+            "tokens": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.26666666666666666
+            }
+          },
+          "node_token_acc": 0.39844444444444443,
+          "tokens_used": 8,
+          "quant_mse": 0.07635576516162178,
+          "pca_mse_3": 0.003239607151808805,
+          "pca_mse_5": 7.087378710415597e-32
+        }
+      ]
+    },
+    "sbm_transfer_shift": {
+      "summary": {
+        "eval": {
+          "continuous_features": {
+            "acc_mean": 0.16249999999999998,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 0.17083333333333334,
+            "retrieval_std": 0.021362331482055196
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.9833333333333334,
+            "acc_std": 0.017817416127494955,
+            "retrieval_mean": 0.9833333333333334,
+            "retrieval_std": 0.017817416127494955
+          },
+          "tokens": {
+            "acc_mean": 0.9833333333333334,
+            "acc_std": 0.025197631533948474,
+            "retrieval_mean": 0.9875,
+            "retrieval_std": 0.017251638983558852
+          },
+          "graph_embedding": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.011785113019775799,
+            "retrieval_mean": 0.16249999999999998,
+            "retrieval_std": 0.02781743201320934
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.4375,
+            "acc_std": 0.07855338898249344,
+            "retrieval_mean": 0.4125,
+            "retrieval_std": 0.08152806508697111
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.9875,
+            "acc_std": 0.017251638983558852,
+            "retrieval_mean": 0.9916666666666667,
+            "retrieval_std": 0.015430334996209187
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.8208333333333333,
+              "t": 93.61261977236384
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.8125,
+              "t": 92.66223784574086
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.5458333333333334,
+              "t": 17.01360192911571
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": 0.0,
+              "t": 0.0
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": -0.004166666666666666,
+              "t": -1.0
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.8208333333333333,
+              "t": 134.57662005960276
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.8125,
+              "t": 133.21035995747482
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.5458333333333334,
+              "t": 17.01360192911571
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.004166666666666666,
+              "t": 1.0
+            }
+          }
+        },
+        "null": {
+          "continuous_features": {
+            "acc_mean": 0.16249999999999998,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 0.16249999999999998,
+            "retrieval_std": 0.01178511301977579
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.1625,
+            "acc_std": 0.07650604291933155,
+            "retrieval_mean": 0.19166666666666668,
+            "retrieval_std": 0.07715167498104594
+          },
+          "tokens": {
+            "acc_mean": 0.1875,
+            "acc_std": 0.04341567268764398,
+            "retrieval_mean": 0.18333333333333332,
+            "retrieval_std": 0.0890870806374748
+          },
+          "graph_embedding": {
+            "acc_mean": 0.16666666666666666,
+            "acc_std": 0.0,
+            "retrieval_mean": 0.15,
+            "retrieval_std": 0.025197631533948477
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.15833333333333333,
+            "acc_std": 0.05270462766947299,
+            "retrieval_mean": 0.17916666666666667,
+            "retrieval_std": 0.02480079363809484
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.22083333333333333,
+            "acc_std": 0.07113032974423644,
+            "retrieval_mean": 0.14583333333333334,
+            "retrieval_std": 0.07955730688858867
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.02500000000000001,
+              "t": 1.8209309360006525
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.020833333333333343,
+              "t": 1.3572417850765928
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.029166666666666674,
+              "t": 1.1087789143934805
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": 0.025,
+              "t": 1.0333424457407583
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": -0.03333333333333333,
+              "t": -1.283377895839496
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 1.0408340855860843e-17,
+              "t": 3.6945944947780854e-16
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": -0.004166666666666655,
+              "t": -0.15404159684748114
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.004166666666666671,
+              "t": 0.11989043595067775
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.03333333333333333,
+              "t": 1.283377895839496
+            }
+          }
+        },
+        "node_token_acc": {
+          "mean": 0.7250000000000001,
+          "std": 0.043090978771653805
+        },
+        "tokens_used": {
+          "mean": 8.0,
+          "std": 0.0
+        },
+        "quant_mse": {
+          "mean": 0.08192896635737684,
+          "std": 0.00257372167739672
+        },
+        "pca_mse_3": {
+          "mean": 0.0034766675750076428,
+          "std": 0.00013168547971626298
+        },
+        "pca_mse_5": {
+          "mean": 3.113344025539844e-31,
+          "std": 1.301042955180936e-31
+        }
+      },
+      "runs": [
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.36666666666666664,
+              "retrieval": 0.36666666666666664
+            },
+            "graph_embedding_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.3
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.7375555555555555,
+          "tokens_used": 8,
+          "quant_mse": 0.08206706493448918,
+          "pca_mse_3": 0.003678432071254149,
+          "pca_mse_5": 4.396851755639028e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.3333333333333333,
+              "retrieval": 0.4
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.1,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.7331111111111112,
+          "tokens_used": 8,
+          "quant_mse": 0.07689183146624935,
+          "pca_mse_3": 0.0033970135161919997,
+          "pca_mse_5": 4.300136328886478e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.5,
+              "retrieval": 0.4
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.7266666666666667,
+          "tokens_used": 8,
+          "quant_mse": 0.08223733915209193,
+          "pca_mse_3": 0.0036325734527598934,
+          "pca_mse_5": 2.6525908259778043e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.36666666666666664,
+              "retrieval": 0.36666666666666664
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.06666666666666667
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.3,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.748,
+          "tokens_used": 8,
+          "quant_mse": 0.08296992279180114,
+          "pca_mse_3": 0.0035546462223394718,
+          "pca_mse_5": 1.7059527597962558e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.5,
+              "retrieval": 0.6
+            },
+            "graph_embedding_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.26666666666666666
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.06666666666666667
+            }
+          },
+          "node_token_acc": 0.7224444444444444,
+          "tokens_used": 8,
+          "quant_mse": 0.08076372012948516,
+          "pca_mse_3": 0.0034261848145057815,
+          "pca_mse_5": 3.9337500210302103e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.4,
+              "retrieval": 0.3333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.3
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.3
+            }
+          },
+          "node_token_acc": 0.7635555555555555,
+          "tokens_used": 8,
+          "quant_mse": 0.08191629959541934,
+          "pca_mse_3": 0.003311223703497159,
+          "pca_mse_5": 4.493209067403439e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.5,
+              "retrieval": 0.43333333333333335
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.2,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.7453333333333333,
+          "tokens_used": 8,
+          "quant_mse": 0.08619864426760758,
+          "pca_mse_3": 0.0034525502555470978,
+          "pca_mse_5": 1.4928287876759713e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.5333333333333333,
+              "retrieval": 0.4
+            },
+            "graph_embedding_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.2,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.6233333333333333,
+          "tokens_used": 8,
+          "quant_mse": 0.08238690852187117,
+          "pca_mse_3": 0.0033607165639655888,
+          "pca_mse_5": 1.931432657909566e-31
+        }
+      ]
+    },
+    "sbm_transfer_sparse": {
+      "summary": {
+        "eval": {
+          "continuous_features": {
+            "acc_mean": 0.10416666666666667,
+            "acc_std": 0.04520675606201791,
+            "retrieval_mean": 0.22500000000000003,
+            "retrieval_std": 0.08116219309075862
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.9958333333333333,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 1.0,
+            "retrieval_std": 0.0
+          },
+          "tokens": {
+            "acc_mean": 0.9875,
+            "acc_std": 0.024800793638094825,
+            "retrieval_mean": 0.9833333333333334,
+            "retrieval_std": 0.025197631533948477
+          },
+          "graph_embedding": {
+            "acc_mean": 0.1625,
+            "acc_std": 0.04154744849194083,
+            "retrieval_mean": 0.16666666666666669,
+            "retrieval_std": 0.07126966450997983
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.8125,
+            "acc_std": 0.07753647375206563,
+            "retrieval_mean": 0.8333333333333335,
+            "retrieval_std": 0.08357108940373449
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.9958333333333333,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 0.9958333333333333,
+            "retrieval_std": 0.01178511301977579
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.8833333333333333,
+              "t": 49.576960374754734
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.825,
+              "t": 38.206326756904
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.175,
+              "t": 6.251075856769665
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": -0.008333333333333331,
+              "t": -0.7977240352174656
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": -0.008333333333333331,
+              "t": -0.7977240352174656
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.8916666666666667,
+              "t": 50.845433074329605
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.8333333333333333,
+              "t": 54.00617248673215
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.1833333333333333,
+              "t": 6.068450128041074
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.008333333333333331,
+              "t": 0.7977240352174656
+            }
+          }
+        },
+        "null": {
+          "continuous_features": {
+            "acc_mean": 0.14583333333333334,
+            "acc_std": 0.07113032974423646,
+            "retrieval_mean": 0.18333333333333335,
+            "retrieval_std": 0.030860669992418387
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.15000000000000002,
+            "acc_std": 0.05345224838248488,
+            "retrieval_mean": 0.15000000000000002,
+            "retrieval_std": 0.0816496580927726
+          },
+          "tokens": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.08807914910997101,
+            "retrieval_mean": 0.16666666666666669,
+            "retrieval_std": 0.08908708063747478
+          },
+          "graph_embedding": {
+            "acc_mean": 0.19583333333333336,
+            "acc_std": 0.04859126579037751,
+            "retrieval_mean": 0.21666666666666667,
+            "retrieval_std": 0.07559289460184544
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.14166666666666666,
+            "acc_std": 0.05563486402641868,
+            "retrieval_mean": 0.15833333333333333,
+            "retrieval_std": 0.05563486402641868
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.15000000000000002,
+            "acc_std": 0.06900655593423542,
+            "retrieval_mean": 0.1416666666666667,
+            "retrieval_std": 0.08683134537528796
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.024999999999999998,
+              "t": 0.513418276223035
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": -0.025,
+              "t": -0.7401527456927536
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.029166666666666667,
+              "t": 0.7567172755120837
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": 0.02083333333333333,
+              "t": 1.0
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": 0.02083333333333333,
+              "t": 0.637206781664012
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.004166666666666669,
+              "t": 0.1198904359506777
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": -0.04583333333333333,
+              "t": -1.7678974106583636
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.008333333333333337,
+              "t": 0.4236592728681619
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": -0.02083333333333333,
+              "t": -0.637206781664012
+            }
+          }
+        },
+        "node_token_acc": {
+          "mean": 0.7267222222222223,
+          "std": 0.031577177926230715
+        },
+        "tokens_used": {
+          "mean": 8.0,
+          "std": 0.0
+        },
+        "quant_mse": {
+          "mean": 0.08337362537900886,
+          "std": 0.003171239223935796
+        },
+        "pca_mse_3": {
+          "mean": 0.0035446993916762783,
+          "std": 0.00012200903701537287
+        },
+        "pca_mse_5": {
+          "mean": 2.352488205577186e-31,
+          "std": 1.712748539471653e-31
+        }
+      },
+      "runs": [
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.7333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.1
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.3
+            },
+            "graph_embedding_xy": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 0.1,
+              "retrieval": 0.06666666666666667
+            }
+          },
+          "node_token_acc": 0.6788888888888889,
+          "tokens_used": 8,
+          "quant_mse": 0.08022895693143374,
+          "pca_mse_3": 0.0036639175312881468,
+          "pca_mse_5": 1.068171217855464e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.9333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8,
+              "retrieval": 0.8666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 0.9666666666666667
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.26666666666666666
+            },
+            "tokens": {
+              "acc": 0.3,
+              "retrieval": 0.36666666666666664
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.3
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.7522222222222222,
+          "tokens_used": 8,
+          "quant_mse": 0.08548460635045915,
+          "pca_mse_3": 0.003682777365964322,
+          "pca_mse_5": 1.8584156595819976e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.7666666666666667,
+              "retrieval": 0.7666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.6984444444444444,
+          "tokens_used": 8,
+          "quant_mse": 0.08058767923005429,
+          "pca_mse_3": 0.0036205218712192446,
+          "pca_mse_5": 5.584605363185979e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.7333333333333333,
+              "retrieval": 0.9333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.23333333333333334
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.23333333333333334
+            }
+          },
+          "node_token_acc": 0.7431111111111111,
+          "tokens_used": 8,
+          "quant_mse": 0.08011680086222164,
+          "pca_mse_3": 0.003480331098079835,
+          "pca_mse_5": 1.6257964776786668e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.9333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "tokens": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.1
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.1,
+              "retrieval": 0.23333333333333334
+            }
+          },
+          "node_token_acc": 0.7166666666666667,
+          "tokens_used": 8,
+          "quant_mse": 0.08485631348155627,
+          "pca_mse_3": 0.003440465268495385,
+          "pca_mse_5": 1.715355074022245e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.03333333333333333,
+              "retrieval": 0.3
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8,
+              "retrieval": 0.7666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.06666666666666667
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "graph_embedding": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.0
+            }
+          },
+          "node_token_acc": 0.7442222222222222,
+          "tokens_used": 8,
+          "quant_mse": 0.08760003289471939,
+          "pca_mse_3": 0.0035806397198796737,
+          "pca_mse_5": 4.519303442393303e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.7666666666666667,
+              "retrieval": 0.7666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.7733333333333333,
+          "tokens_used": 8,
+          "quant_mse": 0.08116870830518336,
+          "pca_mse_3": 0.0033245029068330345,
+          "pca_mse_5": 1.1269233505550108e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.36666666666666664
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_xy": {
+              "acc": 0.7666666666666667,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.06666666666666667
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.7068888888888889,
+          "tokens_used": 8,
+          "quant_mse": 0.086945904976443,
+          "pca_mse_3": 0.003564439371650583,
+          "pca_mse_5": 1.3213350593448215e-31
+        }
+      ]
+    },
+    "er_heldout": {
+      "summary": {
+        "eval": {
+          "continuous_features": {
+            "acc_mean": 0.16666666666666669,
+            "acc_std": 0.07559289460184544,
+            "retrieval_mean": 0.15416666666666667,
+            "retrieval_std": 0.050198020576923845
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.9833333333333334,
+            "acc_std": 0.017817416127494955,
+            "retrieval_mean": 0.9875,
+            "retrieval_std": 0.017251638983558852
+          },
+          "tokens": {
+            "acc_mean": 0.9958333333333333,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 0.9958333333333333,
+            "retrieval_std": 0.01178511301977579
+          },
+          "graph_embedding": {
+            "acc_mean": 0.175,
+            "acc_std": 0.07071067811865475,
+            "retrieval_mean": 0.17083333333333334,
+            "retrieval_std": 0.07650604291933157
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.9083333333333333,
+            "acc_std": 0.055634864026418665,
+            "retrieval_mean": 0.8625,
+            "retrieval_std": 0.06531365106831051
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.9958333333333333,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 0.9958333333333333,
+            "retrieval_std": 0.01178511301977579
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.8291666666666666,
+              "t": 29.115765982473775
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.8208333333333333,
+              "t": 29.94290496521296
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.08749999999999998,
+              "t": 4.406256272576828
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": 0.012499999999999997,
+              "t": 2.0493901531919203
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": 0.0,
+              "t": 0.0
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.8166666666666667,
+              "t": 25.92836284843299
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.8083333333333333,
+              "t": 27.51446850316201
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.07499999999999998,
+              "t": 3.210777306057041
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.0,
+              "t": 0.0
+            }
+          }
+        },
+        "null": {
+          "continuous_features": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.03753305421532011,
+            "retrieval_mean": 0.2,
+            "retrieval_std": 0.05039526306789696
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.04520675606201792,
+            "retrieval_mean": 0.175,
+            "retrieval_std": 0.07506610843064022
+          },
+          "tokens": {
+            "acc_mean": 0.15416666666666667,
+            "acc_std": 0.035355339059327376,
+            "retrieval_mean": 0.18333333333333335,
+            "retrieval_std": 0.07559289460184544
+          },
+          "graph_embedding": {
+            "acc_mean": 0.1875,
+            "acc_std": 0.056167267200406906,
+            "retrieval_mean": 0.20416666666666666,
+            "retrieval_std": 0.10455878577403088
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.22083333333333333,
+            "acc_std": 0.06651769068904283,
+            "retrieval_mean": 0.20416666666666666,
+            "retrieval_std": 0.08054871344779653
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.17083333333333334,
+            "acc_std": 0.04859126579037751,
+            "retrieval_mean": 0.16666666666666669,
+            "retrieval_std": 0.06666666666666667
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": -0.016666666666666673,
+              "t": -1.1832159566199238
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": -0.03333333333333334,
+              "t": -1.2472191289246475
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": -0.06666666666666667,
+              "t": -2.566755791678992
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": -0.016666666666666666,
+              "t": -0.7071067811865476
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": -0.01666666666666667,
+              "t": -0.6416889479197482
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": -6.938893903907228e-18,
+              "t": -3.0550536504970036e-16
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": -0.016666666666666673,
+              "t": -1.3228756555322958
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": -0.05,
+              "t": -1.9250668437592438
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.01666666666666667,
+              "t": 0.6416889479197482
+            }
+          }
+        },
+        "node_token_acc": {
+          "mean": 0.71975,
+          "std": 0.04455089434510663
+        },
+        "tokens_used": {
+          "mean": 8.0,
+          "std": 0.0
+        },
+        "quant_mse": {
+          "mean": 0.08222779675627123,
+          "std": 0.0030966182112684986
+        },
+        "pca_mse_3": {
+          "mean": 0.003496642315927739,
+          "std": 0.00022155547685166768
+        },
+        "pca_mse_5": {
+          "mean": 2.2477960222777233e-31,
+          "std": 2.875476652152705e-31
+        }
+      },
+      "runs": [
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9,
+              "retrieval": 0.9333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.3333333333333333,
+              "retrieval": 0.2
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.6948888888888889,
+          "tokens_used": 8,
+          "quant_mse": 0.08070665410987309,
+          "pca_mse_3": 0.0036280486595985143,
+          "pca_mse_5": 2.083480377107954e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 0.9666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8333333333333334,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.2,
+              "retrieval": 0.3
+            }
+          },
+          "node_token_acc": 0.6982222222222222,
+          "tokens_used": 8,
+          "quant_mse": 0.08212233303821927,
+          "pca_mse_3": 0.0035514306640214675,
+          "pca_mse_5": 1.225162314676902e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.3,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.3,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8666666666666667,
+              "retrieval": 0.7333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.26666666666666666
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.7006666666666667,
+          "tokens_used": 8,
+          "quant_mse": 0.0804001736859768,
+          "pca_mse_3": 0.003561366316008518,
+          "pca_mse_5": 8.420961825590586e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9,
+              "retrieval": 0.8
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.03333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            }
+          },
+          "node_token_acc": 0.7326666666666667,
+          "tokens_used": 8,
+          "quant_mse": 0.0877841348754604,
+          "pca_mse_3": 0.00321609042194825,
+          "pca_mse_5": 2.720511255941472e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.26666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "tokens": {
+              "acc": 0.2,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.4
+            },
+            "graph_embedding_xy": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            }
+          },
+          "node_token_acc": 0.7711111111111111,
+          "tokens_used": 8,
+          "quant_mse": 0.08515865783527976,
+          "pca_mse_3": 0.0037183822318608587,
+          "pca_mse_5": 5.696343269578214e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 1.0,
+              "retrieval": 0.8666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.03333333333333333
+            },
+            "tokens": {
+              "acc": 0.1,
+              "retrieval": 0.03333333333333333
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.6466666666666666,
+          "tokens_used": 8,
+          "quant_mse": 0.07919372808443008,
+          "pca_mse_3": 0.00316172686307555,
+          "pca_mse_5": 9.110007387693739e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.8666666666666667
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.23333333333333334
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.7291111111111112,
+          "tokens_used": 8,
+          "quant_mse": 0.07890542871954398,
+          "pca_mse_3": 0.003753661521557105,
+          "pca_mse_5": 6.620877634561569e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.1,
+              "retrieval": 0.03333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8666666666666667,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.1,
+              "retrieval": 0.23333333333333334
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_xy": {
+              "acc": 0.26666666666666666,
+              "retrieval": 0.3
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.13333333333333333
+            }
+          },
+          "node_token_acc": 0.7846666666666666,
+          "tokens_used": 8,
+          "quant_mse": 0.08355126370138644,
+          "pca_mse_3": 0.0033824318493516493,
+          "pca_mse_5": 7.693885698286835e-32
+        }
+      ]
+    },
+    "sbm_to_er": {
+      "summary": {
+        "eval": {
+          "continuous_features": {
+            "acc_mean": 0.175,
+            "acc_std": 0.10196482431125647,
+            "retrieval_mean": 0.17500000000000002,
+            "retrieval_std": 0.04629100498862757
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.9916666666666667,
+            "acc_std": 0.015430334996209187,
+            "retrieval_mean": 0.9875,
+            "retrieval_std": 0.017251638983558852
+          },
+          "tokens": {
+            "acc_mean": 1.0,
+            "acc_std": 0.0,
+            "retrieval_mean": 1.0,
+            "retrieval_std": 0.0
+          },
+          "graph_embedding": {
+            "acc_mean": 0.19166666666666665,
+            "acc_std": 0.07918232927769471,
+            "retrieval_mean": 0.17500000000000002,
+            "retrieval_std": 0.08864052604279182
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.8625,
+            "acc_std": 0.06283639628760307,
+            "retrieval_mean": 0.8583333333333334,
+            "retrieval_std": 0.055634864026418665
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.9958333333333333,
+            "acc_std": 0.01178511301977579,
+            "retrieval_mean": 1.0,
+            "retrieval_std": 0.0
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.8250000000000001,
+              "t": 22.884876168594584
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.8083333333333333,
+              "t": 28.874017052697976
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.13749999999999996,
+              "t": 6.189227145881509
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": 0.008333333333333331,
+              "t": 1.5275252316519468
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": 0.004166666666666666,
+              "t": 1.0
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.8166666666666667,
+              "t": 23.28435720226308
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.8,
+              "t": 27.71281292110203
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.12916666666666665,
+              "t": 5.81412247037354
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": -0.004166666666666666,
+              "t": -1.0
+            }
+          }
+        },
+        "null": {
+          "continuous_features": {
+            "acc_mean": 0.15,
+            "acc_std": 0.05345224838248488,
+            "retrieval_mean": 0.15,
+            "retrieval_std": 0.07968190728895957
+          },
+          "continuous_linear_head": {
+            "acc_mean": 0.1625,
+            "acc_std": 0.04520675606201792,
+            "retrieval_mean": 0.15416666666666667,
+            "retrieval_std": 0.04341567268764398
+          },
+          "tokens": {
+            "acc_mean": 0.1625,
+            "acc_std": 0.0485912657903775,
+            "retrieval_mean": 0.15833333333333333,
+            "retrieval_std": 0.05841830545897761
+          },
+          "graph_embedding": {
+            "acc_mean": 0.1375,
+            "acc_std": 0.05756294001779325,
+            "retrieval_mean": 0.19583333333333333,
+            "retrieval_std": 0.06531365106831048
+          },
+          "graph_embedding_xy": {
+            "acc_mean": 0.15416666666666667,
+            "acc_std": 0.0924747927901831,
+            "retrieval_mean": 0.15833333333333333,
+            "retrieval_std": 0.023570226039551587
+          },
+          "graph_embedding_head": {
+            "acc_mean": 0.18333333333333335,
+            "acc_std": 0.05039526306789696,
+            "retrieval_mean": 0.2,
+            "retrieval_std": 0.06666666666666667
+          },
+          "contrasts": {
+            "tokens_minus_continuous_features": {
+              "delta": 0.012499999999999997,
+              "t": 0.4143212827511995
+            },
+            "tokens_minus_graph_embedding": {
+              "delta": 0.025000000000000005,
+              "t": 0.6831300510639733
+            },
+            "tokens_minus_graph_embedding_xy": {
+              "delta": 0.008333333333333335,
+              "t": 0.21821789023599247
+            },
+            "tokens_minus_continuous_linear_head": {
+              "delta": -6.938893903907228e-18,
+              "t": -3.0550536504970036e-16
+            },
+            "tokens_minus_graph_embedding_head": {
+              "delta": -0.020833333333333336,
+              "t": -0.9194621406122844
+            },
+            "continuous_linear_head_minus_continuous_features": {
+              "delta": 0.012500000000000008,
+              "t": 0.43365850792131083
+            },
+            "continuous_linear_head_minus_graph_embedding": {
+              "delta": 0.025000000000000012,
+              "t": 0.9165151389911685
+            },
+            "continuous_linear_head_minus_graph_embedding_xy": {
+              "delta": 0.008333333333333342,
+              "t": 0.27735009811261485
+            },
+            "graph_embedding_head_minus_tokens": {
+              "delta": 0.020833333333333336,
+              "t": 0.9194621406122844
+            }
+          }
+        },
+        "node_token_acc": {
+          "mean": 0.7084722222222222,
+          "std": 0.03493817921476495
+        },
+        "tokens_used": {
+          "mean": 8.0,
+          "std": 0.0
+        },
+        "quant_mse": {
+          "mean": 0.08261416484499981,
+          "std": 0.0035693862951986463
+        },
+        "pca_mse_3": {
+          "mean": 0.0034903296484491107,
+          "std": 0.00012536909948445956
+        },
+        "pca_mse_5": {
+          "mean": 1.940245571628752e-31,
+          "std": 1.1605590730392905e-31
+        }
+      },
+      "runs": [
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.2
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8333333333333334,
+              "retrieval": 0.8
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.06666666666666667
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.03333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.6708888888888889,
+          "tokens_used": 8,
+          "quant_mse": 0.07938036604722391,
+          "pca_mse_3": 0.0033992976712058716,
+          "pca_mse_5": 2.2854086292858668e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.3
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9333333333333333,
+              "retrieval": 0.8333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "tokens": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.26666666666666666
+            }
+          },
+          "node_token_acc": 0.6948888888888889,
+          "tokens_used": 8,
+          "quant_mse": 0.0834905615843231,
+          "pca_mse_3": 0.0035336258286985714,
+          "pca_mse_5": 2.2652140096367452e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.2,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8333333333333334,
+              "retrieval": 0.8
+            },
+            "graph_embedding_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.13333333333333333
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.2,
+              "retrieval": 0.16666666666666666
+            }
+          },
+          "node_token_acc": 0.7268888888888889,
+          "tokens_used": 8,
+          "quant_mse": 0.09074123855278794,
+          "pca_mse_3": 0.0032451236281956118,
+          "pca_mse_5": 2.4249786333683334e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.3
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8,
+              "retrieval": 0.8333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_xy": {
+              "acc": 0.2,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.13333333333333333
+            }
+          },
+          "node_token_acc": 0.6837777777777778,
+          "tokens_used": 8,
+          "quant_mse": 0.08010559656480838,
+          "pca_mse_3": 0.003546288743099216,
+          "pca_mse_5": 6.130619833579215e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.4,
+              "retrieval": 0.1
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.36666666666666664,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.1,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.3
+            },
+            "graph_embedding_xy": {
+              "acc": 0.03333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.3
+            }
+          },
+          "node_token_acc": 0.712,
+          "tokens_used": 8,
+          "quant_mse": 0.08214492444368733,
+          "pca_mse_3": 0.0036081139181813847,
+          "pca_mse_5": 1.3485819795761629e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.06666666666666667,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8,
+              "retrieval": 0.8333333333333334
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.13333333333333333
+            },
+            "continuous_linear_head": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.26666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.1,
+              "retrieval": 0.1
+            }
+          },
+          "node_token_acc": 0.7531111111111111,
+          "tokens_used": 8,
+          "quant_mse": 0.08295657844952156,
+          "pca_mse_3": 0.003632182132560065,
+          "pca_mse_5": 8.562367515642698e-32
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.8333333333333334,
+              "retrieval": 0.9333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.1,
+              "retrieval": 0.06666666666666667
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.2
+            },
+            "tokens": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            },
+            "graph_embedding": {
+              "acc": 0.03333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "graph_embedding_xy": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            },
+            "graph_embedding_head": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            }
+          },
+          "node_token_acc": 0.6686666666666666,
+          "tokens_used": 8,
+          "quant_mse": 0.08147515238511682,
+          "pca_mse_3": 0.003513289809587386,
+          "pca_mse_5": 1.45454629435333e-31
+        },
+        {
+          "eval": {
+            "continuous_features": {
+              "acc": 0.16666666666666666,
+              "retrieval": 0.23333333333333334
+            },
+            "continuous_linear_head": {
+              "acc": 0.9666666666666667,
+              "retrieval": 0.9666666666666667
+            },
+            "tokens": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            },
+            "graph_embedding": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            },
+            "graph_embedding_xy": {
+              "acc": 0.9,
+              "retrieval": 0.9
+            },
+            "graph_embedding_head": {
+              "acc": 1.0,
+              "retrieval": 1.0
+            }
+          },
+          "null": {
+            "continuous_features": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.16666666666666666
+            },
+            "continuous_linear_head": {
+              "acc": 0.2,
+              "retrieval": 0.1
+            },
+            "tokens": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.06666666666666667
+            },
+            "graph_embedding": {
+              "acc": 0.13333333333333333,
+              "retrieval": 0.1
+            },
+            "graph_embedding_xy": {
+              "acc": 0.3,
+              "retrieval": 0.13333333333333333
+            },
+            "graph_embedding_head": {
+              "acc": 0.23333333333333334,
+              "retrieval": 0.2
+            }
+          },
+          "node_token_acc": 0.7575555555555555,
+          "tokens_used": 8,
+          "quant_mse": 0.08061890073252943,
+          "pca_mse_3": 0.0034447154560647794,
+          "pca_mse_5": 4.273936291887386e-31
+        }
+      ]
+    }
+  },
+  "elapsed_s": 122.31062746047974
+}
