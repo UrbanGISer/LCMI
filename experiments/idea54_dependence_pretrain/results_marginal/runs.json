@@ -1,0 +1,359 @@
+{
+  "elapsed_sec": 33.91801190376282,
+  "seeds": 8,
+  "source_graphs": 4,
+  "pre_epochs": 120,
+  "task": "marginal",
+  "rows": [
+    {
+      "seed": 0,
+      "mse": {
+        "scratch": 0.42934602652153553,
+        "mask": 0.5988811262508301,
+        "dependence": 0.8064169444377539,
+        "dependence_shuffled": 0.7468880322693637,
+        "scratch_frozen": 0.200000376863247,
+        "mask_frozen": 0.30085464535202294,
+        "dependence_frozen": 0.24818657425490767,
+        "local_conditional_head": 1.4937484436573005,
+        "local_marginal_corr": 1.4528700401552295,
+        "dependence_zero_shot": 1.4921902113889802,
+        "raw_feature_ridge": 0.14184885863790567
+      },
+      "dep_pretrain_loss": 0.048731667920947075,
+      "mask_pretrain_loss": 0.9965151846408844,
+      "shuf_pretrain_loss": 0.16526683419942856,
+      "recover_mse": {
+        "dependence": 0.1141710951924324,
+        "shuffled": 0.24402709305286407,
+        "source_mean": 0.21405840163436166
+      },
+      "slope_mae": {
+        "pos": 0.10469366391969503,
+        "neg": 0.1428655419432055,
+        "confounded": 0.2559695343526046,
+        "null": 0.22534868672153416
+      },
+      "decoded_slope_corr": 0.9441567929814033,
+      "confounded_marginal_corr": 0.719594674793897,
+      "confounded_conditional_slope": 0.20018434341326793,
+      "mean_hop": 15.78125,
+      "regime_purity": 0.9701105322830703,
+      "n_test": 224,
+      "n_train": 16
+    },
+    {
+      "seed": 1,
+      "mse": {
+        "scratch": 0.6058707700982163,
+        "mask": 0.8102157421317838,
+        "dependence": 0.7821205799225668,
+        "dependence_shuffled": 0.609076421988325,
+        "scratch_frozen": 0.1970394697228741,
+        "mask_frozen": 0.21616846029963785,
+        "dependence_frozen": 0.2854394013473224,
+        "local_conditional_head": 1.7349964517618817,
+        "local_marginal_corr": 1.5362927223030651,
+        "dependence_zero_shot": 1.9014915037023492,
+        "raw_feature_ridge": 0.12092387508078148
+      },
+      "dep_pretrain_loss": 0.055603472515940666,
+      "mask_pretrain_loss": 0.991816446185112,
+      "shuf_pretrain_loss": 0.15416640415787697,
+      "recover_mse": {
+        "dependence": 0.11310385167598724,
+        "shuffled": 0.2729569673538208,
+        "source_mean": 0.21689731583858696
+      },
+      "slope_mae": {
+        "pos": 0.10343180781221728,
+        "neg": 0.17928203049836053,
+        "confounded": 0.253964907649326,
+        "null": 0.2805143190304672
+      },
+      "decoded_slope_corr": 0.9066996817832288,
+      "confounded_marginal_corr": 0.7240673989086822,
+      "confounded_conditional_slope": 0.1201617787044067,
+      "mean_hop": 15.015625,
+      "regime_purity": 0.9743454942899266,
+      "n_test": 224,
+      "n_train": 16
+    },
+    {
+      "seed": 2,
+      "mse": {
+        "scratch": 1.0853897185087036,
+        "mask": 1.0922130571366337,
+        "dependence": 1.071124516789128,
+        "dependence_shuffled": 1.04626269896631,
+        "scratch_frozen": 0.2483276439726198,
+        "mask_frozen": 0.2683967300600832,
+        "dependence_frozen": 0.5765349860425288,
+        "local_conditional_head": 1.6036924359596898,
+        "local_marginal_corr": 1.3123757040319508,
+        "dependence_zero_shot": 1.4832475644099266,
+        "raw_feature_ridge": 0.1791571788699319
+      },
+      "dep_pretrain_loss": 0.05215047113597393,
+      "mask_pretrain_loss": 0.935640349984169,
+      "shuf_pretrain_loss": 0.15643620118498802,
+      "recover_mse": {
+        "dependence": 0.11509902030229568,
+        "shuffled": 0.27037107944488525,
+        "source_mean": 0.2193897445925914
+      },
+      "slope_mae": {
+        "pos": 0.144670752819542,
+        "neg": 0.13339066244331108,
+        "confounded": 0.2581855794035324,
+        "null": 0.30008924795022524
+      },
+      "decoded_slope_corr": 0.9112116899365897,
+      "confounded_marginal_corr": 0.7362512941581187,
+      "confounded_conditional_slope": -0.03155109460789427,
+      "mean_hop": 15.3125,
+      "regime_purity": 0.9776783738780945,
+      "n_test": 224,
+      "n_train": 16
+    },
+    {
+      "seed": 3,
+      "mse": {
+        "scratch": 1.077455086012969,
+        "mask": 1.1037942828850482,
+        "dependence": 1.1411239542251101,
+        "dependence_shuffled": 1.119473173263952,
+        "scratch_frozen": 0.3803577577726306,
+        "mask_frozen": 0.489806525137161,
+        "dependence_frozen": 1.1032006858561572,
+        "local_conditional_head": 1.3635839744785692,
+        "local_marginal_corr": 1.3371907108216452,
+        "dependence_zero_shot": 1.6729176252378863,
+        "raw_feature_ridge": 0.17144955368058695
+      },
+      "dep_pretrain_loss": 0.05352858640253544,
+      "mask_pretrain_loss": 0.990286722779274,
+      "shuf_pretrain_loss": 0.15887390077114105,
+      "recover_mse": {
+        "dependence": 0.10866644233465195,
+        "shuffled": 0.23973874747753143,
+        "source_mean": 0.18433065979992974
+      },
+      "slope_mae": {
+        "pos": 0.12703647102841936,
+        "neg": 0.1966631586207487,
+        "confounded": 0.22391298539326626,
+        "null": 0.17577808496951755
+      },
+      "decoded_slope_corr": 0.9380580280158027,
+      "confounded_marginal_corr": 0.5837240070741507,
+      "confounded_conditional_slope": 0.13556293909715883,
+      "mean_hop": 15.484375,
+      "regime_purity": 0.9660378169342589,
+      "n_test": 224,
+      "n_train": 16
+    },
+    {
+      "seed": 4,
+      "mse": {
+        "scratch": 0.5678849425300131,
+        "mask": 0.6478320932405826,
+        "dependence": 0.8541660623891271,
+        "dependence_shuffled": 0.8025600833871273,
+        "scratch_frozen": 0.25110144579144106,
+        "mask_frozen": 0.30995329994557547,
+        "dependence_frozen": 0.3620385775035798,
+        "local_conditional_head": 2.0603852879026934,
+        "local_marginal_corr": 1.6056353990834522,
+        "dependence_zero_shot": 1.7892382053823186,
+        "raw_feature_ridge": 0.22291011445870623
+      },
+      "dep_pretrain_loss": 0.05517140869051218,
+      "mask_pretrain_loss": 1.0093551725149155,
+      "shuf_pretrain_loss": 0.1617940440773964,
+      "recover_mse": {
+        "dependence": 0.13070666790008545,
+        "shuffled": 0.3096415400505066,
+        "source_mean": 0.2559343061687643
+      },
+      "slope_mae": {
+        "pos": 0.13397128662244093,
+        "neg": 0.09967460686332098,
+        "confounded": 0.2304606077003962,
+        "null": 0.20496948221082417
+      },
+      "decoded_slope_corr": 0.9395742148111511,
+      "confounded_marginal_corr": 0.7456167568345459,
+      "confounded_conditional_slope": -0.08960615480431214,
+      "mean_hop": 14.6484375,
+      "regime_purity": 0.9784241697617015,
+      "n_test": 224,
+      "n_train": 16
+    },
+    {
+      "seed": 5,
+      "mse": {
+        "scratch": 0.36560860342734963,
+        "mask": 0.4216129842240681,
+        "dependence": 0.5744167740440344,
+        "dependence_shuffled": 0.39942417053162027,
+        "scratch_frozen": 0.19591528325903385,
+        "mask_frozen": 0.23243621266776499,
+        "dependence_frozen": 0.2490320122523495,
+        "local_conditional_head": 0.9547249809504539,
+        "local_marginal_corr": 0.7528046367710989,
+        "dependence_zero_shot": 1.3880158940713752,
+        "raw_feature_ridge": 0.15929282048555918
+      },
+      "dep_pretrain_loss": 0.05180841591209173,
+      "mask_pretrain_loss": 0.972173735499382,
+      "shuf_pretrain_loss": 0.16034667566418648,
+      "recover_mse": {
+        "dependence": 0.150910884141922,
+        "shuffled": 0.2303105890750885,
+        "source_mean": 0.1915469410659099
+      },
+      "slope_mae": {
+        "pos": 0.10328593089246152,
+        "neg": 0.14506310570383893,
+        "confounded": 0.21398200918111798,
+        "null": 0.3097146366021859
+      },
+      "decoded_slope_corr": 0.904179881719757,
+      "confounded_marginal_corr": 0.6387504552078189,
+      "confounded_conditional_slope": 0.07693852548919176,
+      "mean_hop": 15.1875,
+      "regime_purity": 0.9788241798449171,
+      "n_test": 224,
+      "n_train": 16
+    },
+    {
+      "seed": 6,
+      "mse": {
+        "scratch": 0.509713204317391,
+        "mask": 0.5305665930039812,
+        "dependence": 0.9695467294386985,
+        "dependence_shuffled": 0.6322525134154339,
+        "scratch_frozen": 0.28738349873582386,
+        "mask_frozen": 0.30527495469167315,
+        "dependence_frozen": 0.8033244626709589,
+        "local_conditional_head": 1.3460355477882866,
+        "local_marginal_corr": 1.0970158491845654,
+        "dependence_zero_shot": 1.2319025393403151,
+        "raw_feature_ridge": 0.15988089257347252
+      },
+      "dep_pretrain_loss": 0.05629205051809549,
+      "mask_pretrain_loss": 0.9640112966299057,
+      "shuf_pretrain_loss": 0.1358315534889698,
+      "recover_mse": {
+        "dependence": 0.14664515852928162,
+        "shuffled": 0.3046191930770874,
+        "source_mean": 0.2506265548818953
+      },
+      "slope_mae": {
+        "pos": 0.08015043685257386,
+        "neg": 0.15017199554414978,
+        "confounded": 0.22974947485085895,
+        "null": 0.22744178999769454
+      },
+      "decoded_slope_corr": 0.9014279062795173,
+      "confounded_marginal_corr": 0.7544439537922454,
+      "confounded_conditional_slope": 0.21163431410886607,
+      "mean_hop": 15.4375,
+      "regime_purity": 0.9774613112273696,
+      "n_test": 224,
+      "n_train": 16
+    },
+    {
+      "seed": 7,
+      "mse": {
+        "scratch": 1.00260246076641,
+        "mask": 0.9543333816019791,
+        "dependence": 0.5744922947464313,
+        "dependence_shuffled": 0.9391490962411779,
+        "scratch_frozen": 0.16647498410073563,
+        "mask_frozen": 0.20719961686189778,
+        "dependence_frozen": 0.16634873606973724,
+        "local_conditional_head": 0.996119473112368,
+        "local_marginal_corr": 0.9844967713047775,
+        "dependence_zero_shot": 1.3483092904359693,
+        "raw_feature_ridge": 0.1684048493633624
+      },
+      "dep_pretrain_loss": 0.062056305818259716,
+      "mask_pretrain_loss": 0.9809923768043518,
+      "shuf_pretrain_loss": 0.1658305674791336,
+      "recover_mse": {
+        "dependence": 0.10241134464740753,
+        "shuffled": 0.26591530442237854,
+        "source_mean": 0.19352515931740463
+      },
+      "slope_mae": {
+        "pos": 0.13120925293607563,
+        "neg": 0.18676249361185,
+        "confounded": 0.31775904686731277,
+        "null": 0.23607297609932018
+      },
+      "decoded_slope_corr": 0.9277609476547802,
+      "confounded_marginal_corr": 0.6721081751298075,
+      "confounded_conditional_slope": 0.27632939787417204,
+      "mean_hop": 15.5078125,
+      "regime_purity": 0.9766030511080921,
+      "n_test": 224,
+      "n_train": 16
+    }
+  ],
+  "diffs": {
+    "dependence_minus_scratch": {
+      "mean": 0.1411921304762827,
+      "t": 1.4400923757654678
+    },
+    "dependence_minus_mask": {
+      "mean": 0.07674482443974287,
+      "t": 0.906374913870555
+    },
+    "dependence_minus_dependence_shuffled": {
+      "mean": 0.05979020824119248,
+      "t": 0.8366396577527984
+    },
+    "mask_minus_scratch": {
+      "mean": 0.06444730603653986,
+      "t": 2.150281887798496
+    },
+    "dependence_frozen_minus_scratch_frozen": {
+      "mean": 0.23343812197239197,
+      "t": 2.5064904548393896
+    },
+    "dependence_frozen_minus_mask_frozen": {
+      "mean": 0.18300187387271566,
+      "t": 2.011376385886589
+    },
+    "mask_frozen_minus_scratch_frozen": {
+      "mean": 0.05043624809967631,
+      "t": 3.904398077177994
+    },
+    "local_conditional_head_minus_dependence": {
+      "mean": 0.5974848424522992,
+      "t": 5.0732733359687305
+    },
+    "local_conditional_head_minus_mask": {
+      "mean": 0.674229666892042,
+      "t": 4.434264826053609
+    },
+    "local_conditional_head_minus_scratch": {
+      "mean": 0.7386769729285818,
+      "t": 4.280929432783691
+    },
+    "local_conditional_head_minus_dependence_zero_shot": {
+      "mean": -0.09425327979473468,
+      "t": -1.034148588285644
+    },
+    "dependence_zero_shot_minus_local_conditional_head": {
+      "mean": 0.09425327979473468,
+      "t": 1.034148588285644
+    },
+    "local_marginal_corr_minus_local_conditional_head": {
+      "mean": -0.18432559524443232,
+      "t": -3.399640760785568
+    }
+  }
+}
