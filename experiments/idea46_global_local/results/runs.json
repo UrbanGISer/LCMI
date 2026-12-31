@@ -1,0 +1,1346 @@
+[
+  {
+    "scenario": "linear_homo",
+    "seed": 46,
+    "n": 360,
+    "edges": 4545,
+    "mean_degree": 25.25,
+    "window": 16,
+    "window_purity": 0.984375,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6765588507951121,
+    "overlap_cross": 1.5917230489071625,
+    "cross_edges": 89,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 100.0,
+      "overlap": 100.0,
+      "adaptive": 100.0,
+      "fused": 6.0
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.19262082418784,
+        "contrast": 0.11928528323945109,
+        "slope_sd": 0.19045875136581134
+      },
+      "global": {
+        "slope_rmse": 0.016251167906676803,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16
+      },
+      "laplacian": {
+        "slope_rmse": 0.03802814638609585,
+        "contrast": 0.033217724885042266,
+        "slope_sd": 0.02268040454675624
+      },
+      "overlap": {
+        "slope_rmse": 0.044928304286712295,
+        "contrast": 0.04927741441665112,
+        "slope_sd": 0.033564082177823036
+      },
+      "adaptive": {
+        "slope_rmse": 0.054537107856212415,
+        "contrast": 0.06087882607616246,
+        "slope_sd": 0.044426957482649
+      },
+      "fused": {
+        "slope_rmse": 0.038053584173451296,
+        "contrast": 0.030569007562546324,
+        "slope_sd": 0.024896371813324155
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 46,
+    "n": 360,
+    "edges": 4545,
+    "mean_degree": 25.25,
+    "window": 16,
+    "window_purity": 0.984375,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6765588507951121,
+    "overlap_cross": 1.5917230489071625,
+    "cross_edges": 89,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 100.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.2008851896775209,
+        "contrast": 2.082010743482243,
+        "slope_sd": 1.0591601420177867
+      },
+      "global": {
+        "slope_rmse": 1.0041541130113585,
+        "contrast": 0.0,
+        "slope_sd": 5.551115123125783e-17
+      },
+      "laplacian": {
+        "slope_rmse": 0.09622389265176212,
+        "contrast": 2.0161222015245146,
+        "slope_sd": 1.0123508236073457
+      },
+      "overlap": {
+        "slope_rmse": 0.08795677991304975,
+        "contrast": 1.9642226253112427,
+        "slope_sd": 0.9856273184008224
+      },
+      "adaptive": {
+        "slope_rmse": 0.06768437978807222,
+        "contrast": 2.0988166914148896,
+        "slope_sd": 1.0500773732331998
+      },
+      "fused": {
+        "slope_rmse": 0.0989172211555526,
+        "contrast": 1.923591248323732,
+        "slope_sd": 0.9658314907322035
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 46,
+    "n": 360,
+    "edges": 4545,
+    "mean_degree": 25.25,
+    "window": 16,
+    "window_purity": 0.984375,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.917322581183803,
+    "overlap_cross": 0.9499357366806548,
+    "cross_edges": 89,
+    "true_contrast": 3.3702560364703844,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 0.3,
+      "overlap": 3.0,
+      "adaptive": 10.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.6121502731240651,
+        "contrast": 2.812645705683611,
+        "slope_sd": 1.53980672055091,
+        "window_slope_rmse": 0.3934997441520948
+      },
+      "global": {
+        "slope_rmse": 1.7112720689926428,
+        "contrast": 0.0,
+        "slope_sd": 0.0,
+        "window_slope_rmse": 1.6191650574813226
+      },
+      "laplacian": {
+        "slope_rmse": 0.48323296284286105,
+        "contrast": 2.608337426161291,
+        "slope_sd": 1.3716524448409928,
+        "window_slope_rmse": 0.46686668637656054
+      },
+      "overlap": {
+        "slope_rmse": 0.46575684357387626,
+        "contrast": 2.6566996630296287,
+        "slope_sd": 1.3981250987201452,
+        "window_slope_rmse": 0.47622203889602466
+      },
+      "adaptive": {
+        "slope_rmse": 0.4666740420408859,
+        "contrast": 2.641637524018638,
+        "slope_sd": 1.3809017355279856,
+        "window_slope_rmse": 0.5123372387061189
+      },
+      "fused": {
+        "slope_rmse": 0.4483101850060384,
+        "contrast": 2.602792279742925,
+        "slope_sd": 1.3532688292509052,
+        "window_slope_rmse": 0.44971116997546706
+      }
+    }
+  },
+  {
+    "scenario": "linear_homo",
+    "seed": 47,
+    "n": 360,
+    "edges": 4452,
+    "mean_degree": 24.733333333333334,
+    "window": 16,
+    "window_purity": 0.9868055555555556,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7461649721449204,
+    "overlap_cross": 1.5311662526838432,
+    "cross_edges": 74,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 100.0,
+      "overlap": 100.0,
+      "adaptive": 100.0,
+      "fused": 6.0
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.18044171961274563,
+        "contrast": 0.08133593693096852,
+        "slope_sd": 0.17717679996821584
+      },
+      "global": {
+        "slope_rmse": 0.012725872512846513,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16
+      },
+      "laplacian": {
+        "slope_rmse": 0.03410702617512559,
+        "contrast": 0.021254467679556077,
+        "slope_sd": 0.01255257301409163
+      },
+      "overlap": {
+        "slope_rmse": 0.036087012563442364,
+        "contrast": 0.0300145894884718,
+        "slope_sd": 0.017317092425942968
+      },
+      "adaptive": {
+        "slope_rmse": 0.05711581923948994,
+        "contrast": 0.0372132007020447,
+        "slope_sd": 0.04616186118704697
+      },
+      "fused": {
+        "slope_rmse": 0.03589513799276767,
+        "contrast": 0.019738587657892603,
+        "slope_sd": 0.01099387109676049
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 47,
+    "n": 360,
+    "edges": 4452,
+    "mean_degree": 24.733333333333334,
+    "window": 16,
+    "window_purity": 0.9868055555555556,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7461649721449204,
+    "overlap_cross": 1.5311662526838432,
+    "cross_edges": 74,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 100.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.18900374485427282,
+        "contrast": 2.055814908118396,
+        "slope_sd": 1.0438926085325289
+      },
+      "global": {
+        "slope_rmse": 1.0035800333458826,
+        "contrast": 0.0,
+        "slope_sd": 0.0
+      },
+      "laplacian": {
+        "slope_rmse": 0.08134056237221232,
+        "contrast": 1.9869019102672276,
+        "slope_sd": 0.9960596621311995
+      },
+      "overlap": {
+        "slope_rmse": 0.07311216844421065,
+        "contrast": 1.945172062187757,
+        "slope_sd": 0.9742817374497877
+      },
+      "adaptive": {
+        "slope_rmse": 0.05795678761618742,
+        "contrast": 2.056716585378381,
+        "slope_sd": 1.0287608581162666
+      },
+      "fused": {
+        "slope_rmse": 0.08602604401599753,
+        "contrast": 1.9059006852418972,
+        "slope_sd": 0.9547123231384688
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 47,
+    "n": 360,
+    "edges": 4452,
+    "mean_degree": 24.733333333333334,
+    "window": 16,
+    "window_purity": 0.9868055555555556,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.963382354864151,
+    "overlap_cross": 0.857670105746083,
+    "cross_edges": 74,
+    "true_contrast": 3.157590504074725,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 0.3,
+      "overlap": 3.0,
+      "adaptive": 10.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.46361718769264065,
+        "contrast": 2.8714208033095825,
+        "slope_sd": 1.5083475143231582,
+        "window_slope_rmse": 0.3647699360795493
+      },
+      "global": {
+        "slope_rmse": 1.5850396397604947,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16,
+        "window_slope_rmse": 1.5733158177081925
+      },
+      "laplacian": {
+        "slope_rmse": 0.2957885828276037,
+        "contrast": 2.644423061293697,
+        "slope_sd": 1.3356923661899502,
+        "window_slope_rmse": 0.3363294418582286
+      },
+      "overlap": {
+        "slope_rmse": 0.2569433358377455,
+        "contrast": 2.7014875040797173,
+        "slope_sd": 1.3617484361674235,
+        "window_slope_rmse": 0.314135545036111
+      },
+      "adaptive": {
+        "slope_rmse": 0.2432156813226066,
+        "contrast": 2.7284586555220995,
+        "slope_sd": 1.3733687233949297,
+        "window_slope_rmse": 0.3430618131636459
+      },
+      "fused": {
+        "slope_rmse": 0.2836105991694047,
+        "contrast": 2.672843728540476,
+        "slope_sd": 1.3514232687463767,
+        "window_slope_rmse": 0.32669504123414994
+      }
+    }
+  },
+  {
+    "scenario": "linear_homo",
+    "seed": 48,
+    "n": 360,
+    "edges": 4535,
+    "mean_degree": 25.194444444444443,
+    "window": 16,
+    "window_purity": 0.9842013888888889,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6747191402331338,
+    "overlap_cross": 1.5819513772443325,
+    "cross_edges": 91,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 100.0,
+      "overlap": 100.0,
+      "adaptive": 100.0,
+      "fused": 6.0
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.18159750998831953,
+        "contrast": -0.039980445195759384,
+        "slope_sd": 0.17715784282363378
+      },
+      "global": {
+        "slope_rmse": 0.0073885200301864185,
+        "contrast": 0.0,
+        "slope_sd": 0.0
+      },
+      "laplacian": {
+        "slope_rmse": 0.02695379692464566,
+        "contrast": -0.012231228413828399,
+        "slope_sd": 0.010920563035198297
+      },
+      "overlap": {
+        "slope_rmse": 0.03114120800216586,
+        "contrast": -0.021991334133784846,
+        "slope_sd": 0.018740250057583424
+      },
+      "adaptive": {
+        "slope_rmse": 0.03273476111842504,
+        "contrast": -0.020411406722370407,
+        "slope_sd": 0.02066522034677692
+      },
+      "fused": {
+        "slope_rmse": 0.043762561196696526,
+        "contrast": -0.0111937373400407,
+        "slope_sd": 0.017955706682289713
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 48,
+    "n": 360,
+    "edges": 4535,
+    "mean_degree": 25.194444444444443,
+    "window": 16,
+    "window_purity": 0.9842013888888889,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6747191402331338,
+    "overlap_cross": 1.5819513772443325,
+    "cross_edges": 91,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 100.0,
+      "fused": 0.4
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.19822766184863133,
+        "contrast": 1.9217256932590634,
+        "slope_sd": 0.9798486132189718
+      },
+      "global": {
+        "slope_rmse": 1.0033153367219414,
+        "contrast": 0.0,
+        "slope_sd": 2.7755575615628914e-17
+      },
+      "laplacian": {
+        "slope_rmse": 0.1282808243296591,
+        "contrast": 1.806240306665446,
+        "slope_sd": 0.9066455017897942
+      },
+      "overlap": {
+        "slope_rmse": 0.1418425032262407,
+        "contrast": 1.7555999904944852,
+        "slope_sd": 0.8803612909715719
+      },
+      "adaptive": {
+        "slope_rmse": 0.07997491389824074,
+        "contrast": 1.8965498873385909,
+        "slope_sd": 0.9500785969105742
+      },
+      "fused": {
+        "slope_rmse": 0.2331340583870275,
+        "contrast": 1.5537360109245677,
+        "slope_sd": 0.7792117207477549
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 48,
+    "n": 360,
+    "edges": 4535,
+    "mean_degree": 25.194444444444443,
+    "window": 16,
+    "window_purity": 0.9842013888888889,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.9361645054209176,
+    "overlap_cross": 0.8841288666956004,
+    "cross_edges": 91,
+    "true_contrast": 3.257925774186335,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 0.3,
+      "overlap": 3.0,
+      "adaptive": 10.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.553616804080161,
+        "contrast": 3.023847902402384,
+        "slope_sd": 1.6197599073481421,
+        "window_slope_rmse": 0.3683176365977574
+      },
+      "global": {
+        "slope_rmse": 1.636334609430289,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16,
+        "window_slope_rmse": 1.524186647518242
+      },
+      "laplacian": {
+        "slope_rmse": 0.37144903786713696,
+        "contrast": 2.7881239611281887,
+        "slope_sd": 1.4383921164350906,
+        "window_slope_rmse": 0.3034838390665945
+      },
+      "overlap": {
+        "slope_rmse": 0.34386861507359734,
+        "contrast": 2.88115347157163,
+        "slope_sd": 1.4851038196263944,
+        "window_slope_rmse": 0.31239560812473244
+      },
+      "adaptive": {
+        "slope_rmse": 0.3056608248835846,
+        "contrast": 2.912034120098104,
+        "slope_sd": 1.4884596718612964,
+        "window_slope_rmse": 0.31706611306999516
+      },
+      "fused": {
+        "slope_rmse": 0.3621378714171002,
+        "contrast": 2.7889943815017615,
+        "slope_sd": 1.4361318034988335,
+        "window_slope_rmse": 0.31359709846374806
+      }
+    }
+  },
+  {
+    "scenario": "linear_homo",
+    "seed": 49,
+    "n": 360,
+    "edges": 4525,
+    "mean_degree": 25.13888888888889,
+    "window": 16,
+    "window_purity": 0.9848958333333333,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7465109462178825,
+    "overlap_cross": 1.5660174995045268,
+    "cross_edges": 87,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 30.0,
+      "overlap": 100.0,
+      "adaptive": 100.0,
+      "fused": 6.0
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.20247942071521177,
+        "contrast": -0.07077575401502467,
+        "slope_sd": 0.1877891664534806
+      },
+      "global": {
+        "slope_rmse": 0.05033830941539042,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16
+      },
+      "laplacian": {
+        "slope_rmse": 0.08654043589855041,
+        "contrast": -0.03568848599755858,
+        "slope_sd": 0.05782512357364736
+      },
+      "overlap": {
+        "slope_rmse": 0.07245535918280704,
+        "contrast": -0.0218789746079584,
+        "slope_sd": 0.03829310014824573
+      },
+      "adaptive": {
+        "slope_rmse": 0.09755767543749247,
+        "contrast": -0.035437406714954545,
+        "slope_sd": 0.07227819303716465
+      },
+      "fused": {
+        "slope_rmse": 0.08075185770293838,
+        "contrast": -0.016292750160658676,
+        "slope_sd": 0.02806630981446343
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 49,
+    "n": 360,
+    "edges": 4525,
+    "mean_degree": 25.13888888888889,
+    "window": 16,
+    "window_purity": 0.9848958333333333,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7465109462178825,
+    "overlap_cross": 1.5660174995045268,
+    "cross_edges": 87,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 100.0,
+      "fused": 0.4
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.2138108967878644,
+        "contrast": 1.9034892726982529,
+        "slope_sd": 0.9708046349367552
+      },
+      "global": {
+        "slope_rmse": 1.0006884520643315,
+        "contrast": 0.0,
+        "slope_sd": 5.551115123125783e-17
+      },
+      "laplacian": {
+        "slope_rmse": 0.15561754463796826,
+        "contrast": 1.8408850633639688,
+        "slope_sd": 0.9272425214068742
+      },
+      "overlap": {
+        "slope_rmse": 0.15925356992280823,
+        "contrast": 1.7965474445722036,
+        "slope_sd": 0.9037687386042809
+      },
+      "adaptive": {
+        "slope_rmse": 0.12412131548419353,
+        "contrast": 1.9037876177975832,
+        "slope_sd": 0.9559416696894514
+      },
+      "fused": {
+        "slope_rmse": 0.24272501772642865,
+        "contrast": 1.5783612867288976,
+        "slope_sd": 0.7940617028231469
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 49,
+    "n": 360,
+    "edges": 4525,
+    "mean_degree": 25.13888888888889,
+    "window": 16,
+    "window_purity": 0.9848958333333333,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.9423023860297488,
+    "overlap_cross": 1.030793669331258,
+    "cross_edges": 87,
+    "true_contrast": 2.9107282401306507,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 10.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.5132524188895258,
+        "contrast": 2.9442007389099643,
+        "slope_sd": 1.5792279750122444,
+        "window_slope_rmse": 0.40145099220654545
+      },
+      "global": {
+        "slope_rmse": 1.4728394488679732,
+        "contrast": 0.0,
+        "slope_sd": 3.3306690738754696e-16,
+        "window_slope_rmse": 1.4743097835210897
+      },
+      "laplacian": {
+        "slope_rmse": 0.29194062962062545,
+        "contrast": 2.498939612822441,
+        "slope_sd": 1.2852506340973606,
+        "window_slope_rmse": 0.3788211830815457
+      },
+      "overlap": {
+        "slope_rmse": 0.259023554157358,
+        "contrast": 2.777401524263523,
+        "slope_sd": 1.4364906742177308,
+        "window_slope_rmse": 0.33932077048588527
+      },
+      "adaptive": {
+        "slope_rmse": 0.21622080549075506,
+        "contrast": 2.797941217906079,
+        "slope_sd": 1.4275505195703446,
+        "window_slope_rmse": 0.35361835099874595
+      },
+      "fused": {
+        "slope_rmse": 0.2794988690108762,
+        "contrast": 2.74041793391889,
+        "slope_sd": 1.4161523878177678,
+        "window_slope_rmse": 0.3524888476930456
+      }
+    }
+  },
+  {
+    "scenario": "linear_homo",
+    "seed": 50,
+    "n": 360,
+    "edges": 4523,
+    "mean_degree": 25.127777777777776,
+    "window": 16,
+    "window_purity": 0.9829861111111111,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7028780535390493,
+    "overlap_cross": 1.5562812999484046,
+    "cross_edges": 98,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 100.0,
+      "overlap": 100.0,
+      "adaptive": 100.0,
+      "fused": 6.0
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.2310785901151746,
+        "contrast": -0.061426789576971785,
+        "slope_sd": 0.20800444283663133
+      },
+      "global": {
+        "slope_rmse": 0.058127601695811666,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16
+      },
+      "laplacian": {
+        "slope_rmse": 0.113563197252268,
+        "contrast": -0.013225134645997394,
+        "slope_sd": 0.019406774203949692
+      },
+      "overlap": {
+        "slope_rmse": 0.11557722120471328,
+        "contrast": -0.01913649809325224,
+        "slope_sd": 0.02880786377350993
+      },
+      "adaptive": {
+        "slope_rmse": 0.1275035867361078,
+        "contrast": -0.0226734553431287,
+        "slope_sd": 0.06162289485334143
+      },
+      "fused": {
+        "slope_rmse": 0.10380631953082947,
+        "contrast": -0.008285115273435895,
+        "slope_sd": 0.025382777718313387
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 50,
+    "n": 360,
+    "edges": 4523,
+    "mean_degree": 25.127777777777776,
+    "window": 16,
+    "window_purity": 0.9829861111111111,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7028780535390493,
+    "overlap_cross": 1.5562812999484046,
+    "cross_edges": 98,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 100.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.25671535227311076,
+        "contrast": 1.8913851285994219,
+        "slope_sd": 0.9740608037044296
+      },
+      "global": {
+        "slope_rmse": 1.0000400046923417,
+        "contrast": 0.0,
+        "slope_sd": 2.7755575615628914e-17
+      },
+      "laplacian": {
+        "slope_rmse": 0.18377648763227633,
+        "contrast": 1.800205027952142,
+        "slope_sd": 0.9087023982963648
+      },
+      "overlap": {
+        "slope_rmse": 0.19082059676114094,
+        "contrast": 1.7495648664618813,
+        "slope_sd": 0.8821214899326424
+      },
+      "adaptive": {
+        "slope_rmse": 0.16145194332040216,
+        "contrast": 1.8761857995926632,
+        "slope_sd": 0.9446985150093705
+      },
+      "fused": {
+        "slope_rmse": 0.20065339841453292,
+        "contrast": 1.7390748634776316,
+        "slope_sd": 0.8779767641538829
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 50,
+    "n": 360,
+    "edges": 4523,
+    "mean_degree": 25.127777777777776,
+    "window": 16,
+    "window_purity": 0.9829861111111111,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.9234410992945834,
+    "overlap_cross": 0.9633926412776246,
+    "cross_edges": 98,
+    "true_contrast": 3.088210078966453,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 0.3,
+      "overlap": 3.0,
+      "adaptive": 3.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.6296460892051642,
+        "contrast": 2.9689522712638756,
+        "slope_sd": 1.6111653183128474,
+        "window_slope_rmse": 0.4597280543363841
+      },
+      "global": {
+        "slope_rmse": 1.5493338574805051,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16,
+        "window_slope_rmse": 1.4914679599553506
+      },
+      "laplacian": {
+        "slope_rmse": 0.36422543548620123,
+        "contrast": 2.6914435195388866,
+        "slope_sd": 1.3758102900679698,
+        "window_slope_rmse": 0.38279540937402506
+      },
+      "overlap": {
+        "slope_rmse": 0.32573954479141143,
+        "contrast": 2.7544570240899917,
+        "slope_sd": 1.401379457405598,
+        "window_slope_rmse": 0.3747083894561807
+      },
+      "adaptive": {
+        "slope_rmse": 0.3666628146615756,
+        "contrast": 2.8146942429023794,
+        "slope_sd": 1.4422471002550334,
+        "window_slope_rmse": 0.3810021314110787
+      },
+      "fused": {
+        "slope_rmse": 0.3353578011941512,
+        "contrast": 2.733860987382617,
+        "slope_sd": 1.3943185479144677,
+        "window_slope_rmse": 0.38611237442029706
+      }
+    }
+  },
+  {
+    "scenario": "linear_homo",
+    "seed": 51,
+    "n": 360,
+    "edges": 4519,
+    "mean_degree": 25.105555555555554,
+    "window": 16,
+    "window_purity": 0.9850694444444444,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6806992528937883,
+    "overlap_cross": 1.558831594252567,
+    "cross_edges": 86,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 30.0,
+      "overlap": 30.0,
+      "adaptive": 100.0,
+      "fused": 2.5
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.16430084364126116,
+        "contrast": 0.022926283675881787,
+        "slope_sd": 0.15567509151056422
+      },
+      "global": {
+        "slope_rmse": 0.038077455670138205,
+        "contrast": 0.0,
+        "slope_sd": 1.1102230246251565e-16
+      },
+      "laplacian": {
+        "slope_rmse": 0.06787594904150338,
+        "contrast": 0.0023377081720332704,
+        "slope_sd": 0.03542741256101406
+      },
+      "overlap": {
+        "slope_rmse": 0.07513858612206643,
+        "contrast": 0.013285100078723744,
+        "slope_sd": 0.04670028193866199
+      },
+      "adaptive": {
+        "slope_rmse": 0.06719688438992079,
+        "contrast": -0.0007931254485705752,
+        "slope_sd": 0.03133343639959828
+      },
+      "fused": {
+        "slope_rmse": 0.06038189722307151,
+        "contrast": 0.010517418006851909,
+        "slope_sd": 0.029764751096724138
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 51,
+    "n": 360,
+    "edges": 4519,
+    "mean_degree": 25.105555555555554,
+    "window": 16,
+    "window_purity": 0.9850694444444444,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6806992528937883,
+    "overlap_cross": 1.558831594252567,
+    "cross_edges": 86,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 100.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.1820775350627363,
+        "contrast": 1.9827444489755768,
+        "slope_sd": 1.0071352855221631
+      },
+      "global": {
+        "slope_rmse": 1.0008931887185741,
+        "contrast": 0.0,
+        "slope_sd": 2.7755575615628914e-17
+      },
+      "laplacian": {
+        "slope_rmse": 0.12034435041694885,
+        "contrast": 1.8911966047945947,
+        "slope_sd": 0.9508884210479172
+      },
+      "overlap": {
+        "slope_rmse": 0.12589973719227165,
+        "contrast": 1.8429319531548973,
+        "slope_sd": 0.9259178740614527
+      },
+      "adaptive": {
+        "slope_rmse": 0.08098641196914982,
+        "contrast": 1.9721719217648184,
+        "slope_sd": 0.9884793144359851
+      },
+      "fused": {
+        "slope_rmse": 0.1330262552006047,
+        "contrast": 1.8219047823604926,
+        "slope_sd": 0.9154373667962759
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 51,
+    "n": 360,
+    "edges": 4519,
+    "mean_degree": 25.105555555555554,
+    "window": 16,
+    "window_purity": 0.9850694444444444,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.8514968393393456,
+    "overlap_cross": 0.8711111745765848,
+    "cross_edges": 86,
+    "true_contrast": 2.9549538815670244,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 0.3,
+      "overlap": 1.0,
+      "adaptive": 3.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.5251540029781643,
+        "contrast": 2.555278259770872,
+        "slope_sd": 1.3556076384184037,
+        "window_slope_rmse": 0.3334153751836551
+      },
+      "global": {
+        "slope_rmse": 1.4847547246496828,
+        "contrast": 0.0,
+        "slope_sd": 0.0,
+        "window_slope_rmse": 1.3557666412259155
+      },
+      "laplacian": {
+        "slope_rmse": 0.3979794731581247,
+        "contrast": 2.329552251059139,
+        "slope_sd": 1.1746173208390644,
+        "window_slope_rmse": 0.31849652858820066
+      },
+      "overlap": {
+        "slope_rmse": 0.3681037259211478,
+        "contrast": 2.467900138247987,
+        "slope_sd": 1.2511610408148166,
+        "window_slope_rmse": 0.26401041179947266
+      },
+      "adaptive": {
+        "slope_rmse": 0.36020578055452807,
+        "contrast": 2.4533003272179883,
+        "slope_sd": 1.2393617623849784,
+        "window_slope_rmse": 0.2908324342424711
+      },
+      "fused": {
+        "slope_rmse": 0.38005523471965097,
+        "contrast": 2.354376537858717,
+        "slope_sd": 1.1857615466115168,
+        "window_slope_rmse": 0.3236136284522272
+      }
+    }
+  },
+  {
+    "scenario": "linear_homo",
+    "seed": 52,
+    "n": 360,
+    "edges": 4507,
+    "mean_degree": 25.038888888888888,
+    "window": 16,
+    "window_purity": 0.9855902777777777,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7181545380180723,
+    "overlap_cross": 1.5716631981814915,
+    "cross_edges": 83,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 100.0,
+      "overlap": 100.0,
+      "adaptive": 100.0,
+      "fused": 6.0
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.2252124500358161,
+        "contrast": 0.12995763988336584,
+        "slope_sd": 0.22383126175538126
+      },
+      "global": {
+        "slope_rmse": 0.03383252252374458,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16
+      },
+      "laplacian": {
+        "slope_rmse": 0.018181950206012307,
+        "contrast": 0.015955973907185728,
+        "slope_sd": 0.013584515673072048
+      },
+      "overlap": {
+        "slope_rmse": 0.02174272804877715,
+        "contrast": 0.027564816193011432,
+        "slope_sd": 0.020605708210596447
+      },
+      "adaptive": {
+        "slope_rmse": 0.028550561433740497,
+        "contrast": 0.03316601719743961,
+        "slope_sd": 0.02776854885276562
+      },
+      "fused": {
+        "slope_rmse": 0.032944516198285784,
+        "contrast": 0.030407796980585933,
+        "slope_sd": 0.021566808651491336
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 52,
+    "n": 360,
+    "edges": 4507,
+    "mean_degree": 25.038888888888888,
+    "window": 16,
+    "window_purity": 0.9855902777777777,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.7181545380180723,
+    "overlap_cross": 1.5716631981814915,
+    "cross_edges": 83,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 100.0,
+      "fused": 0.4
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.22877669883720597,
+        "contrast": 2.0874723407003564,
+        "slope_sd": 1.0675557977377217
+      },
+      "global": {
+        "slope_rmse": 1.0021353971751308,
+        "contrast": 0.0,
+        "slope_sd": 0.0
+      },
+      "laplacian": {
+        "slope_rmse": 0.08685463979253719,
+        "contrast": 1.984774669958947,
+        "slope_sd": 0.9961303472126207
+      },
+      "overlap": {
+        "slope_rmse": 0.0784413782280228,
+        "contrast": 1.9359623272141513,
+        "slope_sd": 0.9705781343033699
+      },
+      "adaptive": {
+        "slope_rmse": 0.06331093828802434,
+        "contrast": 2.0450331772650068,
+        "slope_sd": 1.0241837120273256
+      },
+      "fused": {
+        "slope_rmse": 0.1478321229153805,
+        "contrast": 1.7347254398821268,
+        "slope_sd": 0.8697379140292852
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 52,
+    "n": 360,
+    "edges": 4507,
+    "mean_degree": 25.038888888888888,
+    "window": 16,
+    "window_purity": 0.9855902777777777,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.941861293781993,
+    "overlap_cross": 0.9649320047939891,
+    "cross_edges": 83,
+    "true_contrast": 3.065207583628159,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 0.3,
+      "overlap": 3.0,
+      "adaptive": 3.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.5729076279688222,
+        "contrast": 2.62892773516658,
+        "slope_sd": 1.4171135690100787,
+        "window_slope_rmse": 0.44219231027538347
+      },
+      "global": {
+        "slope_rmse": 1.539250886020067,
+        "contrast": 0.0,
+        "slope_sd": 2.220446049250313e-16,
+        "window_slope_rmse": 1.493253371091625
+      },
+      "laplacian": {
+        "slope_rmse": 0.41797412236316905,
+        "contrast": 2.40483551865511,
+        "slope_sd": 1.2252283579356635,
+        "window_slope_rmse": 0.4258620147075643
+      },
+      "overlap": {
+        "slope_rmse": 0.38927127142060536,
+        "contrast": 2.453372941840894,
+        "slope_sd": 1.2461503037429567,
+        "window_slope_rmse": 0.4078330672307033
+      },
+      "adaptive": {
+        "slope_rmse": 0.38401308842295756,
+        "contrast": 2.4934809568727854,
+        "slope_sd": 1.269220248218771,
+        "window_slope_rmse": 0.38961149196946426
+      },
+      "fused": {
+        "slope_rmse": 0.3743963298698844,
+        "contrast": 2.453263469913441,
+        "slope_sd": 1.245292427678352,
+        "window_slope_rmse": 0.39679616524812056
+      }
+    }
+  },
+  {
+    "scenario": "linear_homo",
+    "seed": 53,
+    "n": 360,
+    "edges": 4501,
+    "mean_degree": 25.005555555555556,
+    "window": 16,
+    "window_purity": 0.9833333333333333,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6080979719523647,
+    "overlap_cross": 1.5069577502121487,
+    "cross_edges": 94,
+    "true_contrast": 0.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 100.0,
+      "overlap": 100.0,
+      "adaptive": 100.0,
+      "fused": 6.0
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.2526912998722819,
+        "contrast": 0.06649678072431386,
+        "slope_sd": 0.2282635295900766
+      },
+      "global": {
+        "slope_rmse": 0.05621199900244111,
+        "contrast": 0.0,
+        "slope_sd": 1.1102230246251565e-16
+      },
+      "laplacian": {
+        "slope_rmse": 0.09212253664437017,
+        "contrast": 0.019990467520733635,
+        "slope_sd": 0.025967497456532082
+      },
+      "overlap": {
+        "slope_rmse": 0.0998830088354077,
+        "contrast": 0.030659144349573064,
+        "slope_sd": 0.04373676848467727
+      },
+      "adaptive": {
+        "slope_rmse": 0.10712489126138353,
+        "contrast": 0.03212695415338518,
+        "slope_sd": 0.05691009946053406
+      },
+      "fused": {
+        "slope_rmse": 0.11270764833272448,
+        "contrast": 0.022792373767515528,
+        "slope_sd": 0.030892716009919084
+      }
+    }
+  },
+  {
+    "scenario": "linear_hetero",
+    "seed": 53,
+    "n": 360,
+    "edges": 4501,
+    "mean_degree": 25.005555555555556,
+    "window": 16,
+    "window_purity": 0.9833333333333333,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.6080979719523647,
+    "overlap_cross": 1.5069577502121487,
+    "cross_edges": 94,
+    "true_contrast": 2.0,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 3.0,
+      "adaptive": 30.0,
+      "fused": 0.4
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.25956125834407084,
+        "contrast": 2.0342063774328487,
+        "slope_sd": 1.044038243908692
+      },
+      "global": {
+        "slope_rmse": 1.0029722818454883,
+        "contrast": 0.0,
+        "slope_sd": 0.0
+      },
+      "laplacian": {
+        "slope_rmse": 0.18049633969651593,
+        "contrast": 1.943927070034211,
+        "slope_sd": 0.9827413711741468
+      },
+      "overlap": {
+        "slope_rmse": 0.18092833667848046,
+        "contrast": 1.906414307803519,
+        "slope_sd": 0.963411742260684
+      },
+      "adaptive": {
+        "slope_rmse": 0.14504563659873498,
+        "contrast": 2.0241239676646363,
+        "slope_sd": 1.0178811080491057
+      },
+      "fused": {
+        "slope_rmse": 0.22961849644893476,
+        "contrast": 1.6831015956699358,
+        "slope_sd": 0.8510368265000899
+      }
+    }
+  },
+  {
+    "scenario": "curve_shift",
+    "seed": 53,
+    "n": 360,
+    "edges": 4501,
+    "mean_degree": 25.005555555555556,
+    "window": 16,
+    "window_purity": 0.9833333333333333,
+    "mean_window_count": 16.0,
+    "overlap_within": 1.938768540329351,
+    "overlap_cross": 1.0170860309214398,
+    "cross_edges": 94,
+    "true_contrast": 3.0675491386042397,
+    "lambda": {
+      "independent": 0.0,
+      "global": 0.0,
+      "laplacian": 1.0,
+      "overlap": 10.0,
+      "adaptive": 10.0,
+      "fused": 0.15
+    },
+    "methods": {
+      "independent": {
+        "slope_rmse": 0.7504851126821365,
+        "contrast": 2.7795559597540924,
+        "slope_sd": 1.5461761248775645,
+        "window_slope_rmse": 0.5126167598914548
+      },
+      "global": {
+        "slope_rmse": 1.5376534102334267,
+        "contrast": 0.0,
+        "slope_sd": 0.0,
+        "window_slope_rmse": 1.5128000532506727
+      },
+      "laplacian": {
+        "slope_rmse": 0.5396941693688411,
+        "contrast": 2.1849748548698344,
+        "slope_sd": 1.1207492234140355,
+        "window_slope_rmse": 0.5366873038710391
+      },
+      "overlap": {
+        "slope_rmse": 0.5316840577599642,
+        "contrast": 2.3295375802871963,
+        "slope_sd": 1.2062236757208704,
+        "window_slope_rmse": 0.5303638263052115
+      },
+      "adaptive": {
+        "slope_rmse": 0.4931068884156098,
+        "contrast": 2.4612071716969406,
+        "slope_sd": 1.264642481382868,
+        "window_slope_rmse": 0.47649802127563606
+      },
+      "fused": {
+        "slope_rmse": 0.5071739693037229,
+        "contrast": 2.573006899208462,
+        "slope_sd": 1.329745606131803,
+        "window_slope_rmse": 0.45922777430876177
+      }
+    }
+  }
+]
