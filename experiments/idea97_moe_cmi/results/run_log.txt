@@ -1,0 +1,269 @@
+/agent/repos/LCMI/experiments/idea97_moe_cmi/moe_cmi_experiment.py:72: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:953.)
+  return torch.sparse_coo_tensor(idx, torch.tensor(vals), (n, n)).coalesce()
+[A coords=0 seed 0] mlp=0.7117  gnn=0.5484  ens-0.5=0.5636  ens-alpha=0.5419  gate-cmi=0.4337  gate-cmi-true=0.4588  gate-conf=0.5591  gate-mlpres=0.4616  gate-risk=0.4491  gate-router=0.5251  oracle-block=0.4273  oracle-node=0.3501
+[A coords=0 seed 1] mlp=0.7631  gnn=0.6278  ens-0.5=0.6314  ens-alpha=0.6198  gate-cmi=0.5263  gate-cmi-true=0.5388  gate-conf=0.6233  gate-mlpres=0.5448  gate-risk=0.5322  gate-router=0.6168  oracle-block=0.5778  oracle-node=0.4067
+[A coords=0 seed 2] mlp=0.7753  gnn=0.6077  ens-0.5=0.6148  ens-alpha=0.5942  gate-cmi=0.4826  gate-cmi-true=0.5047  gate-conf=0.5963  gate-mlpres=0.4981  gate-risk=0.4847  gate-router=0.5924  oracle-block=0.4716  oracle-node=0.3801
+[A coords=0 seed 3] mlp=0.7557  gnn=0.6071  ens-0.5=0.6289  ens-alpha=0.6027  gate-cmi=0.5295  gate-cmi-true=0.5418  gate-conf=0.6100  gate-mlpres=0.5318  gate-risk=0.5302  gate-router=0.5883  oracle-block=0.5260  oracle-node=0.4283
+[A coords=0 seed 4] mlp=0.7299  gnn=0.5890  ens-0.5=0.5983  ens-alpha=0.5782  gate-cmi=0.4934  gate-cmi-true=0.5029  gate-conf=0.5797  gate-mlpres=0.4873  gate-risk=0.4981  gate-router=0.5668  oracle-block=0.4775  oracle-node=0.3893
+[A coords=0 seed 5] mlp=0.8035  gnn=0.6348  ens-0.5=0.6473  ens-alpha=0.6293  gate-cmi=0.5425  gate-cmi-true=0.5537  gate-conf=0.6305  gate-mlpres=0.5823  gate-risk=0.5583  gate-router=0.6459  oracle-block=0.5355  oracle-node=0.4295
+[A coords=0 seed 6] mlp=0.7700  gnn=0.6345  ens-0.5=0.6392  ens-alpha=0.6223  gate-cmi=0.5484  gate-cmi-true=0.5556  gate-conf=0.6276  gate-mlpres=0.5597  gate-risk=0.5724  gate-router=0.6111  oracle-block=0.5419  oracle-node=0.4294
+[A coords=0 seed 7] mlp=0.7325  gnn=0.6031  ens-0.5=0.6134  ens-alpha=0.5942  gate-cmi=0.5078  gate-cmi-true=0.5281  gate-conf=0.6054  gate-mlpres=0.5172  gate-risk=0.5174  gate-router=0.5936  oracle-block=0.5055  oracle-node=0.4118
+[A coords=0 seed 8] mlp=0.7786  gnn=0.6122  ens-0.5=0.6426  ens-alpha=0.6136  gate-cmi=0.5480  gate-cmi-true=0.5516  gate-conf=0.6201  gate-mlpres=0.5686  gate-risk=0.5506  gate-router=0.5995  oracle-block=0.5408  oracle-node=0.4370
+[A coords=0 seed 9] mlp=0.7611  gnn=0.6229  ens-0.5=0.6224  ens-alpha=0.6155  gate-cmi=0.5379  gate-cmi-true=0.5294  gate-conf=0.6309  gate-mlpres=0.5415  gate-risk=0.5185  gate-router=0.6195  oracle-block=0.5064  oracle-node=0.4010
+### Scenario A -- no coordinates  (n_seeds=10)
+
+| method | test MSE (mean +/- sd) | test R2 | paired d vs best single |
+|---|---|---|---|
+| mlp | 0.7581 +/- 0.0270 | 0.2455 | -0.1494 +/- 0.0155 |
+| gnn | 0.6088 +/- 0.0258 | 0.3942 | +0.0000 +/- 0.0000 |
+| ens-0.5 | 0.6202 +/- 0.0249 | 0.3828 | -0.0114 +/- 0.0092 |
+| ens-alpha | 0.6012 +/- 0.0260 | 0.4017 | +0.0076 +/- 0.0043 |
+| gate-cmi | 0.5150 +/- 0.0365 | 0.4876 | +0.0937 +/- 0.0175 |
+| gate-cmi-true | 0.5265 +/- 0.0302 | 0.4760 | +0.0822 +/- 0.0129 |
+| gate-conf | 0.6083 +/- 0.0239 | 0.3946 | +0.0005 +/- 0.0078 |
+| gate-mlpres | 0.5293 +/- 0.0382 | 0.4733 | +0.0795 +/- 0.0199 |
+| gate-risk | 0.5211 +/- 0.0367 | 0.4814 | +0.0876 +/- 0.0192 |
+| gate-router | 0.5959 +/- 0.0328 | 0.4070 | +0.0128 +/- 0.0107 |
+| oracle-block | 0.5110 +/- 0.0433 | 0.4914 | +0.0977 +/- 0.0255 |
+| oracle-node | 0.4063 +/- 0.0273 | 0.5957 | +0.2024 +/- 0.0177 |
+
+best single expert = `gnn`; alpha* (global blend) = 0.83
+
+Paired comparisons (positive = first method better), mean diff +/- sd, paired t:
+- gate-cmi vs gnn: +0.0937 +/- 0.0175  (t=+16.96)
+- gate-cmi vs ens-alpha: +0.0862 +/- 0.0149  (t=+18.30)
+- gate-cmi vs gate-risk: +0.0061 +/- 0.0116  (t=+1.66)
+- gate-cmi vs gate-conf: +0.0933 +/- 0.0162  (t=+18.20)
+- gate-cmi vs gate-router: +0.0809 +/- 0.0191  (t=+13.36)
+- gate-cmi vs oracle-block: -0.0040 +/- 0.0212  (t=-0.59)
+- gate-risk vs ens-alpha: +0.0800 +/- 0.0174  (t=+14.56)
+- gate-cmi-true vs gate-cmi: -0.0115 +/- 0.0098  (t=-3.74)
+- oracle-node vs gnn: +0.2024 +/- 0.0177  (t=+36.11)
+
+- Spearman(CMI_hat, err_mlp-err_gnn): +0.354 +/- 0.039
+- Spearman(CMI_true, gap): +0.403 +/- 0.039
+- Spearman(CMI_hat, CMI_true): +0.886 +/- 0.008
+- Spearman(local risk gate, gap): +0.342 +/- 0.040
+- fraction of test nodes GNN better: +0.560 +/- 0.010
+
+| block | mean err_mlp-err_gnn | mean CMI_hat | CMI_true |
+|---|---|---|---|
+| 0 | -0.2074 | 0.0139 | 0.0000 |
+| 1 | +0.5029 | 0.4397 | 0.6646 |
+| 2 | -0.2080 | 0.0122 | 0.0000 |
+| 3 | +0.5166 | 0.4271 | 0.6646 |
+
+[A coords=1 seed 0] mlp=0.6900  gnn=0.3983  ens-0.5=0.4577  ens-alpha=0.3983  gate-cmi=0.3748  gate-cmi-true=0.3677  gate-conf=0.4074  gate-mlpres=0.3799  gate-risk=0.3827  gate-router=0.4135  oracle-block=0.3879  oracle-node=0.2717
+[A coords=1 seed 1] mlp=0.7318  gnn=0.4657  ens-0.5=0.5071  ens-alpha=0.4588  gate-cmi=0.4275  gate-cmi-true=0.4223  gate-conf=0.4693  gate-mlpres=0.4309  gate-risk=0.4311  gate-router=0.4880  oracle-block=0.4230  oracle-node=0.3115
+[A coords=1 seed 2] mlp=0.7553  gnn=0.4517  ens-0.5=0.4951  ens-alpha=0.4423  gate-cmi=0.4089  gate-cmi-true=0.4026  gate-conf=0.4548  gate-mlpres=0.4097  gate-risk=0.4198  gate-router=0.4487  oracle-block=0.3975  oracle-node=0.2900
+[A coords=1 seed 3] mlp=0.7002  gnn=0.4558  ens-0.5=0.4933  ens-alpha=0.4540  gate-cmi=0.3963  gate-cmi-true=0.4047  gate-conf=0.4661  gate-mlpres=0.4162  gate-risk=0.4084  gate-router=0.4458  oracle-block=0.3937  oracle-node=0.2991
+[A coords=1 seed 4] mlp=0.7133  gnn=0.4655  ens-0.5=0.4917  ens-alpha=0.4524  gate-cmi=0.4179  gate-cmi-true=0.4090  gate-conf=0.4664  gate-mlpres=0.4314  gate-risk=0.4287  gate-router=0.4816  oracle-block=0.3980  oracle-node=0.2901
+[A coords=1 seed 5] mlp=0.7872  gnn=0.4519  ens-0.5=0.5160  ens-alpha=0.4490  gate-cmi=0.4196  gate-cmi-true=0.4133  gate-conf=0.4613  gate-mlpres=0.4543  gate-risk=0.4352  gate-router=0.4876  oracle-block=0.4338  oracle-node=0.3081
+[A coords=1 seed 6] mlp=0.7344  gnn=0.4673  ens-0.5=0.5087  ens-alpha=0.4608  gate-cmi=0.4299  gate-cmi-true=0.4251  gate-conf=0.4780  gate-mlpres=0.4414  gate-risk=0.4379  gate-router=0.4760  oracle-block=0.4339  oracle-node=0.3009
+[A coords=1 seed 7] mlp=0.7397  gnn=0.4529  ens-0.5=0.5063  ens-alpha=0.4504  gate-cmi=0.4233  gate-cmi-true=0.4211  gate-conf=0.4626  gate-mlpres=0.4282  gate-risk=0.4290  gate-router=0.4728  oracle-block=0.4243  oracle-node=0.3126
+[A coords=1 seed 8] mlp=0.7486  gnn=0.4777  ens-0.5=0.5138  ens-alpha=0.4682  gate-cmi=0.4441  gate-cmi-true=0.4342  gate-conf=0.4922  gate-mlpres=0.4575  gate-risk=0.4546  gate-router=0.4882  oracle-block=0.4414  oracle-node=0.3012
+[A coords=1 seed 9] mlp=0.7236  gnn=0.4781  ens-0.5=0.5014  ens-alpha=0.4726  gate-cmi=0.4339  gate-cmi-true=0.4175  gate-conf=0.4884  gate-mlpres=0.4403  gate-risk=0.4415  gate-router=0.4624  oracle-block=0.4458  oracle-node=0.2996
+### Scenario A -- coords given to experts  (n_seeds=10)
+
+| method | test MSE (mean +/- sd) | test R2 | paired d vs best single |
+|---|---|---|---|
+| mlp | 0.7324 +/- 0.0281 | 0.2711 | -0.2759 +/- 0.0290 |
+| gnn | 0.4565 +/- 0.0227 | 0.5458 | +0.0000 +/- 0.0000 |
+| ens-0.5 | 0.4991 +/- 0.0168 | 0.5033 | -0.0426 +/- 0.0132 |
+| ens-alpha | 0.4507 +/- 0.0205 | 0.5515 | +0.0058 +/- 0.0041 |
+| gate-cmi | 0.4176 +/- 0.0201 | 0.5844 | +0.0388 +/- 0.0102 |
+| gate-cmi-true | 0.4117 +/- 0.0183 | 0.5902 | +0.0447 +/- 0.0098 |
+| gate-conf | 0.4646 +/- 0.0234 | 0.5376 | -0.0082 +/- 0.0042 |
+| gate-mlpres | 0.4290 +/- 0.0228 | 0.5731 | +0.0275 +/- 0.0133 |
+| gate-risk | 0.4269 +/- 0.0198 | 0.5752 | +0.0296 +/- 0.0099 |
+| gate-router | 0.4665 +/- 0.0243 | 0.5358 | -0.0100 +/- 0.0157 |
+| oracle-block | 0.4179 +/- 0.0216 | 0.5841 | +0.0385 +/- 0.0184 |
+| oracle-node | 0.2985 +/- 0.0122 | 0.7029 | +0.1580 +/- 0.0172 |
+
+best single expert = `gnn`; alpha* (global blend) = 0.89
+
+Paired comparisons (positive = first method better), mean diff +/- sd, paired t:
+- gate-cmi vs gnn: +0.0388 +/- 0.0102  (t=+12.00)
+- gate-cmi vs ens-alpha: +0.0331 +/- 0.0099  (t=+10.61)
+- gate-cmi vs gate-risk: +0.0093 +/- 0.0034  (t=+8.52)
+- gate-cmi vs gate-conf: +0.0470 +/- 0.0100  (t=+14.82)
+- gate-cmi vs gate-router: +0.0488 +/- 0.0123  (t=+12.60)
+- gate-cmi vs oracle-block: +0.0003 +/- 0.0110  (t=+0.09)
+- gate-risk vs ens-alpha: +0.0238 +/- 0.0096  (t=+7.85)
+- gate-cmi-true vs gate-cmi: +0.0059 +/- 0.0063  (t=+2.95)
+- oracle-node vs gnn: +0.1580 +/- 0.0172  (t=+29.02)
+
+- Spearman(CMI_hat, err_mlp-err_gnn): +0.305 +/- 0.020
+- Spearman(CMI_true, gap): +0.358 +/- 0.029
+- Spearman(CMI_hat, CMI_true): +0.886 +/- 0.008
+- Spearman(local risk gate, gap): +0.296 +/- 0.019
+- fraction of test nodes GNN better: +0.578 +/- 0.019
+
+| block | mean err_mlp-err_gnn | mean CMI_hat | CMI_true |
+|---|---|---|---|
+| 0 | -0.0929 | 0.0139 | 0.0000 |
+| 1 | +0.6365 | 0.4397 | 0.6646 |
+| 2 | -0.0856 | 0.0122 | 0.0000 |
+| 3 | +0.6531 | 0.4271 | 0.6646 |
+
+[B coords=0 seed 0] mlp=0.9404  gnn=0.9709  ens-0.5=0.9400  ens-alpha=0.9373  gate-cmi=0.9386  gate-cmi-true=0.9476  gate-conf=0.9637  gate-mlpres=0.9552  gate-risk=0.9497  gate-router=0.9502  oracle-block=0.9340  oracle-node=0.8180
+[B coords=0 seed 1] mlp=1.0144  gnn=1.0020  ens-0.5=0.9913  ens-alpha=0.9980  gate-cmi=0.9705  gate-cmi-true=0.9753  gate-conf=0.9920  gate-mlpres=1.0091  gate-risk=0.9746  gate-router=0.9926  oracle-block=0.9653  oracle-node=0.8411
+[B coords=0 seed 2] mlp=0.9813  gnn=0.9335  ens-0.5=0.9414  ens-alpha=0.9332  gate-cmi=0.9203  gate-cmi-true=0.9260  gate-conf=0.9352  gate-mlpres=0.9434  gate-risk=0.9312  gate-router=0.9330  oracle-block=0.9240  oracle-node=0.8025
+[B coords=0 seed 3] mlp=0.9812  gnn=0.9556  ens-0.5=0.9612  ens-alpha=0.9559  gate-cmi=0.9590  gate-cmi-true=0.9539  gate-conf=0.9651  gate-mlpres=0.9564  gate-risk=0.9627  gate-router=0.9568  oracle-block=0.9620  oracle-node=0.8643
+[B coords=0 seed 4] mlp=0.9529  gnn=0.9666  ens-0.5=0.9370  ens-alpha=0.9434  gate-cmi=0.9172  gate-cmi-true=0.9376  gate-conf=0.9561  gate-mlpres=0.9649  gate-risk=0.9293  gate-router=0.9488  oracle-block=0.9356  oracle-node=0.7763
+[B coords=0 seed 5] mlp=0.9857  gnn=0.9695  ens-0.5=0.9726  ens-alpha=0.9729  gate-cmi=0.9573  gate-cmi-true=0.9816  gate-conf=0.9794  gate-mlpres=0.9920  gate-risk=0.9566  gate-router=0.9654  oracle-block=0.9682  oracle-node=0.8906
+[B coords=0 seed 6] mlp=0.9649  gnn=1.0065  ens-0.5=0.9579  ens-alpha=0.9564  gate-cmi=0.9513  gate-cmi-true=0.9581  gate-conf=0.9661  gate-mlpres=0.9627  gate-risk=0.9882  gate-router=0.9726  oracle-block=0.9457  oracle-node=0.7965
+[B coords=0 seed 7] mlp=0.9557  gnn=0.9656  ens-0.5=0.9456  ens-alpha=0.9493  gate-cmi=0.9370  gate-cmi-true=0.9429  gate-conf=0.9581  gate-mlpres=0.9628  gate-risk=0.9632  gate-router=0.9501  oracle-block=0.9465  oracle-node=0.8217
+[B coords=0 seed 8] mlp=0.9857  gnn=0.9507  ens-0.5=0.9592  ens-alpha=0.9507  gate-cmi=0.9469  gate-cmi-true=0.9465  gate-conf=0.9647  gate-mlpres=0.9572  gate-risk=0.9439  gate-router=0.9515  oracle-block=0.9426  oracle-node=0.8514
+[B coords=0 seed 9] mlp=1.0190  gnn=1.0036  ens-0.5=1.0020  ens-alpha=1.0004  gate-cmi=0.9882  gate-cmi-true=0.9931  gate-conf=1.0009  gate-mlpres=1.0100  gate-risk=0.9913  gate-router=0.9953  oracle-block=0.9862  oracle-node=0.8908
+### Scenario B -- no coordinates  (n_seeds=10)
+
+| method | test MSE (mean +/- sd) | test R2 | paired d vs best single |
+|---|---|---|---|
+| mlp | 0.9781 +/- 0.0255 | 0.0198 | -0.0057 +/- 0.0288 |
+| gnn | 0.9724 +/- 0.0244 | 0.0252 | +0.0000 +/- 0.0000 |
+| ens-0.5 | 0.9608 +/- 0.0220 | 0.0370 | +0.0116 +/- 0.0198 |
+| ens-alpha | 0.9598 +/- 0.0235 | 0.0381 | +0.0127 +/- 0.0178 |
+| gate-cmi | 0.9486 +/- 0.0218 | 0.0492 | +0.0238 +/- 0.0190 |
+| gate-cmi-true | 0.9563 +/- 0.0210 | 0.0415 | +0.0162 +/- 0.0172 |
+| gate-conf | 0.9681 +/- 0.0187 | 0.0296 | +0.0043 +/- 0.0155 |
+| gate-mlpres | 0.9714 +/- 0.0236 | 0.0264 | +0.0011 +/- 0.0180 |
+| gate-risk | 0.9591 +/- 0.0215 | 0.0387 | +0.0134 +/- 0.0132 |
+| gate-router | 0.9616 +/- 0.0200 | 0.0361 | +0.0108 +/- 0.0113 |
+| oracle-block | 0.9510 +/- 0.0189 | 0.0468 | +0.0214 +/- 0.0201 |
+| oracle-node | 0.8353 +/- 0.0392 | 0.1630 | +0.1371 +/- 0.0429 |
+
+best single expert = `gnn`; alpha* (global blend) = 0.72
+
+Paired comparisons (positive = first method better), mean diff +/- sd, paired t:
+- gate-cmi vs gnn: +0.0238 +/- 0.0190  (t=+3.96)
+- gate-cmi vs ens-alpha: +0.0111 +/- 0.0104  (t=+3.39)
+- gate-cmi vs gate-risk: +0.0104 +/- 0.0125  (t=+2.65)
+- gate-cmi vs gate-conf: +0.0195 +/- 0.0088  (t=+7.02)
+- gate-cmi vs gate-router: +0.0130 +/- 0.0098  (t=+4.20)
+- gate-cmi vs oracle-block: +0.0024 +/- 0.0083  (t=+0.92)
+- gate-risk vs ens-alpha: +0.0007 +/- 0.0168  (t=+0.13)
+- gate-cmi-true vs gate-cmi: -0.0076 +/- 0.0088  (t=-2.76)
+- oracle-node vs gnn: +0.1371 +/- 0.0429  (t=+10.12)
+
+- Spearman(CMI_hat, err_mlp-err_gnn): +0.153 +/- 0.057
+- Spearman(CMI_true, gap): +0.063 +/- 0.027
+- Spearman(CMI_hat, CMI_true): +0.177 +/- 0.112
+- Spearman(local risk gate, gap): +0.087 +/- 0.084
+- fraction of test nodes GNN better: +0.516 +/- 0.024
+
+| block | mean err_mlp-err_gnn | mean CMI_hat | CMI_true |
+|---|---|---|---|
+| 0 | -0.0619 | 0.0078 | 0.0000 |
+| 1 | +0.1316 | 0.2826 | 0.5893 |
+| 2 | -0.0403 | 0.0020 | 1.1513 |
+| 3 | -0.0083 | 0.0034 | 0.0000 |
+
+[B coords=1 seed 0] mlp=0.9531  gnn=0.9223  ens-0.5=0.9165  ens-alpha=0.9140  gate-cmi=0.8978  gate-cmi-true=0.9008  gate-conf=0.9175  gate-mlpres=0.9256  gate-risk=0.9265  gate-router=0.9210  oracle-block=0.9104  oracle-node=0.7735
+[B coords=1 seed 1] mlp=1.0158  gnn=0.9811  ens-0.5=0.9658  ens-alpha=0.9641  gate-cmi=0.9413  gate-cmi-true=0.9426  gate-conf=0.9813  gate-mlpres=0.9790  gate-risk=0.9747  gate-router=0.9923  oracle-block=0.9414  oracle-node=0.7932
+[B coords=1 seed 2] mlp=0.9655  gnn=0.9221  ens-0.5=0.9204  ens-alpha=0.9158  gate-cmi=0.8931  gate-cmi-true=0.8966  gate-conf=0.9192  gate-mlpres=0.9306  gate-risk=0.9058  gate-router=0.9173  oracle-block=0.8915  oracle-node=0.7607
+[B coords=1 seed 3] mlp=0.9847  gnn=0.9671  ens-0.5=0.9681  ens-alpha=0.9661  gate-cmi=0.9594  gate-cmi-true=0.9648  gate-conf=0.9761  gate-mlpres=0.9732  gate-risk=0.9544  gate-router=0.9712  oracle-block=0.9526  oracle-node=0.8678
+[B coords=1 seed 4] mlp=0.9816  gnn=0.9463  ens-0.5=0.9344  ens-alpha=0.9338  gate-cmi=0.9160  gate-cmi-true=0.9172  gate-conf=0.9447  gate-mlpres=0.9443  gate-risk=0.9213  gate-router=0.9585  oracle-block=0.9141  oracle-node=0.7540
+[B coords=1 seed 5] mlp=0.9830  gnn=0.9545  ens-0.5=0.9218  ens-alpha=0.9211  gate-cmi=0.9101  gate-cmi-true=0.9297  gate-conf=0.9196  gate-mlpres=0.9420  gate-risk=0.9136  gate-router=0.9347  oracle-block=0.8903  oracle-node=0.7274
+[B coords=1 seed 6] mlp=0.9789  gnn=0.9643  ens-0.5=0.9270  ens-alpha=0.9324  gate-cmi=0.9193  gate-cmi-true=0.9393  gate-conf=0.9456  gate-mlpres=0.9566  gate-risk=0.9275  gate-router=0.9656  oracle-block=0.9643  oracle-node=0.7275
+[B coords=1 seed 7] mlp=0.9583  gnn=0.9474  ens-0.5=0.9144  ens-alpha=0.9174  gate-cmi=0.8988  gate-cmi-true=0.9117  gate-conf=0.9282  gate-mlpres=0.9323  gate-risk=0.9080  gate-router=0.9374  oracle-block=0.9129  oracle-node=0.7239
+[B coords=1 seed 8] mlp=0.9747  gnn=0.9615  ens-0.5=0.9532  ens-alpha=0.9581  gate-cmi=0.9422  gate-cmi-true=0.9444  gate-conf=0.9625  gate-mlpres=0.9697  gate-risk=0.9550  gate-router=0.9511  oracle-block=0.9565  oracle-node=0.8214
+[B coords=1 seed 9] mlp=1.0063  gnn=0.9722  ens-0.5=0.9746  ens-alpha=0.9722  gate-cmi=0.9608  gate-cmi-true=0.9637  gate-conf=0.9739  gate-mlpres=0.9809  gate-risk=0.9800  gate-router=0.9675  oracle-block=0.9746  oracle-node=0.8484
+### Scenario B -- coords given to experts  (n_seeds=10)
+
+| method | test MSE (mean +/- sd) | test R2 | paired d vs best single |
+|---|---|---|---|
+| mlp | 0.9802 +/- 0.0196 | 0.0176 | -0.0263 +/- 0.0113 |
+| gnn | 0.9539 +/- 0.0198 | 0.0439 | +0.0000 +/- 0.0000 |
+| ens-0.5 | 0.9396 +/- 0.0235 | 0.0583 | +0.0142 +/- 0.0150 |
+| ens-alpha | 0.9395 +/- 0.0232 | 0.0584 | +0.0144 +/- 0.0131 |
+| gate-cmi | 0.9239 +/- 0.0254 | 0.0740 | +0.0300 +/- 0.0144 |
+| gate-cmi-true | 0.9311 +/- 0.0242 | 0.0668 | +0.0228 +/- 0.0112 |
+| gate-conf | 0.9468 +/- 0.0253 | 0.0510 | +0.0070 +/- 0.0132 |
+| gate-mlpres | 0.9534 +/- 0.0212 | 0.0444 | +0.0004 +/- 0.0089 |
+| gate-risk | 0.9367 +/- 0.0273 | 0.0612 | +0.0172 +/- 0.0178 |
+| gate-router | 0.9517 +/- 0.0239 | 0.0461 | +0.0022 +/- 0.0100 |
+| oracle-block | 0.9309 +/- 0.0307 | 0.0670 | +0.0230 +/- 0.0209 |
+| oracle-node | 0.7798 +/- 0.0517 | 0.2186 | +0.1741 +/- 0.0469 |
+
+best single expert = `gnn`; alpha* (global blend) = 0.75
+
+Paired comparisons (positive = first method better), mean diff +/- sd, paired t:
+- gate-cmi vs gnn: +0.0300 +/- 0.0144  (t=+6.59)
+- gate-cmi vs ens-alpha: +0.0156 +/- 0.0052  (t=+9.55)
+- gate-cmi vs gate-risk: +0.0128 +/- 0.0116  (t=+3.49)
+- gate-cmi vs gate-conf: +0.0230 +/- 0.0090  (t=+8.10)
+- gate-cmi vs gate-router: +0.0278 +/- 0.0160  (t=+5.48)
+- gate-cmi vs oracle-block: +0.0070 +/- 0.0174  (t=+1.27)
+- gate-risk vs ens-alpha: +0.0028 +/- 0.0096  (t=+0.93)
+- gate-cmi-true vs gate-cmi: -0.0072 +/- 0.0074  (t=-3.08)
+- oracle-node vs gnn: +0.1741 +/- 0.0469  (t=+11.74)
+
+- Spearman(CMI_hat, err_mlp-err_gnn): +0.167 +/- 0.031
+- Spearman(CMI_true, gap): +0.059 +/- 0.043
+- Spearman(CMI_hat, CMI_true): +0.177 +/- 0.112
+- Spearman(local risk gate, gap): +0.105 +/- 0.040
+- fraction of test nodes GNN better: +0.522 +/- 0.010
+
+| block | mean err_mlp-err_gnn | mean CMI_hat | CMI_true |
+|---|---|---|---|
+| 0 | -0.0517 | 0.0078 | 0.0000 |
+| 1 | +0.2160 | 0.2826 | 0.5893 |
+| 2 | -0.0369 | 0.0020 | 1.1513 |
+| 3 | -0.0256 | 0.0034 | 0.0000 |
+
+[C coords=0 seed 0] mlp=1.0040  gnn=0.9668  ens-0.5=0.9805  ens-alpha=0.9668  gate-cmi=0.9732  gate-cmi-true=0.9626  gate-conf=0.9824  gate-mlpres=0.9701  gate-risk=0.9711  gate-router=0.9807  oracle-block=0.9658  oracle-node=0.8963
+[C coords=0 seed 1] mlp=1.0094  gnn=0.9229  ens-0.5=0.8898  ens-alpha=0.8837  gate-cmi=0.8902  gate-cmi-true=0.8653  gate-conf=0.8911  gate-mlpres=0.8875  gate-risk=0.8770  gate-router=0.9036  oracle-block=0.9086  oracle-node=0.6163
+[C coords=0 seed 2] mlp=1.0284  gnn=0.9684  ens-0.5=0.9916  ens-alpha=0.9684  gate-cmi=0.9820  gate-cmi-true=0.9623  gate-conf=0.9792  gate-mlpres=0.9716  gate-risk=0.9738  gate-router=0.9915  oracle-block=0.9630  oracle-node=0.8903
+[C coords=0 seed 3] mlp=1.0078  gnn=0.9998  ens-0.5=0.9881  ens-alpha=0.9958  gate-cmi=0.9872  gate-cmi-true=0.9774  gate-conf=1.0101  gate-mlpres=0.9909  gate-risk=1.0119  gate-router=0.9890  oracle-block=0.9998  oracle-node=0.8458
+[C coords=0 seed 4] mlp=0.9734  gnn=0.9154  ens-0.5=0.8570  ens-alpha=0.8632  gate-cmi=0.8575  gate-cmi-true=0.8049  gate-conf=0.8742  gate-mlpres=0.8711  gate-risk=0.8990  gate-router=0.8802  oracle-block=0.7813  oracle-node=0.5727
+[C coords=0 seed 5] mlp=0.9696  gnn=0.9331  ens-0.5=0.8563  ens-alpha=0.8642  gate-cmi=0.8731  gate-cmi-true=0.8256  gate-conf=0.8845  gate-mlpres=0.8605  gate-risk=0.8499  gate-router=0.8908  oracle-block=0.8185  oracle-node=0.5774
+[C coords=0 seed 6] mlp=1.0433  gnn=1.0194  ens-0.5=0.9359  ens-alpha=0.9464  gate-cmi=0.9429  gate-cmi-true=0.9192  gate-conf=0.9657  gate-mlpres=0.9632  gate-risk=0.9441  gate-router=0.9701  oracle-block=0.9558  oracle-node=0.6529
+[C coords=0 seed 7] mlp=1.0178  gnn=0.9784  ens-0.5=0.9927  ens-alpha=0.9784  gate-cmi=0.9842  gate-cmi-true=0.9746  gate-conf=0.9828  gate-mlpres=0.9820  gate-risk=0.9784  gate-router=0.9876  oracle-block=0.9779  oracle-node=0.9035
+[C coords=0 seed 8] mlp=1.0651  gnn=0.8442  ens-0.5=0.8362  ens-alpha=0.8146  gate-cmi=0.8372  gate-cmi-true=0.7471  gate-conf=0.8191  gate-mlpres=0.8189  gate-risk=0.8062  gate-router=0.8862  oracle-block=0.7591  oracle-node=0.5323
+[C coords=0 seed 9] mlp=1.0272  gnn=1.0228  ens-0.5=1.0193  ens-alpha=1.0199  gate-cmi=1.0186  gate-cmi-true=1.0144  gate-conf=1.0284  gate-mlpres=1.0170  gate-risk=1.0155  gate-router=1.0080  oracle-block=1.0290  oracle-node=0.9248
+### Scenario C -- no coordinates  (n_seeds=10)
+
+| method | test MSE (mean +/- sd) | test R2 | paired d vs best single |
+|---|---|---|---|
+| mlp | 1.0146 +/- 0.0291 | -0.0131 | -0.0575 +/- 0.0625 |
+| gnn | 0.9571 +/- 0.0547 | 0.0451 | +0.0000 +/- 0.0000 |
+| ens-0.5 | 0.9347 +/- 0.0688 | 0.0676 | +0.0224 +/- 0.0387 |
+| ens-alpha | 0.9301 +/- 0.0684 | 0.0722 | +0.0270 +/- 0.0297 |
+| gate-cmi | 0.9346 +/- 0.0643 | 0.0677 | +0.0225 +/- 0.0321 |
+| gate-cmi-true | 0.9054 +/- 0.0892 | 0.0974 | +0.0518 +/- 0.0476 |
+| gate-conf | 0.9418 +/- 0.0691 | 0.0606 | +0.0154 +/- 0.0273 |
+| gate-mlpres | 0.9333 +/- 0.0673 | 0.0691 | +0.0238 +/- 0.0274 |
+| gate-risk | 0.9327 +/- 0.0712 | 0.0697 | +0.0244 +/- 0.0344 |
+| gate-router | 0.9488 +/- 0.0516 | 0.0533 | +0.0083 +/- 0.0299 |
+| oracle-block | 0.9159 +/- 0.0956 | 0.0871 | +0.0412 +/- 0.0534 |
+| oracle-node | 0.7412 +/- 0.1631 | 0.2620 | +0.2159 +/- 0.1306 |
+
+best single expert = `gnn`; alpha* (global blend) = 0.81
+
+Paired comparisons (positive = first method better), mean diff +/- sd, paired t:
+- gate-cmi vs gnn: +0.0225 +/- 0.0321  (t=+2.22)
+- gate-cmi vs ens-alpha: -0.0045 +/- 0.0095  (t=-1.49)
+- gate-cmi vs gate-risk: -0.0019 +/- 0.0213  (t=-0.29)
+- gate-cmi vs gate-conf: +0.0071 +/- 0.0127  (t=+1.77)
+- gate-cmi vs gate-router: +0.0142 +/- 0.0164  (t=+2.74)
+- gate-cmi vs oracle-block: -0.0187 +/- 0.0374  (t=-1.58)
+- gate-risk vs ens-alpha: -0.0026 +/- 0.0144  (t=-0.56)
+- gate-cmi-true vs gate-cmi: +0.0293 +/- 0.0268  (t=+3.45)
+- oracle-node vs gnn: +0.2159 +/- 0.1306  (t=+5.23)
+
+- Spearman(CMI_hat, err_mlp-err_gnn): +0.024 +/- 0.028
+- Spearman(CMI_true, gap): +0.179 +/- 0.068
+- Spearman(CMI_hat, CMI_true): +0.157 +/- 0.120
+- Spearman(local risk gate, gap): +0.057 +/- 0.054
+- fraction of test nodes GNN better: +0.534 +/- 0.023
+
+| block | mean err_mlp-err_gnn | mean CMI_hat | CMI_true |
+|---|---|---|---|
+| 0 | -0.1068 | 0.0036 | 0.0000 |
+| 1 | +0.2213 | 0.0081 | 0.6646 |
+| 2 | -0.1092 | 0.0035 | 0.0000 |
+| 3 | +0.2246 | 0.0073 | 0.6646 |
+
+{'spearman_copula_vs_ksg': 0.9456170331265812, 'n_anchor': 60, 'window': 160}
+total 250.2s
