@@ -1,0 +1,24 @@
+anticorr seed=0 whitened rmse_beta=0.6047
+anticorr seed=1 whitened rmse_beta=0.6068
+anticorr seed=2 whitened rmse_beta=0.5392
+anticorr seed=3 whitened rmse_beta=0.4772
+anticorr seed=4 whitened rmse_beta=0.5317
+anticorr seed=5 whitened rmse_beta=0.6417
+homog seed=0 whitened rmse_beta=0.5619
+homog seed=1 whitened rmse_beta=0.6565
+homog seed=2 whitened rmse_beta=0.6735
+homog seed=3 whitened rmse_beta=0.4237
+homog seed=4 whitened rmse_beta=0.4501
+homog seed=5 whitened rmse_beta=0.6115
+
+regime      arm                               RMSE(beta)
+anticorr    teacher_unweighted            0.5353+-0.0230 
+anticorr    teacher_ivw                   0.5549+-0.0243 
+anticorr    teacher_whitened              0.5669+-0.0249 
+  paired whitened - teacher_unweighted    +0.0315 +- 0.0144  p=0.080
+  paired whitened - teacher_ivw           +0.0120 +- 0.0159  p=0.485
+homog       teacher_unweighted            0.5383+-0.0375 
+homog       teacher_ivw                   0.5436+-0.0483 
+homog       teacher_whitened              0.5629+-0.0430 
+  paired whitened - teacher_unweighted    +0.0245 +- 0.0195  p=0.263
+  paired whitened - teacher_ivw           +0.0193 +- 0.0448  p=0.685

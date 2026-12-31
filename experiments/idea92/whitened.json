@@ -1,0 +1,86 @@
+[
+ {
+  "regime": "anticorr",
+  "seed": 0,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.3388502702099536,
+  "rmse_beta": 0.6047095561755733
+ },
+ {
+  "regime": "anticorr",
+  "seed": 1,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.4962476027424125,
+  "rmse_beta": 0.6067942490309917
+ },
+ {
+  "regime": "anticorr",
+  "seed": 2,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.2334286290709024,
+  "rmse_beta": 0.5392023977772796
+ },
+ {
+  "regime": "anticorr",
+  "seed": 3,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.1997926386920656,
+  "rmse_beta": 0.4771732382295922
+ },
+ {
+  "regime": "anticorr",
+  "seed": 4,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.2928096623543195,
+  "rmse_beta": 0.5317130015251998
+ },
+ {
+  "regime": "anticorr",
+  "seed": 5,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.5861400288828957,
+  "rmse_beta": 0.641691085940527
+ },
+ {
+  "regime": "homog",
+  "seed": 0,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.2678534638130343,
+  "rmse_beta": 0.5619131029278588
+ },
+ {
+  "regime": "homog",
+  "seed": 1,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.3892299959589742,
+  "rmse_beta": 0.6564891132413164
+ },
+ {
+  "regime": "homog",
+  "seed": 2,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.4295213518300192,
+  "rmse_beta": 0.6734707732057129
+ },
+ {
+  "regime": "homog",
+  "seed": 3,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.1236306779146739,
+  "rmse_beta": 0.4236660242845216
+ },
+ {
+  "regime": "homog",
+  "seed": 4,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.0761132821780226,
+  "rmse_beta": 0.45011317360536474
+ },
+ {
+  "regime": "homog",
+  "seed": 5,
+  "arm": "teacher_whitened",
+  "rmse_y": 1.3653136615324089,
+  "rmse_beta": 0.6114764963343118
+ }
+]
