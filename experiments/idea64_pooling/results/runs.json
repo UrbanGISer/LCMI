@@ -1,0 +1,2327 @@
+{
+  "elapsed_sec": 32.154340744018555,
+  "args": {
+    "seeds": 8,
+    "quick": false
+  },
+  "summaries": [
+    {
+      "n_seeds": 8,
+      "aligned": true,
+      "labels_per_comm": 6,
+      "n_train": 48,
+      "neighbor_purity": {
+        "mean": 0.8009003161678496,
+        "sd": 0.008117462063786348
+      },
+      "mse_oracle_pool": {
+        "mean": 0.32447806103924315,
+        "sd": 0.05548126377793207
+      },
+      "mse_local_head_pool": {
+        "mean": 0.32447806103924315,
+        "sd": 0.05548126377793207
+      },
+      "mse_grouped_clusterwise": {
+        "mean": 0.32447806103924315,
+        "sd": 0.05548126377793207
+      },
+      "mse_mixture_comm_refit": {
+        "mean": 1.0513977007313695,
+        "sd": 0.9819334001844979
+      },
+      "mse_clusterwise_comm_refit": {
+        "mean": 1.19043342974303,
+        "sd": 0.9916405765451977
+      },
+      "mse_mixture_comm": {
+        "mean": 2.2862327003849687,
+        "sd": 1.4323174611086509
+      },
+      "mse_clusterwise_comm": {
+        "mean": 2.0828730501474864,
+        "sd": 0.9643895730612001
+      },
+      "mse_node_head_pool": {
+        "mean": 3.5220992840852396,
+        "sd": 0.8712722241847459
+      },
+      "mse_mixture_node": {
+        "mean": 4.909052244191242,
+        "sd": 1.790295051286808
+      },
+      "mse_clusterwise_node": {
+        "mean": 4.287432784740254,
+        "sd": 1.0404345787675484
+      },
+      "mse_community_ridge": {
+        "mean": 0.693900090743196,
+        "sd": 0.16549625159776626
+      },
+      "mse_direct_local_head": {
+        "mean": 2.701446561549747,
+        "sd": 0.3581900008893718
+      },
+      "mse_unsigned_head_pool": {
+        "mean": 3.6735979318002734,
+        "sd": 0.6875779895903178
+      },
+      "mse_mixture_mean": {
+        "mean": 3.7592774295732285,
+        "sd": 0.49581873135411153
+      },
+      "mse_global_ridge": {
+        "mean": 3.9549702677275724,
+        "sd": 0.3314142529600694
+      },
+      "paired": {
+        "local_head_pool_minus_community_ridge": {
+          "mean_diff": -0.3694220297039529,
+          "t": -7.757766471653679
+        },
+        "local_head_pool_minus_direct_local_head": {
+          "mean_diff": -2.376968500510504,
+          "t": -19.87649064186091
+        },
+        "local_head_pool_minus_grouped_clusterwise": {
+          "mean_diff": 0.0,
+          "t": NaN
+        },
+        "local_head_pool_minus_mixture_comm_refit": {
+          "mean_diff": -0.7269196396921264,
+          "t": -2.0952051753204226
+        },
+        "local_head_pool_minus_clusterwise_comm_refit": {
+          "mean_diff": -0.8659553687037868,
+          "t": -2.451727144964689
+        },
+        "grouped_clusterwise_minus_community_ridge": {
+          "mean_diff": -0.3694220297039529,
+          "t": -7.757766471653679
+        },
+        "grouped_clusterwise_minus_oracle_pool": {
+          "mean_diff": 0.0,
+          "t": NaN
+        },
+        "local_head_pool_minus_mixture_comm": {
+          "mean_diff": -1.9617546393457255,
+          "t": -3.8994642417826726
+        },
+        "local_head_pool_minus_clusterwise_comm": {
+          "mean_diff": -1.7583949891082429,
+          "t": -5.278119650549894
+        },
+        "local_head_pool_minus_node_head_pool": {
+          "mean_diff": -3.1976212230459966,
+          "t": -10.979658589179563
+        },
+        "local_head_pool_minus_oracle_pool": {
+          "mean_diff": 0.0,
+          "t": NaN
+        },
+        "local_head_pool_minus_global_ridge": {
+          "mean_diff": -3.6304922066883294,
+          "t": -34.65719778396136
+        },
+        "mixture_comm_refit_minus_community_ridge": {
+          "mean_diff": 0.3574976099881734,
+          "t": 0.9932699754890842
+        },
+        "mixture_node_minus_global_ridge": {
+          "mean_diff": 0.95408197646367,
+          "t": 1.5831410383549032
+        },
+        "node_head_pool_minus_direct_local_head": {
+          "mean_diff": 0.8206527225354927,
+          "t": 3.6164943444933852
+        },
+        "unsigned_head_pool_minus_local_head_pool": {
+          "mean_diff": 3.3491198707610303,
+          "t": 13.186140403954667
+        },
+        "mixture_mean_minus_global_ridge": {
+          "mean_diff": -0.19569283815434374,
+          "t": -1.3983490140019248
+        }
+      },
+      "assign_head_pool": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "assign_grouped": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "assign_clusterwise": {
+        "mean": 0.859375,
+        "sd": 0.1695253352325672
+      },
+      "assign_mixture": {
+        "mean": 0.875,
+        "sd": 0.1494035761667992
+      }
+    },
+    {
+      "n_seeds": 8,
+      "aligned": true,
+      "labels_per_comm": 3,
+      "n_train": 24,
+      "neighbor_purity": {
+        "mean": 0.8041555613473745,
+        "sd": 0.008920157966736291
+      },
+      "mse_oracle_pool": {
+        "mean": 0.9746501357280619,
+        "sd": 0.9879844686993351
+      },
+      "mse_local_head_pool": {
+        "mean": 2.283225628429303,
+        "sd": 1.2251209712309457
+      },
+      "mse_grouped_clusterwise": {
+        "mean": 4.618139902954367,
+        "sd": 3.6628760272932475
+      },
+      "mse_mixture_comm_refit": {
+        "mean": 4.8783042151911715,
+        "sd": 3.6269202977485913
+      },
+      "mse_clusterwise_comm_refit": {
+        "mean": 3.1700481931385913,
+        "sd": 1.0718730579019526
+      },
+      "mse_mixture_comm": {
+        "mean": 5.18391620504941,
+        "sd": 1.4728898066310159
+      },
+      "mse_clusterwise_comm": {
+        "mean": 4.221217142019357,
+        "sd": 1.287961450157789
+      },
+      "mse_node_head_pool": {
+        "mean": 6.341630432804513,
+        "sd": 2.2205771342199494
+      },
+      "mse_mixture_node": {
+        "mean": 6.34827645460558,
+        "sd": 0.9872046108456453
+      },
+      "mse_clusterwise_node": {
+        "mean": 6.493662189180581,
+        "sd": 1.6305728297023008
+      },
+      "mse_community_ridge": {
+        "mean": 1.6755025307957,
+        "sd": 0.6224233615170208
+      },
+      "mse_direct_local_head": {
+        "mean": 3.3632828661561973,
+        "sd": 0.20956547656828176
+      },
+      "mse_unsigned_head_pool": {
+        "mean": 5.671071150273835,
+        "sd": 2.1665505349755634
+      },
+      "mse_mixture_mean": {
+        "mean": 4.831538380008038,
+        "sd": 1.004620717171703
+      },
+      "mse_global_ridge": {
+        "mean": 4.443167443029537,
+        "sd": 0.4644426153456596
+      },
+      "paired": {
+        "local_head_pool_minus_community_ridge": {
+          "mean_diff": 0.6077230976336028,
+          "t": 1.6425681691134408
+        },
+        "local_head_pool_minus_direct_local_head": {
+          "mean_diff": -1.0800572377268942,
+          "t": -2.50568784984337
+        },
+        "local_head_pool_minus_grouped_clusterwise": {
+          "mean_diff": -2.334914274525064,
+          "t": -1.910277370979881
+        },
+        "local_head_pool_minus_mixture_comm_refit": {
+          "mean_diff": -2.5950785867618684,
+          "t": -2.010702241497859
+        },
+        "local_head_pool_minus_clusterwise_comm_refit": {
+          "mean_diff": -0.8868225647092887,
+          "t": -3.3133690038869714
+        },
+        "grouped_clusterwise_minus_community_ridge": {
+          "mean_diff": 2.942637372158667,
+          "t": 2.2780960961151333
+        },
+        "grouped_clusterwise_minus_oracle_pool": {
+          "mean_diff": 3.643489767226305,
+          "t": 2.813717760751492
+        },
+        "local_head_pool_minus_mixture_comm": {
+          "mean_diff": -2.900690576620107,
+          "t": -6.6330598487541526
+        },
+        "local_head_pool_minus_clusterwise_comm": {
+          "mean_diff": -1.9379915135900543,
+          "t": -5.728890714086111
+        },
+        "local_head_pool_minus_node_head_pool": {
+          "mean_diff": -4.058404804375211,
+          "t": -5.99228666659802
+        },
+        "local_head_pool_minus_oracle_pool": {
+          "mean_diff": 1.308575492701241,
+          "t": 3.4868869113699694
+        },
+        "local_head_pool_minus_global_ridge": {
+          "mean_diff": -2.159941814600235,
+          "t": -3.926989567628502
+        },
+        "mixture_comm_refit_minus_community_ridge": {
+          "mean_diff": 3.2028016843954714,
+          "t": 2.3376682997433402
+        },
+        "mixture_node_minus_global_ridge": {
+          "mean_diff": 1.9051090115760423,
+          "t": 6.396548782041065
+        },
+        "node_head_pool_minus_direct_local_head": {
+          "mean_diff": 2.9783475666483166,
+          "t": 3.6028244613547407
+        },
+        "unsigned_head_pool_minus_local_head_pool": {
+          "mean_diff": 3.3878455218445316,
+          "t": 4.790432537898887
+        },
+        "mixture_mean_minus_global_ridge": {
+          "mean_diff": 0.3883709369784997,
+          "t": 1.310820475360833
+        }
+      },
+      "assign_head_pool": {
+        "mean": 0.78125,
+        "sd": 0.16021748611541392
+      },
+      "assign_grouped": {
+        "mean": 0.78125,
+        "sd": 0.16021748611541392
+      },
+      "assign_clusterwise": {
+        "mean": 0.609375,
+        "sd": 0.10431537004953502
+      },
+      "assign_mixture": {
+        "mean": 0.640625,
+        "sd": 0.15580293184477811
+      }
+    },
+    {
+      "n_seeds": 8,
+      "aligned": true,
+      "labels_per_comm": 2,
+      "n_train": 16,
+      "neighbor_purity": {
+        "mean": 0.8023231326034572,
+        "sd": 0.00862912120851054
+      },
+      "mse_oracle_pool": {
+        "mean": 2.3117732340382116,
+        "sd": 1.151690301121959
+      },
+      "mse_local_head_pool": {
+        "mean": 3.4852370877477163,
+        "sd": 1.209343377174252
+      },
+      "mse_grouped_clusterwise": {
+        "mean": 6.830452442397267,
+        "sd": 3.8698852835897655
+      },
+      "mse_mixture_comm_refit": {
+        "mean": 6.053103617624313,
+        "sd": 2.0281448479856996
+      },
+      "mse_clusterwise_comm_refit": {
+        "mean": 5.294833830633941,
+        "sd": 2.4344212930310816
+      },
+      "mse_mixture_comm": {
+        "mean": 6.651307751753173,
+        "sd": 2.9741481782013004
+      },
+      "mse_clusterwise_comm": {
+        "mean": 5.042795866222484,
+        "sd": 1.7447760337019382
+      },
+      "mse_node_head_pool": {
+        "mean": 5.630723671129517,
+        "sd": 1.480487536432202
+      },
+      "mse_mixture_node": {
+        "mean": 7.398554544275092,
+        "sd": 2.7477751585575034
+      },
+      "mse_clusterwise_node": {
+        "mean": 6.350711838043754,
+        "sd": 1.773586653821246
+      },
+      "mse_community_ridge": {
+        "mean": 2.01507860706225,
+        "sd": 0.44601405367475766
+      },
+      "mse_direct_local_head": {
+        "mean": 3.8454239449964223,
+        "sd": 0.4344229096024445
+      },
+      "mse_unsigned_head_pool": {
+        "mean": 27.66919991869985,
+        "sd": 54.28373013713397
+      },
+      "mse_mixture_mean": {
+        "mean": 5.074018189986294,
+        "sd": 0.9241938276470263
+      },
+      "mse_global_ridge": {
+        "mean": 4.757192314423985,
+        "sd": 0.6343400616890155
+      },
+      "paired": {
+        "local_head_pool_minus_community_ridge": {
+          "mean_diff": 1.4701584806854664,
+          "t": 3.2791076336507716
+        },
+        "local_head_pool_minus_direct_local_head": {
+          "mean_diff": -0.36018685724870564,
+          "t": -0.8490290420448559
+        },
+        "local_head_pool_minus_grouped_clusterwise": {
+          "mean_diff": -3.3452153546495493,
+          "t": -2.196945082785821
+        },
+        "local_head_pool_minus_mixture_comm_refit": {
+          "mean_diff": -2.5678665298765964,
+          "t": -3.0005639935229524
+        },
+        "local_head_pool_minus_clusterwise_comm_refit": {
+          "mean_diff": -1.809596742886224,
+          "t": -2.097421169791494
+        },
+        "grouped_clusterwise_minus_community_ridge": {
+          "mean_diff": 4.8153738353350155,
+          "t": 3.3445890346941307
+        },
+        "grouped_clusterwise_minus_oracle_pool": {
+          "mean_diff": 4.518679208359055,
+          "t": 2.973135487421926
+        },
+        "local_head_pool_minus_mixture_comm": {
+          "mean_diff": -3.1660706640054554,
+          "t": -3.0005061930060912
+        },
+        "local_head_pool_minus_clusterwise_comm": {
+          "mean_diff": -1.5575587784747675,
+          "t": -3.359005621576109
+        },
+        "local_head_pool_minus_node_head_pool": {
+          "mean_diff": -2.1454865833818006,
+          "t": -3.5567442501843667
+        },
+        "local_head_pool_minus_oracle_pool": {
+          "mean_diff": 1.1734638537095052,
+          "t": 4.097707498876896
+        },
+        "local_head_pool_minus_global_ridge": {
+          "mean_diff": -1.2719552266762688,
+          "t": -2.356400458564839
+        },
+        "mixture_comm_refit_minus_community_ridge": {
+          "mean_diff": 4.0380250105620625,
+          "t": 4.89284974326441
+        },
+        "mixture_node_minus_global_ridge": {
+          "mean_diff": 2.6413622298511075,
+          "t": 2.536059862908181
+        },
+        "node_head_pool_minus_direct_local_head": {
+          "mean_diff": 1.785299726133095,
+          "t": 3.363486366045372
+        },
+        "unsigned_head_pool_minus_local_head_pool": {
+          "mean_diff": 24.183962830952133,
+          "t": 1.2589594728504623
+        },
+        "mixture_mean_minus_global_ridge": {
+          "mean_diff": 0.3168258755623081,
+          "t": 1.0509911008210073
+        }
+      },
+      "assign_head_pool": {
+        "mean": 0.71875,
+        "sd": 0.11080065755348979
+      },
+      "assign_grouped": {
+        "mean": 0.65625,
+        "sd": 0.1735912687073534
+      },
+      "assign_clusterwise": {
+        "mean": 0.65625,
+        "sd": 0.1735912687073534
+      },
+      "assign_mixture": {
+        "mean": 0.640625,
+        "sd": 0.10431537004953502
+      }
+    },
+    {
+      "n_seeds": 8,
+      "aligned": false,
+      "labels_per_comm": 6,
+      "n_train": 48,
+      "neighbor_purity": {
+        "mean": 0.2508631163783214,
+        "sd": 0.01224861806370692
+      },
+      "mse_oracle_pool": {
+        "mean": 0.37119724646607744,
+        "sd": 0.1523263029257134
+      },
+      "mse_local_head_pool": {
+        "mean": 8.765848974686637,
+        "sd": 6.321335882735699
+      },
+      "mse_grouped_clusterwise": {
+        "mean": 10.58763491535934,
+        "sd": 5.937952710609782
+      },
+      "mse_mixture_comm_refit": {
+        "mean": 6.670372110082014,
+        "sd": 1.5368326650981083
+      },
+      "mse_clusterwise_comm_refit": {
+        "mean": 6.116875751204588,
+        "sd": 1.2377572804372865
+      },
+      "mse_mixture_comm": {
+        "mean": 6.2130391039830215,
+        "sd": 0.7085658429058774
+      },
+      "mse_clusterwise_comm": {
+        "mean": 6.8962796478205854,
+        "sd": 0.762694456427988
+      },
+      "mse_node_head_pool": {
+        "mean": 6.636883575945227,
+        "sd": 1.75807447203123
+      },
+      "mse_mixture_node": {
+        "mean": 6.811176032562509,
+        "sd": 1.030149806390024
+      },
+      "mse_clusterwise_node": {
+        "mean": 7.151762480250781,
+        "sd": 1.1357819489997665
+      },
+      "mse_community_ridge": {
+        "mean": 5.379701985339693,
+        "sd": 0.7178198216018434
+      },
+      "mse_direct_local_head": {
+        "mean": 4.455918887938271,
+        "sd": 0.41779461980895316
+      },
+      "mse_unsigned_head_pool": {
+        "mean": 8.90085050801137,
+        "sd": 5.8219104714221945
+      },
+      "mse_mixture_mean": {
+        "mean": 3.5899102039920074,
+        "sd": 0.3743434065180648
+      },
+      "mse_global_ridge": {
+        "mean": 3.990222798850083,
+        "sd": 0.5536286726630186
+      },
+      "paired": {
+        "local_head_pool_minus_community_ridge": {
+          "mean_diff": 3.3861469893469422,
+          "t": 1.6182375474662503
+        },
+        "local_head_pool_minus_direct_local_head": {
+          "mean_diff": 4.309930086748365,
+          "t": 1.8496567927116156
+        },
+        "local_head_pool_minus_grouped_clusterwise": {
+          "mean_diff": -1.821785940672703,
+          "t": -1.946337666985717
+        },
+        "local_head_pool_minus_mixture_comm_refit": {
+          "mean_diff": 2.0954768646046222,
+          "t": 0.86911951441471
+        },
+        "local_head_pool_minus_clusterwise_comm_refit": {
+          "mean_diff": 2.6489732234820487,
+          "t": 1.1510441979652517
+        },
+        "grouped_clusterwise_minus_community_ridge": {
+          "mean_diff": 5.207932930019645,
+          "t": 2.638960080581918
+        },
+        "grouped_clusterwise_minus_oracle_pool": {
+          "mean_diff": 10.216437668893262,
+          "t": 4.830098305037953
+        },
+        "local_head_pool_minus_mixture_comm": {
+          "mean_diff": 2.552809870703614,
+          "t": 1.142207617126332
+        },
+        "local_head_pool_minus_clusterwise_comm": {
+          "mean_diff": 1.8695693268660512,
+          "t": 0.7837153910668511
+        },
+        "local_head_pool_minus_node_head_pool": {
+          "mean_diff": 2.12896539874141,
+          "t": 0.835529970485007
+        },
+        "local_head_pool_minus_oracle_pool": {
+          "mean_diff": 8.394651728220559,
+          "t": 3.7190903537412745
+        },
+        "local_head_pool_minus_global_ridge": {
+          "mean_diff": 4.775626175836553,
+          "t": 2.074898957318912
+        },
+        "mixture_comm_refit_minus_community_ridge": {
+          "mean_diff": 1.29067012474232,
+          "t": 2.4910692720968832
+        },
+        "mixture_node_minus_global_ridge": {
+          "mean_diff": 2.8209532337124257,
+          "t": 6.758983774503658
+        },
+        "node_head_pool_minus_direct_local_head": {
+          "mean_diff": 2.1809646880069553,
+          "t": 3.3865497629839236
+        },
+        "unsigned_head_pool_minus_local_head_pool": {
+          "mean_diff": 0.13500153332473475,
+          "t": 0.2173057128716362
+        },
+        "mixture_mean_minus_global_ridge": {
+          "mean_diff": -0.40031259485807574,
+          "t": -3.0353543643160874
+        }
+      }
+    },
+    {
+      "n_seeds": 8,
+      "aligned": false,
+      "labels_per_comm": 3,
+      "n_train": 24,
+      "neighbor_purity": {
+        "mean": 0.24747064059780338,
+        "sd": 0.009364608772603991
+      },
+      "mse_oracle_pool": {
+        "mean": 1.1105061546100454,
+        "sd": 0.7544871681607305
+      },
+      "mse_local_head_pool": {
+        "mean": 10.926125533805209,
+        "sd": 6.662173247402877
+      },
+      "mse_grouped_clusterwise": {
+        "mean": 10.533455301605624,
+        "sd": 2.8632182076467916
+      },
+      "mse_mixture_comm_refit": {
+        "mean": 8.479648328769189,
+        "sd": 2.0158909570164334
+      },
+      "mse_clusterwise_comm_refit": {
+        "mean": 7.761130365496137,
+        "sd": 1.6856019512931157
+      },
+      "mse_mixture_comm": {
+        "mean": 8.664702302356632,
+        "sd": 2.6896806620752005
+      },
+      "mse_clusterwise_comm": {
+        "mean": 8.602856577037233,
+        "sd": 1.7862866510311617
+      },
+      "mse_node_head_pool": {
+        "mean": 7.074342656923718,
+        "sd": 2.4307637783565657
+      },
+      "mse_mixture_node": {
+        "mean": 8.660056943189506,
+        "sd": 2.157931875347799
+      },
+      "mse_clusterwise_node": {
+        "mean": 9.012247618215342,
+        "sd": 2.714895609634853
+      },
+      "mse_community_ridge": {
+        "mean": 5.325092587092957,
+        "sd": 0.931517050323376
+      },
+      "mse_direct_local_head": {
+        "mean": 4.489145110556953,
+        "sd": 0.6142438389129183
+      },
+      "mse_unsigned_head_pool": {
+        "mean": 8.808769804587559,
+        "sd": 4.550025256423276
+      },
+      "mse_mixture_mean": {
+        "mean": 4.995886758648331,
+        "sd": 0.8102005224319858
+      },
+      "mse_global_ridge": {
+        "mean": 4.6831225665729,
+        "sd": 0.9429335718598955
+      },
+      "paired": {
+        "local_head_pool_minus_community_ridge": {
+          "mean_diff": 5.6010329467122535,
+          "t": 2.379777885189881
+        },
+        "local_head_pool_minus_direct_local_head": {
+          "mean_diff": 6.436980423248257,
+          "t": 2.715142607538409
+        },
+        "local_head_pool_minus_grouped_clusterwise": {
+          "mean_diff": 0.39267023219958475,
+          "t": 0.1627608019465623
+        },
+        "local_head_pool_minus_mixture_comm_refit": {
+          "mean_diff": 2.4464772050360213,
+          "t": 1.251183360796687
+        },
+        "local_head_pool_minus_clusterwise_comm_refit": {
+          "mean_diff": 3.1649951683090722,
+          "t": 1.482793180517969
+        },
+        "grouped_clusterwise_minus_community_ridge": {
+          "mean_diff": 5.208362714512669,
+          "t": 6.486914280837193
+        },
+        "grouped_clusterwise_minus_oracle_pool": {
+          "mean_diff": 9.42294914699558,
+          "t": 9.177391062380218
+        },
+        "local_head_pool_minus_mixture_comm": {
+          "mean_diff": 2.261423231448577,
+          "t": 0.9433964581926467
+        },
+        "local_head_pool_minus_clusterwise_comm": {
+          "mean_diff": 2.323268956767977,
+          "t": 1.1083947870456985
+        },
+        "local_head_pool_minus_node_head_pool": {
+          "mean_diff": 3.851782876881493,
+          "t": 1.4994264896076672
+        },
+        "local_head_pool_minus_oracle_pool": {
+          "mean_diff": 9.815619379195164,
+          "t": 4.017462443392376
+        },
+        "local_head_pool_minus_global_ridge": {
+          "mean_diff": 6.243002967232311,
+          "t": 2.433696120079161
+        },
+        "mixture_comm_refit_minus_community_ridge": {
+          "mean_diff": 3.1545557416762326,
+          "t": 5.478590878548656
+        },
+        "mixture_node_minus_global_ridge": {
+          "mean_diff": 3.976934376616607,
+          "t": 5.002483551612799
+        },
+        "node_head_pool_minus_direct_local_head": {
+          "mean_diff": 2.5851975463667642,
+          "t": 3.8374887524580523
+        },
+        "unsigned_head_pool_minus_local_head_pool": {
+          "mean_diff": -2.1173557292176493,
+          "t": -0.9203534906465644
+        },
+        "mixture_mean_minus_global_ridge": {
+          "mean_diff": 0.3127641920754325,
+          "t": 0.8740112908546344
+        }
+      }
+    },
+    {
+      "n_seeds": 8,
+      "aligned": false,
+      "labels_per_comm": 2,
+      "n_train": 16,
+      "neighbor_purity": {
+        "mean": 0.24975013877359664,
+        "sd": 0.006780547760051334
+      },
+      "mse_oracle_pool": {
+        "mean": 1.411285982984908,
+        "sd": 0.25176704182859644
+      },
+      "mse_local_head_pool": {
+        "mean": 12.997753006754216,
+        "sd": 8.39539175082406
+      },
+      "mse_grouped_clusterwise": {
+        "mean": 14.485226974087489,
+        "sd": 6.33188130153035
+      },
+      "mse_mixture_comm_refit": {
+        "mean": 12.131926147892678,
+        "sd": 4.968327482503975
+      },
+      "mse_clusterwise_comm_refit": {
+        "mean": 9.786439332987038,
+        "sd": 3.362272578555003
+      },
+      "mse_mixture_comm": {
+        "mean": 10.00542535763893,
+        "sd": 2.5018768003835965
+      },
+      "mse_clusterwise_comm": {
+        "mean": 8.282318812994461,
+        "sd": 1.1554727653129213
+      },
+      "mse_node_head_pool": {
+        "mean": 8.819464867248186,
+        "sd": 4.664600985807337
+      },
+      "mse_mixture_node": {
+        "mean": 8.102316235726647,
+        "sd": 2.2684304805013613
+      },
+      "mse_clusterwise_node": {
+        "mean": 7.777039122826552,
+        "sd": 1.128972390987271
+      },
+      "mse_community_ridge": {
+        "mean": 4.929511313139747,
+        "sd": 0.48107163748028137
+      },
+      "mse_direct_local_head": {
+        "mean": 4.7024217845455745,
+        "sd": 0.5138092555485254
+      },
+      "mse_unsigned_head_pool": {
+        "mean": 29.64868828809746,
+        "sd": 47.313268249766324
+      },
+      "mse_mixture_mean": {
+        "mean": 5.408181346673098,
+        "sd": 1.5699277075907412
+      },
+      "mse_global_ridge": {
+        "mean": 4.9462774381115615,
+        "sd": 0.8825062746701977
+      },
+      "paired": {
+        "local_head_pool_minus_community_ridge": {
+          "mean_diff": 8.068241693614468,
+          "t": 2.764790067753615
+        },
+        "local_head_pool_minus_direct_local_head": {
+          "mean_diff": 8.29533122220864,
+          "t": 2.8719834685692778
+        },
+        "local_head_pool_minus_grouped_clusterwise": {
+          "mean_diff": -1.4874739673332749,
+          "t": -0.58167649945947
+        },
+        "local_head_pool_minus_mixture_comm_refit": {
+          "mean_diff": 0.8658268588615372,
+          "t": 0.3755475442184186
+        },
+        "local_head_pool_minus_clusterwise_comm_refit": {
+          "mean_diff": 3.2113136737671764,
+          "t": 1.0784011332055357
+        },
+        "grouped_clusterwise_minus_community_ridge": {
+          "mean_diff": 9.555715660947744,
+          "t": 4.427990929583116
+        },
+        "grouped_clusterwise_minus_oracle_pool": {
+          "mean_diff": 13.073940991102582,
+          "t": 5.680719013166948
+        },
+        "local_head_pool_minus_mixture_comm": {
+          "mean_diff": 2.9923276491152846,
+          "t": 1.0983581282062354
+        },
+        "local_head_pool_minus_clusterwise_comm": {
+          "mean_diff": 4.715434193759753,
+          "t": 1.5940584877459958
+        },
+        "local_head_pool_minus_node_head_pool": {
+          "mean_diff": 4.178288139506028,
+          "t": 1.1913988906147743
+        },
+        "local_head_pool_minus_oracle_pool": {
+          "mean_diff": 11.586467023769307,
+          "t": 3.8497686111463434
+        },
+        "local_head_pool_minus_global_ridge": {
+          "mean_diff": 8.051475568642655,
+          "t": 2.737150464804791
+        },
+        "mixture_comm_refit_minus_community_ridge": {
+          "mean_diff": 7.202414834752931,
+          "t": 4.385236141756634
+        },
+        "mixture_node_minus_global_ridge": {
+          "mean_diff": 3.156038797615086,
+          "t": 4.8413469456625595
+        },
+        "node_head_pool_minus_direct_local_head": {
+          "mean_diff": 4.117043082702612,
+          "t": 2.3039110895347994
+        },
+        "unsigned_head_pool_minus_local_head_pool": {
+          "mean_diff": 16.650935281343244,
+          "t": 1.1878147710837552
+        },
+        "mixture_mean_minus_global_ridge": {
+          "mean_diff": 0.46190390856153685,
+          "t": 1.1586837131180598
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "aligned": true,
+      "labels_per_comm": 6,
+      "rows": [
+        {
+          "seed": 0,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.7998145261652505,
+          "mse_global_ridge": 3.538204164882629,
+          "mse_direct_local_head": 2.2746794522265867,
+          "mse_community_ridge": 0.7489087726624116,
+          "mse_local_head_pool": 0.26425328103419166,
+          "mse_grouped_clusterwise": 0.26425328103419166,
+          "mse_unsigned_head_pool": 4.137439237387985,
+          "mse_node_head_pool": 2.532983307957504,
+          "mse_clusterwise_comm": 1.027018812745272,
+          "mse_clusterwise_comm_refit": 0.26425328103419166,
+          "mse_mixture_comm": 1.2144951711648766,
+          "mse_mixture_comm_refit": 0.9032292181650718,
+          "mse_mixture_mean": 3.166674762839878,
+          "mse_clusterwise_node": 3.0193079286327498,
+          "mse_mixture_node": 3.107944656894622,
+          "mse_oracle_pool": 0.26425328103419166,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 1.0,
+            "mixture": 0.875,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 1,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.7856081540483892,
+          "mse_global_ridge": 3.873401017792226,
+          "mse_direct_local_head": 2.2875241330750775,
+          "mse_community_ridge": 0.8009419409472043,
+          "mse_local_head_pool": 0.3696243909793906,
+          "mse_grouped_clusterwise": 0.3696243909793906,
+          "mse_unsigned_head_pool": 2.363623384449587,
+          "mse_node_head_pool": 3.2810794842442554,
+          "mse_clusterwise_comm": 0.876059704778676,
+          "mse_clusterwise_comm_refit": 0.3696243909793906,
+          "mse_mixture_comm": 1.4721912906951768,
+          "mse_mixture_comm_refit": 0.3696243909793906,
+          "mse_mixture_mean": 3.017478698436223,
+          "mse_clusterwise_node": 2.928767361803379,
+          "mse_mixture_node": 3.9401790452495082,
+          "mse_oracle_pool": 0.3696243909793906,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 1.0,
+            "mixture": 1.0,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 2,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.7985733242398296,
+          "mse_global_ridge": 4.411944479628307,
+          "mse_direct_local_head": 3.3239239441747825,
+          "mse_community_ridge": 1.019342175563647,
+          "mse_local_head_pool": 0.41594231171517015,
+          "mse_grouped_clusterwise": 0.41594231171517015,
+          "mse_unsigned_head_pool": 3.540718082894413,
+          "mse_node_head_pool": 5.375864173345464,
+          "mse_clusterwise_comm": 3.0998846482919413,
+          "mse_clusterwise_comm_refit": 0.41594231171517015,
+          "mse_mixture_comm": 1.7139330321326396,
+          "mse_mixture_comm_refit": 0.41594231171517015,
+          "mse_mixture_mean": 4.513243504030316,
+          "mse_clusterwise_node": 5.570171676049098,
+          "mse_mixture_node": 4.057733833461506,
+          "mse_oracle_pool": 0.41594231171517015,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 1.0,
+            "mixture": 1.0,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 3,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.8036401627017531,
+          "mse_global_ridge": 3.9822769805705884,
+          "mse_direct_local_head": 3.0311407256013068,
+          "mse_community_ridge": 0.7060753428060806,
+          "mse_local_head_pool": 0.30655525612348133,
+          "mse_grouped_clusterwise": 0.30655525612348133,
+          "mse_unsigned_head_pool": 3.8957013010329913,
+          "mse_node_head_pool": 3.4948144846145843,
+          "mse_clusterwise_comm": 2.8188128711465454,
+          "mse_clusterwise_comm_refit": 2.4551907547212637,
+          "mse_mixture_comm": 4.8065767363225875,
+          "mse_mixture_comm_refit": 2.8712993951756007,
+          "mse_mixture_mean": 4.087206569377356,
+          "mse_clusterwise_node": 4.4426281562033845,
+          "mse_mixture_node": 6.161796477017327,
+          "mse_oracle_pool": 0.30655525612348133,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 0.625,
+            "mixture": 0.75,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 4,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.8130354760618677,
+          "mse_global_ridge": 3.4850452731602446,
+          "mse_direct_local_head": 2.4961383098832313,
+          "mse_community_ridge": 0.4992356531961081,
+          "mse_local_head_pool": 0.2983891789652888,
+          "mse_grouped_clusterwise": 0.2983891789652888,
+          "mse_unsigned_head_pool": 4.014446864839176,
+          "mse_node_head_pool": 3.3660824896362236,
+          "mse_clusterwise_comm": 1.5481812944188427,
+          "mse_clusterwise_comm_refit": 0.2983891789652888,
+          "mse_mixture_comm": 2.654093719771401,
+          "mse_mixture_comm_refit": 1.069645866527531,
+          "mse_mixture_mean": 3.6395990750942038,
+          "mse_clusterwise_node": 4.289879511487056,
+          "mse_mixture_node": 5.428356345846743,
+          "mse_oracle_pool": 0.2983891789652888,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 1.0,
+            "mixture": 0.75,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 5,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.8033860397477536,
+          "mse_global_ridge": 4.132122403188566,
+          "mse_direct_local_head": 2.718118491423352,
+          "mse_community_ridge": 0.5772565837210046,
+          "mse_local_head_pool": 0.2805327876404588,
+          "mse_grouped_clusterwise": 0.2805327876404588,
+          "mse_unsigned_head_pool": 4.655993100803466,
+          "mse_node_head_pool": 2.853233304469418,
+          "mse_clusterwise_comm": 2.768735910094241,
+          "mse_clusterwise_comm_refit": 2.2770437490718614,
+          "mse_mixture_comm": 1.6543272321785039,
+          "mse_mixture_comm_refit": 0.2805327876404588,
+          "mse_mixture_mean": 3.897264262971029,
+          "mse_clusterwise_node": 4.462235571653108,
+          "mse_mixture_node": 4.008022221410679,
+          "mse_oracle_pool": 0.2805327876404588,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 0.625,
+            "mixture": 1.0,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 6,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.7961430062426421,
+          "mse_global_ridge": 3.908827698859783,
+          "mse_direct_local_head": 2.7791161445586003,
+          "mse_community_ridge": 0.5685858757573391,
+          "mse_local_head_pool": 0.2827437482511459,
+          "mse_grouped_clusterwise": 0.2827437482511459,
+          "mse_unsigned_head_pool": 3.2039772198424545,
+          "mse_node_head_pool": 3.22264186252446,
+          "mse_clusterwise_comm": 1.3839076587285164,
+          "mse_clusterwise_comm_refit": 1.1683758635123636,
+          "mse_mixture_comm": 0.7569682589379433,
+          "mse_mixture_comm_refit": 0.2827437482511459,
+          "mse_mixture_mean": 4.079625270928531,
+          "mse_clusterwise_node": 3.8155663880427038,
+          "mse_mixture_node": 3.9288025596078544,
+          "mse_oracle_pool": 0.2827437482511459,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 0.875,
+            "mixture": 1.0,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 7,
+          "aligned": true,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.807001840135311,
+          "mse_global_ridge": 4.307940123738236,
+          "mse_direct_local_head": 2.700931291455037,
+          "mse_community_ridge": 0.6308543812917731,
+          "mse_local_head_pool": 0.3777835336048178,
+          "mse_grouped_clusterwise": 0.3777835336048178,
+          "mse_unsigned_head_pool": 3.576884263152114,
+          "mse_node_head_pool": 4.0500951658900055,
+          "mse_clusterwise_comm": 3.140383500975853,
+          "mse_clusterwise_comm_refit": 2.2746479079447095,
+          "mse_mixture_comm": 4.0172761618766195,
+          "mse_mixture_comm_refit": 2.218163887396587,
+          "mse_mixture_mean": 3.6731272929082923,
+          "mse_clusterwise_node": 5.770905684050552,
+          "mse_mixture_node": 8.6395828140417,
+          "mse_oracle_pool": 0.3777835336048178,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 0.75,
+            "mixture": 0.625,
+            "grouped": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "aligned": true,
+      "labels_per_comm": 3,
+      "rows": [
+        {
+          "seed": 0,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.8106277870580826,
+          "mse_global_ridge": 5.005760813666593,
+          "mse_direct_local_head": 3.3574738741673027,
+          "mse_community_ridge": 1.2018833790222518,
+          "mse_local_head_pool": 2.2349276742351885,
+          "mse_grouped_clusterwise": 11.747999946560727,
+          "mse_unsigned_head_pool": 7.466980357036593,
+          "mse_node_head_pool": 5.315968385535511,
+          "mse_clusterwise_comm": 3.9423547304226303,
+          "mse_clusterwise_comm_refit": 2.2258512723154404,
+          "mse_mixture_comm": 6.464966201989662,
+          "mse_mixture_comm_refit": 13.302139966703502,
+          "mse_mixture_mean": 5.294234140484046,
+          "mse_clusterwise_node": 9.467679820774682,
+          "mse_mixture_node": 7.132853691428654,
+          "mse_oracle_pool": 0.49858304303715417,
+          "assign": {
+            "head_pool": 0.75,
+            "clusterwise": 0.625,
+            "mixture": 0.5,
+            "grouped": 0.75
+          }
+        },
+        {
+          "seed": 1,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.7937207854406291,
+          "mse_global_ridge": 4.9373088213271155,
+          "mse_direct_local_head": 3.39156582558253,
+          "mse_community_ridge": 1.7830362132697617,
+          "mse_local_head_pool": 1.4187370758137094,
+          "mse_grouped_clusterwise": 4.050014989044091,
+          "mse_unsigned_head_pool": 3.7130219693981563,
+          "mse_node_head_pool": 8.170362936224858,
+          "mse_clusterwise_comm": 5.536496659438075,
+          "mse_clusterwise_comm_refit": 2.359151236373652,
+          "mse_mixture_comm": 5.479906354139435,
+          "mse_mixture_comm_refit": 2.228683954959301,
+          "mse_mixture_mean": 6.883901201412361,
+          "mse_clusterwise_node": 8.165539375690926,
+          "mse_mixture_node": 7.730315799208007,
+          "mse_oracle_pool": 0.7917865381660628,
+          "assign": {
+            "head_pool": 0.875,
+            "clusterwise": 0.75,
+            "mixture": 0.875,
+            "grouped": 0.625
+          }
+        },
+        {
+          "seed": 2,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.8110400719512667,
+          "mse_global_ridge": 3.863715164072099,
+          "mse_direct_local_head": 3.0762119970701836,
+          "mse_community_ridge": 1.4833534810985165,
+          "mse_local_head_pool": 3.8180616657611957,
+          "mse_grouped_clusterwise": 5.365357085105728,
+          "mse_unsigned_head_pool": 6.097768077009116,
+          "mse_node_head_pool": 10.414589838092127,
+          "mse_clusterwise_comm": 5.733013496244909,
+          "mse_clusterwise_comm_refit": 5.377569712045647,
+          "mse_mixture_comm": 6.036207436426535,
+          "mse_mixture_comm_refit": 5.213932630676044,
+          "mse_mixture_mean": 4.942379265149515,
+          "mse_clusterwise_node": 7.308640122150832,
+          "mse_mixture_node": 5.917822360599952,
+          "mse_oracle_pool": 3.3298073589123596,
+          "assign": {
+            "head_pool": 0.875,
+            "clusterwise": 0.5,
+            "mixture": 0.5,
+            "grouped": 0.875
+          }
+        },
+        {
+          "seed": 3,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.8086486332447684,
+          "mse_global_ridge": 4.824630146439315,
+          "mse_direct_local_head": 3.55354833349584,
+          "mse_community_ridge": 1.7776272896129843,
+          "mse_local_head_pool": 1.196080020144114,
+          "mse_grouped_clusterwise": 0.4034079833867004,
+          "mse_unsigned_head_pool": 3.2014461480090692,
+          "mse_node_head_pool": 4.182434765147442,
+          "mse_clusterwise_comm": 3.1317345245817947,
+          "mse_clusterwise_comm_refit": 2.9227588590929394,
+          "mse_mixture_comm": 4.332103941729481,
+          "mse_mixture_comm_refit": 1.6087883865682078,
+          "mse_mixture_mean": 4.967589905962431,
+          "mse_clusterwise_node": 5.57569755378915,
+          "mse_mixture_node": 6.6890693554399325,
+          "mse_oracle_pool": 0.4034079833867004,
+          "assign": {
+            "head_pool": 0.875,
+            "clusterwise": 0.625,
+            "mixture": 0.875,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 4,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.8016567607578395,
+          "mse_global_ridge": 4.191299920756889,
+          "mse_direct_local_head": 3.6695454665228358,
+          "mse_community_ridge": 2.8930575701948302,
+          "mse_local_head_pool": 3.2944224352480034,
+          "mse_grouped_clusterwise": 7.3235322054223095,
+          "mse_unsigned_head_pool": 5.105266752230108,
+          "mse_node_head_pool": 4.272432210568398,
+          "mse_clusterwise_comm": 5.033379097546213,
+          "mse_clusterwise_comm_refit": 3.8658038008213307,
+          "mse_mixture_comm": 7.064318577834131,
+          "mse_mixture_comm_refit": 4.108254142653771,
+          "mse_mixture_mean": 4.303662603585558,
+          "mse_clusterwise_node": 5.122605748471789,
+          "mse_mixture_node": 7.269751001039969,
+          "mse_oracle_pool": 1.1843203035853445,
+          "assign": {
+            "head_pool": 0.625,
+            "clusterwise": 0.5,
+            "mixture": 0.625,
+            "grouped": 0.625
+          }
+        },
+        {
+          "seed": 5,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.808799087922419,
+          "mse_global_ridge": 3.8527292490890304,
+          "mse_direct_local_head": 3.412650487876201,
+          "mse_community_ridge": 1.2426738319662836,
+          "mse_local_head_pool": 2.1472429913118884,
+          "mse_grouped_clusterwise": 0.7245790252292286,
+          "mse_unsigned_head_pool": 9.66042313341944,
+          "mse_node_head_pool": 5.690268305711921,
+          "mse_clusterwise_comm": 2.9687901849556195,
+          "mse_clusterwise_comm_refit": 2.7675836470463473,
+          "mse_mixture_comm": 2.7261518710537334,
+          "mse_mixture_comm_refit": 3.3169788423983233,
+          "mse_mixture_mean": 3.8148803828263103,
+          "mse_clusterwise_node": 5.077497736268021,
+          "mse_mixture_node": 5.659709515198848,
+          "mse_oracle_pool": 0.7245790252292286,
+          "assign": {
+            "head_pool": 0.75,
+            "clusterwise": 0.625,
+            "mixture": 0.625,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 6,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.7878620976357571,
+          "mse_global_ridge": 4.601970501834021,
+          "mse_direct_local_head": 3.0611078176436917,
+          "mse_community_ridge": 0.9175313799090613,
+          "mse_local_head_pool": 0.4822247461806378,
+          "mse_grouped_clusterwise": 3.399429853497419,
+          "mse_unsigned_head_pool": 3.9349298562294863,
+          "mse_node_head_pool": 4.900664801949259,
+          "mse_clusterwise_comm": 2.3731654928538446,
+          "mse_clusterwise_comm_refit": 2.292841271301095,
+          "mse_mixture_comm": 3.7018826477085893,
+          "mse_mixture_comm_refit": 4.886267434292662,
+          "mse_mixture_mean": 3.6963012340409866,
+          "mse_clusterwise_node": 5.477913473600281,
+          "mse_mixture_node": 5.1485532803256495,
+          "mse_oracle_pool": 0.4822247461806378,
+          "assign": {
+            "head_pool": 1.0,
+            "clusterwise": 0.75,
+            "mixture": 0.625,
+            "grouped": 0.75
+          }
+        },
+        {
+          "seed": 7,
+          "aligned": true,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.8108892667682334,
+          "mse_global_ridge": 4.267924927051237,
+          "mse_direct_local_head": 3.3841591268909914,
+          "mse_community_ridge": 2.104857101291911,
+          "mse_local_head_pool": 3.674108418739685,
+          "mse_grouped_clusterwise": 3.930798135388731,
+          "mse_unsigned_head_pool": 6.1887329088587055,
+          "mse_node_head_pool": 7.7863222192065935,
+          "mse_clusterwise_comm": 5.050802950111769,
+          "mse_clusterwise_comm_refit": 3.54882574611228,
+          "mse_mixture_comm": 5.665792609513712,
+          "mse_mixture_comm_refit": 4.361388363277561,
+          "mse_mixture_mean": 4.749358306603091,
+          "mse_clusterwise_node": 5.75372368269897,
+          "mse_mixture_node": 5.238136633603627,
+          "mse_oracle_pool": 0.38249208732700807,
+          "assign": {
+            "head_pool": 0.5,
+            "clusterwise": 0.5,
+            "mixture": 0.5,
+            "grouped": 0.625
+          }
+        }
+      ]
+    },
+    {
+      "aligned": true,
+      "labels_per_comm": 2,
+      "rows": [
+        {
+          "seed": 0,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.796762802173695,
+          "mse_global_ridge": 4.539506352922691,
+          "mse_direct_local_head": 3.675172849517392,
+          "mse_community_ridge": 2.433341269200851,
+          "mse_local_head_pool": 3.5150792853762014,
+          "mse_grouped_clusterwise": 7.163524959247758,
+          "mse_unsigned_head_pool": 6.774448452115149,
+          "mse_node_head_pool": 4.373441546036253,
+          "mse_clusterwise_comm": 2.7303963659225157,
+          "mse_clusterwise_comm_refit": 7.358766428355354,
+          "mse_mixture_comm": 6.858283322235035,
+          "mse_mixture_comm_refit": 6.9354873335232785,
+          "mse_mixture_mean": 5.451194611242592,
+          "mse_clusterwise_node": 3.9297972660558003,
+          "mse_mixture_node": 7.524614064419885,
+          "mse_oracle_pool": 4.017561078975325,
+          "assign": {
+            "head_pool": 0.625,
+            "clusterwise": 0.75,
+            "mixture": 0.5,
+            "grouped": 0.625
+          }
+        },
+        {
+          "seed": 1,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.810078360058942,
+          "mse_global_ridge": 4.826816097855508,
+          "mse_direct_local_head": 3.7455968209829877,
+          "mse_community_ridge": 1.1605717331540324,
+          "mse_local_head_pool": 3.4343367598278074,
+          "mse_grouped_clusterwise": 14.27678238366962,
+          "mse_unsigned_head_pool": 161.8027735462915,
+          "mse_node_head_pool": 5.535722283037804,
+          "mse_clusterwise_comm": 6.36337111804578,
+          "mse_clusterwise_comm_refit": 6.031002330915216,
+          "mse_mixture_comm": 12.882520853427827,
+          "mse_mixture_comm_refit": 10.247734323343463,
+          "mse_mixture_mean": 6.383943031862887,
+          "mse_clusterwise_node": 9.753271427531873,
+          "mse_mixture_node": 13.228807318002913,
+          "mse_oracle_pool": 1.7159747511268117,
+          "assign": {
+            "head_pool": 0.875,
+            "clusterwise": 0.875,
+            "mixture": 0.625,
+            "grouped": 0.75
+          }
+        },
+        {
+          "seed": 2,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.8127859660506098,
+          "mse_global_ridge": 5.659473662833714,
+          "mse_direct_local_head": 4.724102682270273,
+          "mse_community_ridge": 2.2041269924854685,
+          "mse_local_head_pool": 5.120887474585978,
+          "mse_grouped_clusterwise": 5.992169087403395,
+          "mse_unsigned_head_pool": 11.627294287327981,
+          "mse_node_head_pool": 5.630585070958536,
+          "mse_clusterwise_comm": 6.899789221669022,
+          "mse_clusterwise_comm_refit": 4.439486135455034,
+          "mse_mixture_comm": 4.502110185997912,
+          "mse_mixture_comm_refit": 4.181196696594512,
+          "mse_mixture_mean": 5.4711063070502455,
+          "mse_clusterwise_node": 6.410394635181488,
+          "mse_mixture_node": 6.423523957102322,
+          "mse_oracle_pool": 3.2218866914902464,
+          "assign": {
+            "head_pool": 0.625,
+            "clusterwise": 0.5,
+            "mixture": 0.75,
+            "grouped": 0.5
+          }
+        },
+        {
+          "seed": 3,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.8031537628901055,
+          "mse_global_ridge": 4.353228593904662,
+          "mse_direct_local_head": 3.813593687517078,
+          "mse_community_ridge": 2.2000328590810723,
+          "mse_local_head_pool": 3.411982000197922,
+          "mse_grouped_clusterwise": 1.661142225067075,
+          "mse_unsigned_head_pool": 9.083801884608404,
+          "mse_node_head_pool": 3.736173377613746,
+          "mse_clusterwise_comm": 6.49809740684672,
+          "mse_clusterwise_comm_refit": 9.990830989102852,
+          "mse_mixture_comm": 6.273732621169106,
+          "mse_mixture_comm_refit": 7.105680597172123,
+          "mse_mixture_mean": 4.422261607781768,
+          "mse_clusterwise_node": 5.883543275496091,
+          "mse_mixture_node": 6.354098421932295,
+          "mse_oracle_pool": 1.661142225067075,
+          "assign": {
+            "head_pool": 0.75,
+            "clusterwise": 0.375,
+            "mixture": 0.5,
+            "grouped": 1.0
+          }
+        },
+        {
+          "seed": 4,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.8001901074921923,
+          "mse_global_ridge": 5.50536734127936,
+          "mse_direct_local_head": 4.223919844798924,
+          "mse_community_ridge": 1.8288649355665438,
+          "mse_local_head_pool": 2.0848293350914013,
+          "mse_grouped_clusterwise": 7.059208306803351,
+          "mse_unsigned_head_pool": 10.849236428783039,
+          "mse_node_head_pool": 6.954750137693825,
+          "mse_clusterwise_comm": 4.302418896931438,
+          "mse_clusterwise_comm_refit": 2.7193205605670014,
+          "mse_mixture_comm": 2.7811342677428956,
+          "mse_mixture_comm_refit": 5.681503477322379,
+          "mse_mixture_mean": 4.376715567583454,
+          "mse_clusterwise_node": 6.311074514893557,
+          "mse_mixture_node": 4.176671228493713,
+          "mse_oracle_pool": 1.1873771781310785,
+          "assign": {
+            "head_pool": 0.75,
+            "clusterwise": 0.75,
+            "mixture": 0.75,
+            "grouped": 0.5
+          }
+        },
+        {
+          "seed": 5,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.7915619644361841,
+          "mse_global_ridge": 5.131219219391491,
+          "mse_direct_local_head": 3.635131610698819,
+          "mse_community_ridge": 2.3266062229841435,
+          "mse_local_head_pool": 1.5428517118320229,
+          "mse_grouped_clusterwise": 8.712782252167957,
+          "mse_unsigned_head_pool": 10.488846877274218,
+          "mse_node_head_pool": 5.057564103422495,
+          "mse_clusterwise_comm": 2.6961124596391617,
+          "mse_clusterwise_comm_refit": 3.0123236913192333,
+          "mse_mixture_comm": 5.344443270133982,
+          "mse_mixture_comm_refit": 4.142789924720119,
+          "mse_mixture_mean": 6.177712894697149,
+          "mse_clusterwise_node": 4.616184806564541,
+          "mse_mixture_node": 6.750429074869883,
+          "mse_oracle_pool": 0.7100685645952769,
+          "assign": {
+            "head_pool": 0.875,
+            "clusterwise": 0.75,
+            "mixture": 0.75,
+            "grouped": 0.5
+          }
+        },
+        {
+          "seed": 6,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.8120130759000865,
+          "mse_global_ridge": 4.062501931100028,
+          "mse_direct_local_head": 3.3245330913049016,
+          "mse_community_ridge": 1.6069042108657763,
+          "mse_local_head_pool": 4.072312933767791,
+          "mse_grouped_clusterwise": 2.5743884646825514,
+          "mse_unsigned_head_pool": 1.9914956535994746,
+          "mse_node_head_pool": 5.302868805502635,
+          "mse_clusterwise_comm": 4.35292822163186,
+          "mse_clusterwise_comm_refit": 3.9203040236788365,
+          "mse_mixture_comm": 7.9163354262646815,
+          "mse_mixture_comm_refit": 5.25082429938668,
+          "mse_mixture_mean": 3.8869329649604913,
+          "mse_clusterwise_node": 6.3898853423110165,
+          "mse_mixture_node": 9.097158794956929,
+          "mse_oracle_pool": 3.0861951404283063,
+          "assign": {
+            "head_pool": 0.625,
+            "clusterwise": 0.75,
+            "mixture": 0.625,
+            "grouped": 0.75
+          }
+        },
+        {
+          "seed": 7,
+          "aligned": true,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.7920390218258422,
+          "mse_global_ridge": 3.9794253161044284,
+          "mse_direct_local_head": 3.621340972881003,
+          "mse_community_ridge": 2.360180633160113,
+          "mse_local_head_pool": 4.699617201302608,
+          "mse_grouped_clusterwise": 7.20362186013642,
+          "mse_unsigned_head_pool": 8.735702219599037,
+          "mse_node_head_pool": 8.454684044770843,
+          "mse_clusterwise_comm": 6.499253239093376,
+          "mse_clusterwise_comm_refit": 4.886636485677999,
+          "mse_mixture_comm": 6.651902067053937,
+          "mse_mixture_comm_refit": 4.879612288931949,
+          "mse_mixture_mean": 4.422278534711762,
+          "mse_clusterwise_node": 7.511543436315665,
+          "mse_mixture_node": 5.633133494422806,
+          "mse_oracle_pool": 2.893980242491572,
+          "assign": {
+            "head_pool": 0.625,
+            "clusterwise": 0.5,
+            "mixture": 0.625,
+            "grouped": 0.625
+          }
+        }
+      ]
+    },
+    {
+      "aligned": false,
+      "labels_per_comm": 6,
+      "rows": [
+        {
+          "seed": 0,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.2539117491287093,
+          "mse_global_ridge": 3.354666109670161,
+          "mse_direct_local_head": 3.8422581296742315,
+          "mse_community_ridge": 6.223817851585103,
+          "mse_local_head_pool": 23.89209101341808,
+          "mse_grouped_clusterwise": 23.83042599781102,
+          "mse_unsigned_head_pool": 22.693756241250405,
+          "mse_node_head_pool": 4.595201539678351,
+          "mse_clusterwise_comm": 5.938758987037451,
+          "mse_clusterwise_comm_refit": 5.305176845117597,
+          "mse_mixture_comm": 6.328356466670831,
+          "mse_mixture_comm_refit": 5.305176845117597,
+          "mse_mixture_mean": 3.1042996876575724,
+          "mse_clusterwise_node": 5.133653911188191,
+          "mse_mixture_node": 5.469287637352673,
+          "mse_oracle_pool": 0.23166973720327144,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 1,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.23161988335774134,
+          "mse_global_ridge": 3.933164241775887,
+          "mse_direct_local_head": 4.24704045952674,
+          "mse_community_ridge": 5.29322393055794,
+          "mse_local_head_pool": 6.645150780330765,
+          "mse_grouped_clusterwise": 13.957228664068971,
+          "mse_unsigned_head_pool": 5.741118582839963,
+          "mse_node_head_pool": 10.572984465046083,
+          "mse_clusterwise_comm": 5.75052372388574,
+          "mse_clusterwise_comm_refit": 5.363798429538046,
+          "mse_mixture_comm": 5.55060429460473,
+          "mse_mixture_comm_refit": 8.425600809172728,
+          "mse_mixture_mean": 3.4298257956196503,
+          "mse_clusterwise_node": 8.006019844237006,
+          "mse_mixture_node": 8.752525044437796,
+          "mse_oracle_pool": 0.56241166267026,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 2,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.25563284987512996,
+          "mse_global_ridge": 3.359436411784323,
+          "mse_direct_local_head": 4.113691608768962,
+          "mse_community_ridge": 3.9993451626717174,
+          "mse_local_head_pool": 4.516680452766737,
+          "mse_grouped_clusterwise": 6.64672314553922,
+          "mse_unsigned_head_pool": 4.287593801151435,
+          "mse_node_head_pool": 5.9956724347750665,
+          "mse_clusterwise_comm": 6.7277742198354,
+          "mse_clusterwise_comm_refit": 4.788994826626509,
+          "mse_mixture_comm": 5.5523565943276125,
+          "mse_mixture_comm_refit": 5.927267756297267,
+          "mse_mixture_mean": 3.1854459479622426,
+          "mse_clusterwise_node": 6.015317925844407,
+          "mse_mixture_node": 6.515399767697389,
+          "mse_oracle_pool": 0.3295584874977714,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 3,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.23981566395432558,
+          "mse_global_ridge": 3.5355934120409804,
+          "mse_direct_local_head": 4.7384516201657885,
+          "mse_community_ridge": 5.650358064100301,
+          "mse_local_head_pool": 5.819918633418934,
+          "mse_grouped_clusterwise": 7.096976896433272,
+          "mse_unsigned_head_pool": 6.215659433255368,
+          "mse_node_head_pool": 5.909242378407876,
+          "mse_clusterwise_comm": 7.425366848757899,
+          "mse_clusterwise_comm_refit": 7.222563098165811,
+          "mse_mixture_comm": 6.667267091624035,
+          "mse_mixture_comm_refit": 7.222563098165811,
+          "mse_mixture_mean": 3.360760744389463,
+          "mse_clusterwise_node": 8.209848678209429,
+          "mse_mixture_node": 7.190302633133111,
+          "mse_oracle_pool": 0.23052513306728611,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 4,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.26557650160458307,
+          "mse_global_ridge": 4.933649099177567,
+          "mse_direct_local_head": 4.3948028104158485,
+          "mse_community_ridge": 6.2146766825766395,
+          "mse_local_head_pool": 8.737218407099059,
+          "mse_grouped_clusterwise": 8.737218407099059,
+          "mse_unsigned_head_pool": 7.773495002115785,
+          "mse_node_head_pool": 7.275275362328024,
+          "mse_clusterwise_comm": 7.4505727684068,
+          "mse_clusterwise_comm_refit": 7.887063201961538,
+          "mse_mixture_comm": 6.746397826908756,
+          "mse_mixture_comm_refit": 9.333537256118216,
+          "mse_mixture_mean": 3.6531357968225535,
+          "mse_clusterwise_node": 7.156436160941846,
+          "mse_mixture_node": 5.894419416502335,
+          "mse_oracle_pool": 0.33163884211728767,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 5,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.2395651420437363,
+          "mse_global_ridge": 4.190840969545759,
+          "mse_direct_local_head": 4.360004516738995,
+          "mse_community_ridge": 5.229514777168575,
+          "mse_local_head_pool": 9.214169301467859,
+          "mse_grouped_clusterwise": 9.134842654923352,
+          "mse_unsigned_head_pool": 8.140374386384376,
+          "mse_node_head_pool": 6.516216412542557,
+          "mse_clusterwise_comm": 6.637595345911937,
+          "mse_clusterwise_comm_refit": 7.619877511509211,
+          "mse_mixture_comm": 5.521621065982192,
+          "mse_mixture_comm_refit": 6.493592845716089,
+          "mse_mixture_mean": 3.9571271744601955,
+          "mse_clusterwise_node": 7.101436525107377,
+          "mse_mixture_node": 6.915693745098959,
+          "mse_oracle_pool": 0.3147313232562873,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 6,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.2601713843547673,
+          "mse_global_ridge": 4.271893884758713,
+          "mse_direct_local_head": 4.8147052936947485,
+          "mse_community_ridge": 5.4713276870931065,
+          "mse_local_head_pool": 5.839743744838363,
+          "mse_grouped_clusterwise": 9.835844092846527,
+          "mse_unsigned_head_pool": 9.857573201060752,
+          "mse_node_head_pool": 6.298921053041526,
+          "mse_clusterwise_comm": 7.857312298105742,
+          "mse_clusterwise_comm_refit": 5.285712632564696,
+          "mse_mixture_comm": 7.456715848041109,
+          "mse_mixture_comm_refit": 5.299272965197321,
+          "mse_mixture_mean": 4.060456765696346,
+          "mse_clusterwise_node": 8.497329123662928,
+          "mse_mixture_node": 7.495566090224662,
+          "mse_oracle_pool": 0.31954894494899755,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 7,
+          "aligned": false,
+          "labels_per_comm": 6,
+          "n_train": 48,
+          "n_test": 256,
+          "neighbor_purity": 0.2606117567075784,
+          "mse_global_ridge": 4.342538262047274,
+          "mse_direct_local_head": 5.136396664520858,
+          "mse_community_ridge": 4.95535172696417,
+          "mse_local_head_pool": 5.461819464153295,
+          "mse_grouped_clusterwise": 5.461819464153295,
+          "mse_unsigned_head_pool": 6.497233416032884,
+          "mse_node_head_pool": 5.93155496174233,
+          "mse_clusterwise_comm": 7.382332990623713,
+          "mse_clusterwise_comm_refit": 5.461819464153295,
+          "mse_mixture_comm": 5.88099364370491,
+          "mse_mixture_comm_refit": 5.3559653048710825,
+          "mse_mixture_mean": 3.968229719328036,
+          "mse_clusterwise_node": 7.094057672815066,
+          "mse_mixture_node": 6.256213926053149,
+          "mse_oracle_pool": 0.6494938409674584,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        }
+      ]
+    },
+    {
+      "aligned": false,
+      "labels_per_comm": 3,
+      "rows": [
+        {
+          "seed": 0,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.2332189094123111,
+          "mse_global_ridge": 6.194777355013124,
+          "mse_direct_local_head": 5.555854973786595,
+          "mse_community_ridge": 6.577281816590476,
+          "mse_local_head_pool": 7.282167143448207,
+          "mse_grouped_clusterwise": 10.31520041037361,
+          "mse_unsigned_head_pool": 8.555680598845576,
+          "mse_node_head_pool": 12.32846934617945,
+          "mse_clusterwise_comm": 8.442526116055515,
+          "mse_clusterwise_comm_refit": 9.091198871256045,
+          "mse_mixture_comm": 8.92772039072781,
+          "mse_mixture_comm_refit": 9.7081836679561,
+          "mse_mixture_mean": 5.229985225778817,
+          "mse_clusterwise_node": 9.496998212697344,
+          "mse_mixture_node": 9.470027837413296,
+          "mse_oracle_pool": 2.8840013288000184,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 1,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.25957550098815535,
+          "mse_global_ridge": 5.437933567640259,
+          "mse_direct_local_head": 5.215338312489896,
+          "mse_community_ridge": 6.033847382889578,
+          "mse_local_head_pool": 12.41643488734577,
+          "mse_grouped_clusterwise": 15.429575537296763,
+          "mse_unsigned_head_pool": 7.43355824301362,
+          "mse_node_head_pool": 8.360902390909596,
+          "mse_clusterwise_comm": 7.696765588427492,
+          "mse_clusterwise_comm_refit": 8.021126477982001,
+          "mse_mixture_comm": 9.56310889758046,
+          "mse_mixture_comm_refit": 9.857589961972021,
+          "mse_mixture_mean": 5.578666097023438,
+          "mse_clusterwise_node": 13.667204281236899,
+          "mse_mixture_node": 8.982502245527238,
+          "mse_oracle_pool": 1.3515387389555933,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 2,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.24127330282806286,
+          "mse_global_ridge": 3.7184018701934503,
+          "mse_direct_local_head": 4.166362366927529,
+          "mse_community_ridge": 5.0301742961244065,
+          "mse_local_head_pool": 22.632285970189027,
+          "mse_grouped_clusterwise": 9.344405083567999,
+          "mse_unsigned_head_pool": 5.758474636660067,
+          "mse_node_head_pool": 5.502967927820742,
+          "mse_clusterwise_comm": 9.913960456088214,
+          "mse_clusterwise_comm_refit": 7.2367673452800885,
+          "mse_mixture_comm": 11.080293046809372,
+          "mse_mixture_comm_refit": 9.11256547068147,
+          "mse_mixture_mean": 5.218785818279418,
+          "mse_clusterwise_node": 9.629375093491918,
+          "mse_mixture_node": 10.500574580008278,
+          "mse_oracle_pool": 0.805728231923957,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 3,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.25280154031851454,
+          "mse_global_ridge": 3.3836472772776647,
+          "mse_direct_local_head": 4.344836544889486,
+          "mse_community_ridge": 5.345073654635545,
+          "mse_local_head_pool": 19.47723532453326,
+          "mse_grouped_clusterwise": 11.051070088391215,
+          "mse_unsigned_head_pool": 19.15899472327909,
+          "mse_node_head_pool": 7.3004190361143975,
+          "mse_clusterwise_comm": 10.328036491266646,
+          "mse_clusterwise_comm_refit": 11.051070088391215,
+          "mse_mixture_comm": 6.070606395516736,
+          "mse_mixture_comm_refit": 11.581561388053702,
+          "mse_mixture_mean": 3.6452164713614126,
+          "mse_clusterwise_node": 7.816790413893708,
+          "mse_mixture_node": 6.707101387919426,
+          "mse_oracle_pool": 0.5231366410910082,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 4,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.23820497681603126,
+          "mse_global_ridge": 4.531810968670075,
+          "mse_direct_local_head": 4.4610870358108805,
+          "mse_community_ridge": 6.399093802119596,
+          "mse_local_head_pool": 7.323830722789588,
+          "mse_grouped_clusterwise": 13.640580910952712,
+          "mse_unsigned_head_pool": 9.751735076155187,
+          "mse_node_head_pool": 7.058913855490892,
+          "mse_clusterwise_comm": 11.339858665324037,
+          "mse_clusterwise_comm_refit": 5.810772937704864,
+          "mse_mixture_comm": 13.357857420200395,
+          "mse_mixture_comm_refit": 8.429970751411009,
+          "mse_mixture_mean": 5.649728211901058,
+          "mse_clusterwise_node": 11.869414540988231,
+          "mse_mixture_node": 12.426888884911172,
+          "mse_oracle_pool": 0.7209149320855941,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 5,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.25520479277995956,
+          "mse_global_ridge": 4.550646346076444,
+          "mse_direct_local_head": 3.7846960680977557,
+          "mse_community_ridge": 4.409189387405464,
+          "mse_local_head_pool": 5.60009786580305,
+          "mse_grouped_clusterwise": 9.974813650579147,
+          "mse_unsigned_head_pool": 9.191993641080538,
+          "mse_node_head_pool": 4.802825435733172,
+          "mse_clusterwise_comm": 7.487829570376973,
+          "mse_clusterwise_comm_refit": 6.464902754145304,
+          "mse_mixture_comm": 5.541038137492035,
+          "mse_mixture_comm_refit": 5.308674791640898,
+          "mse_mixture_mean": 3.971322140029661,
+          "mse_clusterwise_node": 6.8558714292935905,
+          "mse_mixture_node": 5.698600381638484,
+          "mse_oracle_pool": 0.8030810941292176,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 6,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.24519283234126982,
+          "mse_global_ridge": 5.4025147933506315,
+          "mse_direct_local_head": 4.490643247233659,
+          "mse_community_ridge": 4.737451801612479,
+          "mse_local_head_pool": 7.2330680591787235,
+          "mse_grouped_clusterwise": 7.598764689814943,
+          "mse_unsigned_head_pool": 6.021063381624672,
+          "mse_node_head_pool": 5.3124453214644864,
+          "mse_clusterwise_comm": 7.703788030590886,
+          "mse_clusterwise_comm_refit": 7.86018250544151,
+          "mse_mixture_comm": 8.427623360401393,
+          "mse_mixture_comm_refit": 6.70783112742264,
+          "mse_mixture_mean": 4.7812653760998485,
+          "mse_clusterwise_node": 7.162978610274269,
+          "mse_mixture_node": 7.6769541824753755,
+          "mse_oracle_pool": 0.8398453896208244,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 7,
+          "aligned": false,
+          "labels_per_comm": 3,
+          "n_train": 24,
+          "n_test": 280,
+          "neighbor_purity": 0.2542932692981225,
+          "mse_global_ridge": 4.245248354361544,
+          "mse_direct_local_head": 3.894342335219822,
+          "mse_community_ridge": 4.068628555366107,
+          "mse_local_head_pool": 5.44388429715405,
+          "mse_grouped_clusterwise": 6.913232041868608,
+          "mse_unsigned_head_pool": 4.598658136041732,
+          "mse_node_head_pool": 5.927797941677003,
+          "mse_clusterwise_comm": 5.9100876981681,
+          "mse_clusterwise_comm_refit": 6.55302194376807,
+          "mse_mixture_comm": 6.34937077012486,
+          "mse_mixture_comm_refit": 7.13080947101567,
+          "mse_mixture_mean": 5.892124728712999,
+          "mse_clusterwise_node": 5.599348363846782,
+          "mse_mixture_node": 7.817806045622782,
+          "mse_oracle_pool": 0.9558028802741506,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        }
+      ]
+    },
+    {
+      "aligned": false,
+      "labels_per_comm": 2,
+      "rows": [
+        {
+          "seed": 0,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.2567767309268678,
+          "mse_global_ridge": 6.009944866576355,
+          "mse_direct_local_head": 5.060610389881913,
+          "mse_community_ridge": 4.656616964226518,
+          "mse_local_head_pool": 11.602044591217583,
+          "mse_grouped_clusterwise": 7.65053368944376,
+          "mse_unsigned_head_pool": 8.226804579618463,
+          "mse_node_head_pool": 5.478531150132278,
+          "mse_clusterwise_comm": 7.420552370316311,
+          "mse_clusterwise_comm_refit": 12.822229136333595,
+          "mse_mixture_comm": 7.1608343896108915,
+          "mse_mixture_comm_refit": 7.673118432553648,
+          "mse_mixture_mean": 5.85749786609574,
+          "mse_clusterwise_node": 7.920086353998415,
+          "mse_mixture_node": 7.260472208017333,
+          "mse_oracle_pool": 1.7961876464784885,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 1,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.24999474325446655,
+          "mse_global_ridge": 4.978394678317121,
+          "mse_direct_local_head": 4.468970781366356,
+          "mse_community_ridge": 4.422400711163454,
+          "mse_local_head_pool": 8.614158572795219,
+          "mse_grouped_clusterwise": 18.218077592945622,
+          "mse_unsigned_head_pool": 7.788392133537175,
+          "mse_node_head_pool": 5.319497345405782,
+          "mse_clusterwise_comm": 8.893188212103588,
+          "mse_clusterwise_comm_refit": 7.308084021446004,
+          "mse_mixture_comm": 7.976809618596174,
+          "mse_mixture_comm_refit": 7.125814155748022,
+          "mse_mixture_mean": 4.2783367802214585,
+          "mse_clusterwise_node": 8.42627294984772,
+          "mse_mixture_node": 6.055448574407678,
+          "mse_oracle_pool": 1.107423209302019,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 2,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.2514072881642015,
+          "mse_global_ridge": 4.5078977975039445,
+          "mse_direct_local_head": 4.630735784998942,
+          "mse_community_ridge": 5.1627812613365,
+          "mse_local_head_pool": 6.1560113867763215,
+          "mse_grouped_clusterwise": 9.57414088551198,
+          "mse_unsigned_head_pool": 8.76369130276252,
+          "mse_node_head_pool": 6.699235754187195,
+          "mse_clusterwise_comm": 8.749224574397447,
+          "mse_clusterwise_comm_refit": 7.528724397174831,
+          "mse_mixture_comm": 8.479275749631892,
+          "mse_mixture_comm_refit": 9.162872346391344,
+          "mse_mixture_mean": 4.503116294133366,
+          "mse_clusterwise_node": 6.565081849292778,
+          "mse_mixture_node": 6.50351775858772,
+          "mse_oracle_pool": 1.5251381055527198,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 3,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.2492511550415594,
+          "mse_global_ridge": 6.080869569926071,
+          "mse_direct_local_head": 5.134288875851203,
+          "mse_community_ridge": 4.8269720136324885,
+          "mse_local_head_pool": 8.2097380284925,
+          "mse_grouped_clusterwise": 8.247796102222702,
+          "mse_unsigned_head_pool": 10.714925714789734,
+          "mse_node_head_pool": 7.925894410797445,
+          "mse_clusterwise_comm": 6.611377302887169,
+          "mse_clusterwise_comm_refit": 6.790463231413403,
+          "mse_mixture_comm": 11.93821969400961,
+          "mse_mixture_comm_refit": 9.539241752307564,
+          "mse_mixture_mean": 9.064040351512613,
+          "mse_clusterwise_node": 6.8322889259683866,
+          "mse_mixture_node": 12.207511851878593,
+          "mse_oracle_pool": 1.6653925765973308,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 4,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.2461973368871,
+          "mse_global_ridge": 5.516356571720541,
+          "mse_direct_local_head": 5.239231187946298,
+          "mse_community_ridge": 4.942342472297978,
+          "mse_local_head_pool": 30.914742872116665,
+          "mse_grouped_clusterwise": 20.449322927094013,
+          "mse_unsigned_head_pool": 145.07419464740312,
+          "mse_node_head_pool": 5.855629972121447,
+          "mse_clusterwise_comm": 7.614903696184652,
+          "mse_clusterwise_comm_refit": 9.670611029181293,
+          "mse_mixture_comm": 14.076799110757777,
+          "mse_mixture_comm_refit": 17.86662545128307,
+          "mse_mixture_mean": 5.4633426022411165,
+          "mse_clusterwise_node": 7.728416532752104,
+          "mse_mixture_node": 10.003817288847783,
+          "mse_oracle_pool": 1.0691328082789002,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 5,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.235915690293109,
+          "mse_global_ridge": 4.815572544985616,
+          "mse_direct_local_head": 5.016837691875227,
+          "mse_community_ridge": 5.783157274851602,
+          "mse_local_head_pool": 14.236226045729149,
+          "mse_grouped_clusterwise": 25.004869818190226,
+          "mse_unsigned_head_pool": 22.81653450069615,
+          "mse_node_head_pool": 6.8106756614745985,
+          "mse_clusterwise_comm": 9.751588103367794,
+          "mse_clusterwise_comm_refit": 16.644357554559985,
+          "mse_mixture_comm": 9.112250565744748,
+          "mse_mixture_comm_refit": 20.96508982910983,
+          "mse_mixture_mean": 4.921881506086791,
+          "mse_clusterwise_node": 8.498369349154515,
+          "mse_mixture_node": 9.802625299379805,
+          "mse_oracle_pool": 1.4020315114130406,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 6,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.25778341767092144,
+          "mse_global_ridge": 3.8947875034443054,
+          "mse_direct_local_head": 3.722989023847417,
+          "mse_community_ridge": 4.335635147134015,
+          "mse_local_head_pool": 5.863461247195969,
+          "mse_grouped_clusterwise": 11.33750170905844,
+          "mse_unsigned_head_pool": 5.863461247195969,
+          "mse_node_head_pool": 15.577485367008302,
+          "mse_clusterwise_comm": 7.512837865226844,
+          "mse_clusterwise_comm_refit": 9.295287779006626,
+          "mse_mixture_comm": 12.565347118398932,
+          "mse_mixture_comm_refit": 11.557045567182575,
+          "mse_mixture_mean": 4.529754825601361,
+          "mse_clusterwise_node": 6.486321092332043,
+          "mse_mixture_node": 6.383141107494631,
+          "mse_oracle_pool": 1.319040913294789,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        },
+        {
+          "seed": 7,
+          "aligned": false,
+          "labels_per_comm": 2,
+          "n_train": 16,
+          "n_test": 296,
+          "neighbor_purity": 0.2506747479505474,
+          "mse_global_ridge": 3.766395972418533,
+          "mse_direct_local_head": 4.345710540597241,
+          "mse_community_ridge": 5.306184660475415,
+          "mse_local_head_pool": 18.385641309710312,
+          "mse_grouped_clusterwise": 15.399573068233172,
+          "mse_unsigned_head_pool": 27.94150217877654,
+          "mse_node_head_pool": 16.888769276858444,
+          "mse_clusterwise_comm": 9.704878379471882,
+          "mse_clusterwise_comm_refit": 8.231757514780574,
+          "mse_mixture_comm": 8.733866614361416,
+          "mse_mixture_comm_refit": 13.165601648565369,
+          "mse_mixture_mean": 4.647480547492335,
+          "mse_clusterwise_node": 9.759475929266454,
+          "mse_mixture_node": 6.601995797199635,
+          "mse_oracle_pool": 1.4059410929619767,
+          "assign": {
+            "head_pool": NaN,
+            "clusterwise": NaN,
+            "mixture": NaN,
+            "grouped": NaN
+          }
+        }
+      ]
+    }
+  ]
+}
