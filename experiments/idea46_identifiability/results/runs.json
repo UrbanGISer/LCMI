@@ -1,0 +1,634 @@
+[
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.2018582288560558,
+      "slope_right": 1.3230052804924206,
+      "coef_gap": 0.22585703578543054,
+      "overlap_pred_rmse": 0.09992679836162925,
+      "cmi_left": 1.0863698013584249,
+      "cmi_right": 1.0616569839028196
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.6778868075191535,
+      "slope_right": 2.3067718094039606,
+      "slope_gap": 2.984658616923114,
+      "proj_slope_left": -0.6226904543799394,
+      "proj_slope_right": 2.178647748353581,
+      "support_overlap_frac": 0.025,
+      "cmi_left": 0.2113331234685985,
+      "cmi_right": 0.8806065516215674,
+      "gap_nodes": 4,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -0.9116254254521535,
+      "x2_right": -0.848420229564151,
+      "x2_gap": 0.06320519588800255,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.6878005161548288,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": -0.2327879226006856,
+      "pure_pos_slope": 1.2959996686549458,
+      "pure_neg_slope": -0.8088597234305651,
+      "mixed_cmi": 0.02692002918412192,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.363088633299521,
+      "slope_neg": -1.3789251109479135,
+      "cmi_pos": 1.36022652408252,
+      "cmi_neg": 1.3301644648226403,
+      "cmi_gap": 0.030062059259879703,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  },
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.3209415787558727,
+      "slope_right": 1.1956800626338469,
+      "coef_gap": 0.1304886562905365,
+      "overlap_pred_rmse": 0.056139214837857145,
+      "cmi_left": 1.044274156043029,
+      "cmi_right": 1.3067123857223146
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.5665611053080245,
+      "slope_right": 2.7737852483527736,
+      "slope_gap": 3.3403463536607982,
+      "proj_slope_left": -0.8138645430825752,
+      "proj_slope_right": 2.6769353384363255,
+      "support_overlap_frac": 0.0,
+      "cmi_left": 0.13145293818613382,
+      "cmi_right": 1.3728393646958186,
+      "gap_nodes": 2,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -0.7881481381334278,
+      "x2_right": -0.7234972514201139,
+      "x2_gap": 0.06465088671331387,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.9333201404210391,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": 0.04548428664032851,
+      "pure_pos_slope": 1.1752193719370054,
+      "pure_neg_slope": -0.8676275078525932,
+      "mixed_cmi": 0.0009671071753228228,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.2399156029910445,
+      "slope_neg": -1.1483493679695531,
+      "cmi_pos": 1.4765974275265097,
+      "cmi_neg": 1.2208066630214034,
+      "cmi_gap": 0.2557907645051063,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  },
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.3116821253487683,
+      "slope_right": 1.3515983507080218,
+      "coef_gap": 0.16315451264720013,
+      "overlap_pred_rmse": 0.14410381654436646,
+      "cmi_left": 1.202350146233738,
+      "cmi_right": 1.1273798040443683
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.5630211128573999,
+      "slope_right": 2.5175767568143512,
+      "slope_gap": 3.080597869671751,
+      "proj_slope_left": -0.34606269304735215,
+      "proj_slope_right": 2.497259296789605,
+      "support_overlap_frac": 0.025,
+      "cmi_left": 0.14882771711567608,
+      "cmi_right": 1.0050926035242178,
+      "gap_nodes": 3,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -0.740953863637306,
+      "x2_right": -0.838329049871686,
+      "x2_gap": 0.09737518623438002,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.8637434468914197,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": 0.04901450979131671,
+      "pure_pos_slope": 1.4535557164016828,
+      "pure_neg_slope": -0.6198011862000619,
+      "mixed_cmi": 0.0011715750322184955,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.2828498295426456,
+      "slope_neg": -1.3078663611569077,
+      "cmi_pos": 1.4718162264382477,
+      "cmi_neg": 1.423247835109113,
+      "cmi_gap": 0.04856839132913482,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  },
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.3576591757548717,
+      "slope_right": 1.4182514651955616,
+      "coef_gap": 0.15368520025603272,
+      "overlap_pred_rmse": 0.12791743731969352,
+      "cmi_left": 1.5248664635156428,
+      "cmi_right": 1.035338141505622
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.5961035444232969,
+      "slope_right": 2.9104705190313607,
+      "slope_gap": 3.5065740634546576,
+      "proj_slope_left": -0.5565721354990542,
+      "proj_slope_right": 2.8197552931098873,
+      "support_overlap_frac": 0.025,
+      "cmi_left": 0.17216457151725476,
+      "cmi_right": 1.30507729571436,
+      "gap_nodes": 3,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -0.7312727299543409,
+      "x2_right": -0.8346192443152228,
+      "x2_gap": 0.10334651436088194,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.49029895577173427,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": 0.20738624019948376,
+      "pure_pos_slope": 1.2257713442089837,
+      "pure_neg_slope": -0.7588764923072111,
+      "mixed_cmi": 0.014669116324883465,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.0882888020574812,
+      "slope_neg": -1.15393808195418,
+      "cmi_pos": 1.1590612497464277,
+      "cmi_neg": 1.1053337184114629,
+      "cmi_gap": 0.05372753133496477,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  },
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.2532657759449557,
+      "slope_right": 1.2092948166228419,
+      "coef_gap": 0.11777020426501192,
+      "overlap_pred_rmse": 0.12930503008520733,
+      "cmi_left": 1.5006073826831743,
+      "cmi_right": 1.1747133018844957
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.5079152172693221,
+      "slope_right": 2.6572929823421685,
+      "slope_gap": 3.1652081996114907,
+      "proj_slope_left": -0.4613608641968249,
+      "proj_slope_right": 2.4996803945953308,
+      "support_overlap_frac": 0.0,
+      "cmi_left": 0.17541570516659805,
+      "cmi_right": 0.9932617514858186,
+      "gap_nodes": 1,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -0.8337596394203741,
+      "x2_right": -0.7296548236516515,
+      "x2_gap": 0.10410481576872266,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.9242362872678054,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": -0.25850759646705357,
+      "pure_pos_slope": 1.2807414146730542,
+      "pure_neg_slope": -0.8842719531087638,
+      "mixed_cmi": 0.023883444421665425,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.2673363294745943,
+      "slope_neg": -1.229944450189005,
+      "cmi_pos": 1.3724157006833766,
+      "cmi_neg": 1.3462497824546313,
+      "cmi_gap": 0.026165918228745255,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  },
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.2476242408337728,
+      "slope_right": 1.1494176274105001,
+      "coef_gap": 0.2775857596223906,
+      "overlap_pred_rmse": 0.27591773987500806,
+      "cmi_left": 1.5033949429097526,
+      "cmi_right": 1.5005325403026704
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.5121902078750876,
+      "slope_right": 2.8490399680514713,
+      "slope_gap": 3.361230175926559,
+      "proj_slope_left": -0.43024134820759974,
+      "proj_slope_right": 2.6426727885955295,
+      "support_overlap_frac": 0.0,
+      "cmi_left": 0.19571368598495847,
+      "cmi_right": 1.1315279701375505,
+      "gap_nodes": 5,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -0.6631811077212715,
+      "x2_right": -0.7215705188937527,
+      "x2_gap": 0.0583894111724812,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.7813510583888217,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": -0.1576793001826049,
+      "pure_pos_slope": 1.1601354778937554,
+      "pure_neg_slope": -0.7329691824725642,
+      "mixed_cmi": 0.00979847130635778,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.2576462309256988,
+      "slope_neg": -1.2415745518269217,
+      "cmi_pos": 1.3159046141451154,
+      "cmi_neg": 1.2819033135593758,
+      "cmi_gap": 0.03400130058573958,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  },
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.3416002691560036,
+      "slope_right": 1.376092413786802,
+      "coef_gap": 0.07702177572276851,
+      "overlap_pred_rmse": 0.06704450755870747,
+      "cmi_left": 1.7195242447665628,
+      "cmi_right": 1.5508369920622247
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.8125980777042765,
+      "slope_right": 2.4255072426737967,
+      "slope_gap": 3.2381053203780734,
+      "proj_slope_left": -0.8373046835628908,
+      "proj_slope_right": 2.620720697506788,
+      "support_overlap_frac": 0.0,
+      "cmi_left": 0.403941693304195,
+      "cmi_right": 0.9888072934615108,
+      "gap_nodes": 4,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -1.1807926497797037,
+      "x2_right": -0.698105720069336,
+      "x2_gap": 0.48268692971036764,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.8248275768020679,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": -0.32649705687096775,
+      "pure_pos_slope": 1.1887483018909895,
+      "pure_neg_slope": -0.8350356492315096,
+      "mixed_cmi": 0.05426547592151934,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.3321474473318242,
+      "slope_neg": -1.2494419605211,
+      "cmi_pos": 1.2931839908617129,
+      "cmi_neg": 1.053010878100083,
+      "cmi_gap": 0.24017311276162978,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  },
+  {
+    "shared_linear": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 3,
+      "slope_left": 1.219347559310542,
+      "slope_right": 1.1796351658364812,
+      "coef_gap": 0.06678605893771228,
+      "overlap_pred_rmse": 0.06515113556291872,
+      "cmi_left": 1.0581072733007788,
+      "cmi_right": 1.312338585724375
+    },
+    "disjoint_support": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "slope_left": -0.7792333158178784,
+      "slope_right": 2.6112067674149526,
+      "slope_gap": 3.390440083232831,
+      "proj_slope_left": -0.6518632102875697,
+      "proj_slope_right": 2.4382723349547635,
+      "support_overlap_frac": 0.025,
+      "cmi_left": 0.1824925985837175,
+      "cmi_right": 1.2498974955059607,
+      "gap_nodes": 2,
+      "obs_match_outside_gap": 0.0
+    },
+    "rank_deficient_overlap": {
+      "rank_left": 3,
+      "rank_right": 3,
+      "rank_overlap": 2,
+      "x2_left": -0.9635467716914589,
+      "x2_right": -0.9704019509657488,
+      "x2_gap": 0.006855179274289913,
+      "overlap_pred_gap_max": 0.0,
+      "overlap_constraint_rank": 2
+    },
+    "rank_deficient_window": {
+      "rank_left": 3,
+      "rank_right": 2,
+      "rank_overlap": 2,
+      "x2_left": -0.8245003755442446,
+      "x2_right_min_norm": 0.0,
+      "right_pred_gap_max": 0.0,
+      "overlap_pred_gap_max": 0.0,
+      "obs_rank": 5,
+      "obs_nullity": 1,
+      "assumed_equality_rank": 6,
+      "assumed_equality_nullity": 0
+    },
+    "mixed_window": {
+      "rank_mixed": 3,
+      "mixed_slope": 0.40767588505176916,
+      "pure_pos_slope": 1.458143799938261,
+      "pure_neg_slope": -0.8699914265238001,
+      "mixed_cmi": 0.05758068866831804,
+      "purity": 0.5
+    },
+    "unsigned_cmi": {
+      "slope_pos": 1.2102955775459034,
+      "slope_neg": -1.1607906305178068,
+      "cmi_pos": 1.2963602985628409,
+      "cmi_neg": 1.1502179588624692,
+      "cmi_gap": 0.1461423397003716,
+      "sign_from_cmi": 0.0
+    },
+    "propagation": {
+      "rank_w1": 3,
+      "rank_w2": 2,
+      "rank_w3": 3,
+      "rank_ov12": 2,
+      "rank_ov23": 2,
+      "obs_rank": 8,
+      "obs_nullity": 1,
+      "overlap_constraint_rank": 4,
+      "w2_x2_slope": 0.0,
+      "w2_free_pred_rmse": 0.0,
+      "x2_sd_w2": 0.0
+    }
+  }
+]
