@@ -1,0 +1,1803 @@
+{
+  "patch": [
+    {
+      "seed": 0,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 6.041666666666667,
+      "purity": 0.8183798623251749,
+      "fixed_depth": {
+        "depth": 3,
+        "val_mse": 0.9464677247586546,
+        "test_mse": 0.9440026235033642,
+        "budget": 3.0
+      },
+      "node_stopping": {
+        "val_mse": 1.0235076498862918,
+        "test_mse": 1.0015885885664493,
+        "budget": 0.0
+      },
+      "ordinary_routing": {
+        "val_mse": 0.9339803602014947,
+        "test_mse": 0.9077026231919899,
+        "budget": 2.8984375,
+        "action_counts": [
+          20.0,
+          40.0,
+          356.0,
+          247.0,
+          290.0,
+          180.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.6612685695612256,
+        "test_mse": 1.003924019703759,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          0.0,
+          168.0,
+          360.0,
+          579.0,
+          45.0
+        ],
+        "mech_actions": {
+          "private": [
+            0.0,
+            0.0,
+            113.0,
+            38.0,
+            137.0,
+            0.0
+          ],
+          "smooth": [
+            0.0,
+            0.0,
+            10.0,
+            150.0,
+            96.0,
+            32.0
+          ],
+          "far": [
+            0.0,
+            0.0,
+            10.0,
+            91.0,
+            178.0,
+            9.0
+          ],
+          "spread": [
+            0.0,
+            0.0,
+            35.0,
+            81.0,
+            168.0,
+            4.0
+          ]
+        },
+        "train_action_hit": 0.41423611111111114
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments",
+          "expand",
+          "expand"
+        ],
+        "val_mse": 0.7923558153284911,
+        "test_mse": 0.9178764964716482,
+        "budget": 3.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.7499651296108528,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "change_agg",
+            "expand",
+            "moments"
+          ],
+          "far": [
+            "moments",
+            "expand",
+            "change_agg"
+          ],
+          "spread": [
+            "moments",
+            "change_agg",
+            "expand"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.05992139620039494,
+      "internal_minus_stopping": 0.002335431137309829,
+      "internal_minus_ordinary": 0.0962213965117692,
+      "internal_minus_static": 0.08604752323211096
+    },
+    {
+      "seed": 1,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 5.802083333333333,
+      "purity": 0.8118539735727236,
+      "fixed_depth": {
+        "depth": 3,
+        "val_mse": 0.7405308339946163,
+        "test_mse": 0.746691097383676,
+        "budget": 3.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7462606945888607,
+        "test_mse": 0.8810545675988816,
+        "budget": 0.4713541666666667
+      },
+      "ordinary_routing": {
+        "val_mse": 0.7787126330751627,
+        "test_mse": 0.7768865635185599,
+        "budget": 2.6328125,
+        "action_counts": [
+          47.0,
+          12.0,
+          721.0,
+          197.0,
+          0.0,
+          81.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.9026079813214465,
+        "test_mse": 0.802114562745988,
+        "budget": 2.0234375,
+        "action_counts": [
+          125.0,
+          3.0,
+          649.0,
+          112.0,
+          0.0,
+          13.0
+        ],
+        "mech_actions": {
+          "private": [
+            12.0,
+            0.0,
+            242.0,
+            9.0,
+            0.0,
+            1.0
+          ],
+          "smooth": [
+            49.0,
+            1.0,
+            63.0,
+            73.0,
+            0.0,
+            4.0
+          ],
+          "far": [
+            50.0,
+            1.0,
+            110.0,
+            22.0,
+            0.0,
+            5.0
+          ],
+          "spread": [
+            14.0,
+            1.0,
+            234.0,
+            8.0,
+            0.0,
+            3.0
+          ]
+        },
+        "train_action_hit": 0.371875
+      },
+      "same_budget_static": {
+        "sequence": [
+          "change_agg",
+          "expand"
+        ],
+        "val_mse": 0.7246365962932727,
+        "test_mse": 0.7710695929013281,
+        "budget": 2.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.529836264169896,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "change_agg",
+            "expand",
+            "expand"
+          ],
+          "far": [
+            "change_agg",
+            "continue",
+            "change_agg"
+          ],
+          "spread": [
+            "moments",
+            "change_agg",
+            "expand"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.05542346536231202,
+      "internal_minus_stopping": -0.07894000485289354,
+      "internal_minus_ordinary": 0.025227999227428133,
+      "internal_minus_static": 0.031044969844659875
+    },
+    {
+      "seed": 2,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 6.192708333333333,
+      "purity": 0.8274635159400784,
+      "fixed_depth": {
+        "depth": 2,
+        "val_mse": 0.7712661990511739,
+        "test_mse": 0.7787674814615638,
+        "budget": 2.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7983340452396448,
+        "test_mse": 0.8238280911552818,
+        "budget": 0.0
+      },
+      "ordinary_routing": {
+        "val_mse": 0.8965428733922569,
+        "test_mse": 0.8994323910161242,
+        "budget": 2.9973958333333335,
+        "action_counts": [
+          1.0,
+          1.0,
+          33.0,
+          792.0,
+          38.0,
+          287.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.5356723235348241,
+        "test_mse": 0.6265631061110812,
+        "budget": 2.9739583333333335,
+        "action_counts": [
+          10.0,
+          23.0,
+          93.0,
+          547.0,
+          152.0,
+          327.0
+        ],
+        "mech_actions": {
+          "private": [
+            0.0,
+            5.0,
+            88.0,
+            132.0,
+            34.0,
+            29.0
+          ],
+          "smooth": [
+            3.0,
+            6.0,
+            0.0,
+            144.0,
+            31.0,
+            104.0
+          ],
+          "far": [
+            7.0,
+            6.0,
+            1.0,
+            142.0,
+            29.0,
+            103.0
+          ],
+          "spread": [
+            0.0,
+            6.0,
+            4.0,
+            129.0,
+            58.0,
+            91.0
+          ]
+        },
+        "train_action_hit": 0.3434027777777778
+      },
+      "same_budget_static": {
+        "sequence": [
+          "continue",
+          "change_agg",
+          "moments"
+        ],
+        "val_mse": 0.7300800831332991,
+        "test_mse": 0.79918986590878,
+        "budget": 3.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.6056369687116698,
+        "sequences": {
+          "private": [
+            "moments"
+          ],
+          "smooth": [
+            "change_agg",
+            "change_agg",
+            "change_agg"
+          ],
+          "far": [
+            "moments",
+            "continue",
+            "change_agg"
+          ],
+          "spread": [
+            "expand",
+            "expand",
+            "change_agg"
+          ]
+        }
+      },
+      "internal_minus_fixed": -0.1522043753504826,
+      "internal_minus_stopping": -0.19726498504420054,
+      "internal_minus_ordinary": -0.2728692849050429,
+      "internal_minus_static": -0.17262675979769881
+    },
+    {
+      "seed": 3,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 6.333333333333333,
+      "purity": 0.7730672250203501,
+      "fixed_depth": {
+        "depth": 0,
+        "val_mse": 0.9743199531864709,
+        "test_mse": 0.7918744034968144,
+        "budget": 0.0
+      },
+      "node_stopping": {
+        "val_mse": 0.9743199531864709,
+        "test_mse": 0.7918744034968144,
+        "budget": 0.0
+      },
+      "ordinary_routing": {
+        "val_mse": 0.9370249321628019,
+        "test_mse": 0.8087118850219029,
+        "budget": 2.6770833333333335,
+        "action_counts": [
+          44.0,
+          81.0,
+          510.0,
+          81.0,
+          355.0,
+          1.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.9576686390994126,
+        "test_mse": 0.8105895484102406,
+        "budget": 2.265625,
+        "action_counts": [
+          104.0,
+          181.0,
+          496.0,
+          101.0,
+          81.0,
+          11.0
+        ],
+        "mech_actions": {
+          "private": [
+            19.0,
+            12.0,
+            210.0,
+            6.0,
+            8.0,
+            0.0
+          ],
+          "smooth": [
+            39.0,
+            49.0,
+            71.0,
+            37.0,
+            24.0,
+            1.0
+          ],
+          "far": [
+            29.0,
+            83.0,
+            54.0,
+            40.0,
+            23.0,
+            8.0
+          ],
+          "spread": [
+            17.0,
+            37.0,
+            161.0,
+            18.0,
+            26.0,
+            2.0
+          ]
+        },
+        "train_action_hit": 0.35208333333333336
+      },
+      "same_budget_static": {
+        "sequence": [],
+        "val_mse": 0.9743199531864709,
+        "test_mse": 0.7918744034968144,
+        "budget": 0.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.6286438887110135,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "continue",
+            "change_agg",
+            "moments"
+          ],
+          "far": [
+            "continue",
+            "expand",
+            "expand"
+          ],
+          "spread": [
+            "continue",
+            "moments",
+            "expand"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.018715144913426185,
+      "internal_minus_stopping": 0.018715144913426185,
+      "internal_minus_ordinary": 0.0018776633883376137,
+      "internal_minus_static": 0.018715144913426185
+    },
+    {
+      "seed": 4,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 5.770833333333333,
+      "purity": 0.8039429826539202,
+      "fixed_depth": {
+        "depth": 3,
+        "val_mse": 0.7859849895150711,
+        "test_mse": 0.9810975799682176,
+        "budget": 3.0
+      },
+      "node_stopping": {
+        "val_mse": 0.798498989475486,
+        "test_mse": 1.0282336263140408,
+        "budget": 2.4401041666666665
+      },
+      "ordinary_routing": {
+        "val_mse": 0.672604348740898,
+        "test_mse": 0.8994375913029642,
+        "budget": 2.4947916666666665,
+        "action_counts": [
+          112.0,
+          9.0,
+          183.0,
+          304.0,
+          433.0,
+          29.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.7396268553563393,
+        "test_mse": 0.8737526537109307,
+        "budget": 2.8229166666666665,
+        "action_counts": [
+          59.0,
+          1.0,
+          15.0,
+          51.0,
+          1001.0,
+          16.0
+        ],
+        "mech_actions": {
+          "private": [
+            6.0,
+            0.0,
+            5.0,
+            5.0,
+            266.0,
+            6.0
+          ],
+          "smooth": [
+            29.0,
+            0.0,
+            6.0,
+            26.0,
+            220.0,
+            0.0
+          ],
+          "far": [
+            7.0,
+            1.0,
+            1.0,
+            13.0,
+            258.0,
+            8.0
+          ],
+          "spread": [
+            17.0,
+            0.0,
+            3.0,
+            7.0,
+            257.0,
+            2.0
+          ]
+        },
+        "train_action_hit": 0.4736111111111111
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments",
+          "expand",
+          "change_agg"
+        ],
+        "val_mse": 0.5798634607423236,
+        "test_mse": 0.8053195821493353,
+        "budget": 3.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.5958447747156508,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "continue",
+            "change_agg",
+            "continue"
+          ],
+          "far": [
+            "moments",
+            "expand",
+            "change_agg"
+          ],
+          "spread": [
+            "moments",
+            "change_agg"
+          ]
+        }
+      },
+      "internal_minus_fixed": -0.10734492625728687,
+      "internal_minus_stopping": -0.1544809726031101,
+      "internal_minus_ordinary": -0.025684937592033497,
+      "internal_minus_static": 0.0684330715615954
+    },
+    {
+      "seed": 5,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 6.0625,
+      "purity": 0.8131479197885447,
+      "fixed_depth": {
+        "depth": 2,
+        "val_mse": 0.5633832186598354,
+        "test_mse": 0.9957064186234277,
+        "budget": 2.0
+      },
+      "node_stopping": {
+        "val_mse": 0.673300898227408,
+        "test_mse": 1.0747888849501102,
+        "budget": 0.0703125
+      },
+      "ordinary_routing": {
+        "val_mse": 0.6996745769012785,
+        "test_mse": 1.0641962208994136,
+        "budget": 2.9921875,
+        "action_counts": [
+          2.0,
+          127.0,
+          72.0,
+          853.0,
+          89.0,
+          8.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.7263350683155343,
+        "test_mse": 1.1172653334098837,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          154.0,
+          70.0,
+          722.0,
+          98.0,
+          108.0
+        ],
+        "mech_actions": {
+          "private": [
+            0.0,
+            33.0,
+            10.0,
+            173.0,
+            69.0,
+            3.0
+          ],
+          "smooth": [
+            0.0,
+            40.0,
+            1.0,
+            193.0,
+            7.0,
+            47.0
+          ],
+          "far": [
+            0.0,
+            32.0,
+            54.0,
+            165.0,
+            14.0,
+            23.0
+          ],
+          "spread": [
+            0.0,
+            49.0,
+            5.0,
+            191.0,
+            8.0,
+            35.0
+          ]
+        },
+        "train_action_hit": 0.30520833333333336
+      },
+      "same_budget_static": {
+        "sequence": [
+          "change_agg",
+          "expand",
+          "change_agg"
+        ],
+        "val_mse": 0.5088068614699289,
+        "test_mse": 0.9983150207263684,
+        "budget": 3.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.8651747027806549,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "expand",
+            "expand",
+            "change_agg"
+          ],
+          "far": [
+            "change_agg",
+            "expand",
+            "change_agg"
+          ],
+          "spread": [
+            "expand",
+            "moments",
+            "expand"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.12155891478645597,
+      "internal_minus_stopping": 0.0424764484597735,
+      "internal_minus_ordinary": 0.053069112510470084,
+      "internal_minus_static": 0.1189503126835153
+    },
+    {
+      "seed": 6,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 6.052083333333333,
+      "purity": 0.8097373835655087,
+      "fixed_depth": {
+        "depth": 0,
+        "val_mse": 0.9924399279959626,
+        "test_mse": 0.8794055269401096,
+        "budget": 0.0
+      },
+      "node_stopping": {
+        "val_mse": 0.9787471429714883,
+        "test_mse": 0.8502813453752303,
+        "budget": 0.14322916666666666
+      },
+      "ordinary_routing": {
+        "val_mse": 1.1381360573111536,
+        "test_mse": 0.9191900928285283,
+        "budget": 2.9791666666666665,
+        "action_counts": [
+          8.0,
+          2.0,
+          271.0,
+          769.0,
+          102.0,
+          0.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 1.1483378702965505,
+        "test_mse": 0.9350430486370869,
+        "budget": 2.3541666666666665,
+        "action_counts": [
+          107.0,
+          4.0,
+          100.0,
+          778.0,
+          22.0,
+          0.0
+        ],
+        "mech_actions": {
+          "private": [
+            15.0,
+            0.0,
+            18.0,
+            225.0,
+            4.0,
+            0.0
+          ],
+          "smooth": [
+            23.0,
+            1.0,
+            13.0,
+            214.0,
+            3.0,
+            0.0
+          ],
+          "far": [
+            57.0,
+            3.0,
+            59.0,
+            96.0,
+            9.0,
+            0.0
+          ],
+          "spread": [
+            12.0,
+            0.0,
+            10.0,
+            243.0,
+            6.0,
+            0.0
+          ]
+        },
+        "train_action_hit": 0.3645833333333333
+      },
+      "same_budget_static": {
+        "sequence": [
+          "expand",
+          "expand"
+        ],
+        "val_mse": 0.9724714418698839,
+        "test_mse": 0.7556266470239926,
+        "budget": 2.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.610369547712163,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "change_agg",
+            "change_agg",
+            "expand"
+          ],
+          "far": [
+            "moments",
+            "continue",
+            "change_agg"
+          ],
+          "spread": [
+            "change_agg",
+            "change_agg",
+            "expand"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.05563752169697722,
+      "internal_minus_stopping": 0.08476170326185661,
+      "internal_minus_ordinary": 0.01585295580855861,
+      "internal_minus_static": 0.17941640161309425
+    },
+    {
+      "seed": 7,
+      "align": "patch",
+      "n": 384,
+      "mean_degree": 5.958333333333333,
+      "purity": 0.8277124857202982,
+      "fixed_depth": {
+        "depth": 3,
+        "val_mse": 0.600647004902716,
+        "test_mse": 0.845364870299602,
+        "budget": 3.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7463425165029854,
+        "test_mse": 0.9175189383354355,
+        "budget": 1.046875
+      },
+      "ordinary_routing": {
+        "val_mse": 0.6784780427149186,
+        "test_mse": 0.8814651488788889,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          16.0,
+          414.0,
+          519.0,
+          5.0,
+          198.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.6882615963238033,
+        "test_mse": 0.763810707931233,
+        "budget": 2.9869791666666665,
+        "action_counts": [
+          2.0,
+          109.0,
+          365.0,
+          536.0,
+          3.0,
+          134.0
+        ],
+        "mech_actions": {
+          "private": [
+            0.0,
+            4.0,
+            184.0,
+            98.0,
+            1.0,
+            1.0
+          ],
+          "smooth": [
+            0.0,
+            51.0,
+            39.0,
+            148.0,
+            0.0,
+            50.0
+          ],
+          "far": [
+            2.0,
+            36.0,
+            13.0,
+            158.0,
+            0.0,
+            76.0
+          ],
+          "spread": [
+            0.0,
+            18.0,
+            129.0,
+            132.0,
+            2.0,
+            7.0
+          ]
+        },
+        "train_action_hit": 0.44166666666666665
+      },
+      "same_budget_static": {
+        "sequence": [
+          "expand",
+          "change_agg",
+          "change_agg"
+        ],
+        "val_mse": 0.5136552421607905,
+        "test_mse": 0.7712818353749054,
+        "budget": 3.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.5847374905129671,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "continue",
+            "moments",
+            "expand"
+          ],
+          "far": [
+            "expand",
+            "change_agg",
+            "change_agg"
+          ],
+          "spread": [
+            "expand",
+            "expand",
+            "change_agg"
+          ]
+        }
+      },
+      "internal_minus_fixed": -0.08155416236836899,
+      "internal_minus_stopping": -0.15370823040420256,
+      "internal_minus_ordinary": -0.11765444094765598,
+      "internal_minus_static": -0.0074711274436723984
+    }
+  ],
+  "random": [
+    {
+      "seed": 0,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 6.041666666666667,
+      "purity": 0.233459277990528,
+      "fixed_depth": {
+        "depth": 3,
+        "val_mse": 0.9249994180083873,
+        "test_mse": 0.9420787161038836,
+        "budget": 3.0
+      },
+      "node_stopping": {
+        "val_mse": 0.9269108229033551,
+        "test_mse": 1.0413281888572468,
+        "budget": 1.5416666666666667
+      },
+      "ordinary_routing": {
+        "val_mse": 0.9941505120006874,
+        "test_mse": 0.9785637984335195,
+        "budget": 2.8255208333333335,
+        "action_counts": [
+          60.0,
+          272.0,
+          209.0,
+          363.0,
+          67.0,
+          174.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.9278932467639506,
+        "test_mse": 0.9440775708431413,
+        "budget": 2.984375,
+        "action_counts": [
+          3.0,
+          212.0,
+          16.0,
+          601.0,
+          13.0,
+          304.0
+        ],
+        "mech_actions": {
+          "private": [
+            1.0,
+            46.0,
+            5.0,
+            135.0,
+            2.0,
+            71.0
+          ],
+          "smooth": [
+            0.0,
+            56.0,
+            6.0,
+            153.0,
+            2.0,
+            83.0
+          ],
+          "far": [
+            2.0,
+            54.0,
+            2.0,
+            155.0,
+            7.0,
+            72.0
+          ],
+          "spread": [
+            0.0,
+            56.0,
+            3.0,
+            158.0,
+            2.0,
+            78.0
+          ]
+        },
+        "train_action_hit": 0.240625
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments",
+          "continue"
+        ],
+        "val_mse": 0.8581122006856774,
+        "test_mse": 0.9361236133310099,
+        "budget": 2.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.7881371373352754,
+        "sequences": {
+          "private": [
+            "moments"
+          ],
+          "smooth": [
+            "change_agg",
+            "continue",
+            "moments"
+          ],
+          "far": [
+            "change_agg",
+            "moments"
+          ],
+          "spread": [
+            "moments",
+            "change_agg"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.0019988547392576494,
+      "internal_minus_stopping": -0.0972506180141055,
+      "internal_minus_ordinary": -0.03448622759037823,
+      "internal_minus_static": 0.007953957512131349
+    },
+    {
+      "seed": 1,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 5.802083333333333,
+      "purity": 0.2531056111134236,
+      "fixed_depth": {
+        "depth": 2,
+        "val_mse": 0.6771915118330722,
+        "test_mse": 0.6593555336351123,
+        "budget": 2.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7019255019455192,
+        "test_mse": 0.758963096995446,
+        "budget": 1.4140625
+      },
+      "ordinary_routing": {
+        "val_mse": 0.7311526137001988,
+        "test_mse": 0.7569075973617144,
+        "budget": 2.8802083333333335,
+        "action_counts": [
+          45.0,
+          501.0,
+          52.0,
+          35.0,
+          12.0,
+          506.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.7092563215463918,
+        "test_mse": 0.8189700363277511,
+        "budget": 2.2760416666666665,
+        "action_counts": [
+          153.0,
+          582.0,
+          22.0,
+          1.0,
+          125.0,
+          144.0
+        ],
+        "mech_actions": {
+          "private": [
+            43.0,
+            151.0,
+            5.0,
+            0.0,
+            23.0,
+            43.0
+          ],
+          "smooth": [
+            34.0,
+            134.0,
+            5.0,
+            0.0,
+            38.0,
+            46.0
+          ],
+          "far": [
+            38.0,
+            145.0,
+            5.0,
+            1.0,
+            29.0,
+            37.0
+          ],
+          "spread": [
+            38.0,
+            152.0,
+            7.0,
+            0.0,
+            35.0,
+            18.0
+          ]
+        },
+        "train_action_hit": 0.2048611111111111
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments",
+          "expand"
+        ],
+        "val_mse": 0.6423713290144462,
+        "test_mse": 0.7160327750604126,
+        "budget": 2.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.583985769156001,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "continue",
+            "moments",
+            "change_agg"
+          ],
+          "far": [
+            "continue"
+          ],
+          "spread": [
+            "change_agg",
+            "continue",
+            "moments"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.15961450269263877,
+      "internal_minus_stopping": 0.060006939332305165,
+      "internal_minus_ordinary": 0.06206243896603669,
+      "internal_minus_static": 0.10293726126733849
+    },
+    {
+      "seed": 2,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 6.192708333333333,
+      "purity": 0.26925200089262585,
+      "fixed_depth": {
+        "depth": 0,
+        "val_mse": 0.6723254669652363,
+        "test_mse": 0.8296186525504895,
+        "budget": 0.0
+      },
+      "node_stopping": {
+        "val_mse": 0.6445792912285305,
+        "test_mse": 0.7959397143874613,
+        "budget": 0.1015625
+      },
+      "ordinary_routing": {
+        "val_mse": 0.7393056076145184,
+        "test_mse": 0.7812574681935689,
+        "budget": 2.9817708333333335,
+        "action_counts": [
+          7.0,
+          117.0,
+          10.0,
+          575.0,
+          0.0,
+          443.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.6915823229609025,
+        "test_mse": 0.7313180829272651,
+        "budget": 2.3697916666666665,
+        "action_counts": [
+          137.0,
+          67.0,
+          0.0,
+          366.0,
+          0.0,
+          477.0
+        ],
+        "mech_actions": {
+          "private": [
+            38.0,
+            23.0,
+            0.0,
+            92.0,
+            0.0,
+            106.0
+          ],
+          "smooth": [
+            33.0,
+            15.0,
+            0.0,
+            103.0,
+            0.0,
+            136.0
+          ],
+          "far": [
+            35.0,
+            15.0,
+            0.0,
+            89.0,
+            0.0,
+            129.0
+          ],
+          "spread": [
+            31.0,
+            14.0,
+            0.0,
+            82.0,
+            0.0,
+            106.0
+          ]
+        },
+        "train_action_hit": 0.30694444444444446
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments"
+        ],
+        "val_mse": 0.6691793561875761,
+        "test_mse": 0.8356937500885318,
+        "budget": 1.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.6003865227190238,
+        "sequences": {
+          "private": [
+            "moments"
+          ],
+          "smooth": [
+            "continue",
+            "change_agg",
+            "change_agg"
+          ],
+          "far": [
+            "change_agg",
+            "change_agg",
+            "change_agg"
+          ],
+          "spread": []
+        }
+      },
+      "internal_minus_fixed": -0.09830056962322442,
+      "internal_minus_stopping": -0.06462163146019617,
+      "internal_minus_ordinary": -0.049939385266303815,
+      "internal_minus_static": -0.10437566716126667
+    },
+    {
+      "seed": 3,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 6.333333333333333,
+      "purity": 0.24405392784299032,
+      "fixed_depth": {
+        "depth": 0,
+        "val_mse": 0.8041227748422648,
+        "test_mse": 0.7220966028489556,
+        "budget": 0.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7863693829446963,
+        "test_mse": 0.7682035341022064,
+        "budget": 0.109375
+      },
+      "ordinary_routing": {
+        "val_mse": 1.0321418346898112,
+        "test_mse": 0.8168661798870617,
+        "budget": 2.9166666666666665,
+        "action_counts": [
+          25.0,
+          349.0,
+          49.0,
+          716.0,
+          5.0,
+          1.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 1.0802283592008604,
+        "test_mse": 0.8387460690292121,
+        "budget": 2.671875,
+        "action_counts": [
+          64.0,
+          413.0,
+          123.0,
+          465.0,
+          0.0,
+          25.0
+        ],
+        "mech_actions": {
+          "private": [
+            10.0,
+            105.0,
+            32.0,
+            119.0,
+            0.0,
+            11.0
+          ],
+          "smooth": [
+            19.0,
+            91.0,
+            25.0,
+            101.0,
+            0.0,
+            1.0
+          ],
+          "far": [
+            20.0,
+            118.0,
+            41.0,
+            121.0,
+            0.0,
+            4.0
+          ],
+          "spread": [
+            15.0,
+            99.0,
+            25.0,
+            124.0,
+            0.0,
+            9.0
+          ]
+        },
+        "train_action_hit": 0.36493055555555554
+      },
+      "same_budget_static": {
+        "sequence": [],
+        "val_mse": 0.8041227748422648,
+        "test_mse": 0.7220966028489556,
+        "budget": 0.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.538735557495388,
+        "sequences": {
+          "private": [
+            "moments"
+          ],
+          "smooth": [
+            "change_agg",
+            "change_agg",
+            "continue"
+          ],
+          "far": [
+            "continue",
+            "change_agg",
+            "change_agg"
+          ],
+          "spread": [
+            "expand",
+            "expand",
+            "expand"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.11664946618025651,
+      "internal_minus_stopping": 0.07054253492700568,
+      "internal_minus_ordinary": 0.021879889142150444,
+      "internal_minus_static": 0.11664946618025651
+    },
+    {
+      "seed": 4,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 5.770833333333333,
+      "purity": 0.24219867950336696,
+      "fixed_depth": {
+        "depth": 2,
+        "val_mse": 0.7047037094759677,
+        "test_mse": 0.7869561284343457,
+        "budget": 2.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7209269725546089,
+        "test_mse": 0.7144684174785685,
+        "budget": 0.0
+      },
+      "ordinary_routing": {
+        "val_mse": 0.7473027085337015,
+        "test_mse": 0.8305984667593019,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          64.0,
+          0.0,
+          727.0,
+          0.0,
+          361.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.7543009738012816,
+        "test_mse": 0.8049102417575509,
+        "budget": 2.0755208333333335,
+        "action_counts": [
+          199.0,
+          99.0,
+          0.0,
+          409.0,
+          0.0,
+          289.0
+        ],
+        "mech_actions": {
+          "private": [
+            46.0,
+            31.0,
+            0.0,
+            95.0,
+            0.0,
+            73.0
+          ],
+          "smooth": [
+            47.0,
+            24.0,
+            0.0,
+            102.0,
+            0.0,
+            79.0
+          ],
+          "far": [
+            43.0,
+            20.0,
+            0.0,
+            87.0,
+            0.0,
+            61.0
+          ],
+          "spread": [
+            63.0,
+            24.0,
+            0.0,
+            125.0,
+            0.0,
+            76.0
+          ]
+        },
+        "train_action_hit": 0.25069444444444444
+      },
+      "same_budget_static": {
+        "sequence": [
+          "continue",
+          "change_agg"
+        ],
+        "val_mse": 0.6925616060090076,
+        "test_mse": 0.8233524894389397,
+        "budget": 2.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.6639319598684116,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "change_agg",
+            "continue",
+            "change_agg"
+          ],
+          "far": [
+            "expand",
+            "change_agg",
+            "change_agg"
+          ],
+          "spread": [
+            "moments",
+            "expand",
+            "continue"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.01795411332320518,
+      "internal_minus_stopping": 0.0904418242789824,
+      "internal_minus_ordinary": -0.025688225001751053,
+      "internal_minus_static": -0.0184422476813888
+    },
+    {
+      "seed": 5,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 6.0625,
+      "purity": 0.24616682507307508,
+      "fixed_depth": {
+        "depth": 0,
+        "val_mse": 0.7520536845160204,
+        "test_mse": 1.00203707595777,
+        "budget": 0.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7097681352550878,
+        "test_mse": 0.9920570879339473,
+        "budget": 0.8958333333333334
+      },
+      "ordinary_routing": {
+        "val_mse": 0.827900067819491,
+        "test_mse": 0.9756020365103711,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          0.0,
+          0.0,
+          283.0,
+          74.0,
+          795.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.777130190746717,
+        "test_mse": 0.9774230877918056,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          36.0,
+          0.0,
+          237.0,
+          166.0,
+          713.0
+        ],
+        "mech_actions": {
+          "private": [
+            0.0,
+            13.0,
+            0.0,
+            69.0,
+            36.0,
+            155.0
+          ],
+          "smooth": [
+            0.0,
+            5.0,
+            0.0,
+            55.0,
+            45.0,
+            174.0
+          ],
+          "far": [
+            0.0,
+            6.0,
+            0.0,
+            61.0,
+            49.0,
+            208.0
+          ],
+          "spread": [
+            0.0,
+            12.0,
+            0.0,
+            52.0,
+            36.0,
+            176.0
+          ]
+        },
+        "train_action_hit": 0.45694444444444443
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments"
+        ],
+        "val_mse": 0.7302217786645999,
+        "test_mse": 1.0146398825060794,
+        "budget": 1.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.7716212426876972,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "change_agg",
+            "change_agg",
+            "moments"
+          ],
+          "far": [
+            "change_agg",
+            "moments",
+            "expand"
+          ],
+          "spread": [
+            "moments",
+            "continue"
+          ]
+        }
+      },
+      "internal_minus_fixed": -0.024613988165964273,
+      "internal_minus_stopping": -0.014634000142141668,
+      "internal_minus_ordinary": 0.0018210512814345048,
+      "internal_minus_static": -0.03721679471427375
+    },
+    {
+      "seed": 6,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 6.052083333333333,
+      "purity": 0.2653984542656418,
+      "fixed_depth": {
+        "depth": 0,
+        "val_mse": 0.8068339047458009,
+        "test_mse": 0.9249846644741698,
+        "budget": 0.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7898747484244801,
+        "test_mse": 1.0441975514801367,
+        "budget": 1.3828125
+      },
+      "ordinary_routing": {
+        "val_mse": 0.8341723246348722,
+        "test_mse": 0.9743348171628475,
+        "budget": 2.9895833333333335,
+        "action_counts": [
+          2.0,
+          1.0,
+          2.0,
+          759.0,
+          1.0,
+          385.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.8362724038167106,
+        "test_mse": 0.9815943427112849,
+        "budget": 2.6666666666666665,
+        "action_counts": [
+          63.0,
+          4.0,
+          0.0,
+          376.0,
+          64.0,
+          580.0
+        ],
+        "mech_actions": {
+          "private": [
+            15.0,
+            1.0,
+            0.0,
+            93.0,
+            16.0,
+            145.0
+          ],
+          "smooth": [
+            17.0,
+            1.0,
+            0.0,
+            99.0,
+            14.0,
+            146.0
+          ],
+          "far": [
+            17.0,
+            1.0,
+            0.0,
+            100.0,
+            18.0,
+            155.0
+          ],
+          "spread": [
+            14.0,
+            1.0,
+            0.0,
+            84.0,
+            16.0,
+            134.0
+          ]
+        },
+        "train_action_hit": 0.3628472222222222
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments"
+        ],
+        "val_mse": 0.7944164224056003,
+        "test_mse": 0.9207689443922827,
+        "budget": 1.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.6802264887710394,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "change_agg",
+            "expand",
+            "change_agg"
+          ],
+          "far": [
+            "expand",
+            "change_agg",
+            "change_agg"
+          ],
+          "spread": [
+            "moments"
+          ]
+        }
+      },
+      "internal_minus_fixed": 0.056609678237115046,
+      "internal_minus_stopping": -0.06260320876885184,
+      "internal_minus_ordinary": 0.00725952554843734,
+      "internal_minus_static": 0.06082539831900213
+    },
+    {
+      "seed": 7,
+      "align": "random",
+      "n": 384,
+      "mean_degree": 5.958333333333333,
+      "purity": 0.2415652995731121,
+      "fixed_depth": {
+        "depth": 2,
+        "val_mse": 0.8093859955242593,
+        "test_mse": 0.5791792355398208,
+        "budget": 2.0
+      },
+      "node_stopping": {
+        "val_mse": 0.7670166577282663,
+        "test_mse": 0.6461113010904876,
+        "budget": 0.5859375
+      },
+      "ordinary_routing": {
+        "val_mse": 0.9058126166480263,
+        "test_mse": 0.5817158263260518,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          0.0,
+          0.0,
+          1116.0,
+          0.0,
+          36.0
+        ]
+      },
+      "internal_controller": {
+        "val_mse": 0.9183709375416125,
+        "test_mse": 0.5743986222706106,
+        "budget": 3.0,
+        "action_counts": [
+          0.0,
+          6.0,
+          0.0,
+          734.0,
+          153.0,
+          259.0
+        ],
+        "mech_actions": {
+          "private": [
+            0.0,
+            1.0,
+            0.0,
+            178.0,
+            46.0,
+            60.0
+          ],
+          "smooth": [
+            0.0,
+            1.0,
+            0.0,
+            183.0,
+            34.0,
+            55.0
+          ],
+          "far": [
+            0.0,
+            1.0,
+            0.0,
+            187.0,
+            38.0,
+            92.0
+          ],
+          "spread": [
+            0.0,
+            3.0,
+            0.0,
+            186.0,
+            35.0,
+            52.0
+          ]
+        },
+        "train_action_hit": 0.36354166666666665
+      },
+      "same_budget_static": {
+        "sequence": [
+          "moments",
+          "expand"
+        ],
+        "val_mse": 0.7941646629655703,
+        "test_mse": 0.567749381231086,
+        "budget": 2.0
+      },
+      "mechanism_oracle": {
+        "test_mse": 0.4827296213362385,
+        "sequences": {
+          "private": [],
+          "smooth": [
+            "continue",
+            "moments"
+          ],
+          "far": [
+            "moments",
+            "change_agg",
+            "change_agg"
+          ],
+          "spread": [
+            "moments"
+          ]
+        }
+      },
+      "internal_minus_fixed": -0.004780613269210199,
+      "internal_minus_stopping": -0.07171267881987708,
+      "internal_minus_ordinary": -0.007317204055441229,
+      "internal_minus_static": 0.006649241039524578
+    }
+  ]
+}
