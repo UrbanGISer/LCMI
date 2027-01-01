@@ -1,0 +1,618 @@
+{
+  "seeds": 8,
+  "shifts": {
+    "id": {
+      "attribute_only": {
+        "mean": 0.17959413184337025,
+        "std": 0.025902772325481414
+      },
+      "linear_gnn": {
+        "mean": 0.15394115898590077,
+        "std": 0.023678552888876964
+      },
+      "mlp_gnn": {
+        "mean": 0.15948319806896827,
+        "std": 0.023057319306625274
+      },
+      "structure_only": {
+        "mean": 0.13803277263857466,
+        "std": 0.0190778625027151
+      },
+      "structure_first": {
+        "mean": 0.13826116032568547,
+        "std": 0.019052867387135814
+      }
+    },
+    "weak": {
+      "attribute_only": {
+        "mean": 0.6730269295698675,
+        "std": 0.29993481274261535
+      },
+      "linear_gnn": {
+        "mean": 0.5087596704678473,
+        "std": 0.32473297244710597
+      },
+      "mlp_gnn": {
+        "mean": 0.43305014236657546,
+        "std": 0.22803334771271028
+      },
+      "structure_only": {
+        "mean": 0.13252540272229,
+        "std": 0.017614253489933247
+      },
+      "structure_first": {
+        "mean": 0.132416967212119,
+        "std": 0.01763617081849133
+      }
+    },
+    "none": {
+      "attribute_only": {
+        "mean": 1.1596312036703535,
+        "std": 0.6755064865037533
+      },
+      "linear_gnn": {
+        "mean": 0.880530046937189,
+        "std": 0.7399902578551686
+      },
+      "mlp_gnn": {
+        "mean": 0.7756861431757966,
+        "std": 0.5544689565921385
+      },
+      "structure_only": {
+        "mean": 0.130316406863631,
+        "std": 0.013376497104007295
+      },
+      "structure_first": {
+        "mean": 0.13017012112122872,
+        "std": 0.013165715677402485
+      }
+    },
+    "reverse": {
+      "attribute_only": {
+        "mean": 4.2680288382542075,
+        "std": 2.740440834555666
+      },
+      "linear_gnn": {
+        "mean": 3.3191424200018926,
+        "std": 2.905400112391477
+      },
+      "mlp_gnn": {
+        "mean": 2.52971298234771,
+        "std": 1.6574396121762607
+      },
+      "structure_only": {
+        "mean": 0.11359436838001533,
+        "std": 0.012369032677225352
+      },
+      "structure_first": {
+        "mean": 0.1134992347258974,
+        "std": 0.012355691057466556
+      }
+    }
+  },
+  "cases": {
+    "shortcut": {
+      "attribute_only": {
+        "mean": 0.17624758884486122,
+        "std": 0.02382233023800908
+      },
+      "linear_gnn": {
+        "mean": 0.14463196021690655,
+        "std": 0.016294020998013133
+      },
+      "mlp_gnn": {
+        "mean": 0.1558346577526139,
+        "std": 0.016935469365615012
+      },
+      "structure_only": {
+        "mean": 0.13439677001325828,
+        "std": 0.016722046161256308
+      },
+      "structure_first": {
+        "mean": 0.1346343002104131,
+        "std": 0.016398745815901537
+      },
+      "local_structure_first": {
+        "mean": 0.13581334128965164,
+        "std": 0.015028550490887256
+      },
+      "use_attr_rate": 0.25,
+      "purity": {
+        "mean": 0.984375,
+        "std": 0.04419417382415922
+      },
+      "cmi_attr": {
+        "mean": 0.8762050335786862,
+        "std": 0.3367847609038456
+      },
+      "cmi_struct": {
+        "mean": 1.0398235273057446,
+        "std": 0.3344819483773899
+      },
+      "cmi_attr_given_struct": {
+        "mean": 0.009230480292530638,
+        "std": 0.006666299821947487
+      },
+      "cmi_struct_given_attr": {
+        "mean": 0.1718262717629686,
+        "std": 0.04755712922519917
+      },
+      "local_cmi_attr_given_struct": {
+        "mean": 0.054986545766348253,
+        "std": 0.013417969203677759
+      },
+      "local_cmi_struct_given_attr": {
+        "mean": 0.17528383219294408,
+        "std": 0.040663633768205004
+      },
+      "local_head_attr_share": {
+        "mean": 0.12013255739122017,
+        "std": 0.03550703684777783
+      },
+      "gnn_raw_mass": {
+        "mean": 0.34996800302528835,
+        "std": 0.15615697173325338
+      },
+      "gnn_hop_mass": {
+        "mean": 1.2730909936675172,
+        "std": 0.2973151057035975
+      }
+    },
+    "graph_signal": {
+      "attribute_only": {
+        "mean": 0.6273935240918977,
+        "std": 0.2579509697986953
+      },
+      "linear_gnn": {
+        "mean": 0.16360537563654445,
+        "std": 0.025862871937670603
+      },
+      "mlp_gnn": {
+        "mean": 0.17310100059111966,
+        "std": 0.02838424562709974
+      },
+      "structure_only": {
+        "mean": 0.1302907646333571,
+        "std": 0.008322979428911303
+      },
+      "structure_first": {
+        "mean": 0.1293312855711437,
+        "std": 0.007967662805351433
+      },
+      "local_structure_first": {
+        "mean": 0.1308822784533444,
+        "std": 0.008974044029109245
+      },
+      "use_attr_rate": 0.5,
+      "purity": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "cmi_attr": {
+        "mean": 0.2389199367549858,
+        "std": 0.1337194749250204
+      },
+      "cmi_struct": {
+        "mean": 1.020844039033083,
+        "std": 0.2929853826370058
+      },
+      "cmi_attr_given_struct": {
+        "mean": 0.01135737949826758,
+        "std": 0.0071249658367283876
+      },
+      "cmi_struct_given_attr": {
+        "mean": 0.7932233308095521,
+        "std": 0.16373306869299722
+      },
+      "local_cmi_attr_given_struct": {
+        "mean": 0.05675596971968143,
+        "std": 0.02042304798688575
+      },
+      "local_cmi_struct_given_attr": {
+        "mean": 0.7306555838859983,
+        "std": 0.1403867628513435
+      },
+      "local_head_attr_share": {
+        "mean": 0.04572014408550957,
+        "std": 0.008103692236126435
+      },
+      "gnn_raw_mass": {
+        "mean": 0.12159325608812926,
+        "std": 0.04997153378448049
+      },
+      "gnn_hop_mass": {
+        "mean": 2.0539138252040714,
+        "std": 0.8262062927358587
+      }
+    },
+    "attribute_signal": {
+      "attribute_only": {
+        "mean": 0.16884960681756145,
+        "std": 0.021643912754913675
+      },
+      "linear_gnn": {
+        "mean": 0.16889379409805927,
+        "std": 0.021600029614535648
+      },
+      "mlp_gnn": {
+        "mean": 0.1709167620495649,
+        "std": 0.021772784041709587
+      },
+      "structure_only": {
+        "mean": 1.0879847331178878,
+        "std": 0.08905731513754635
+      },
+      "structure_first": {
+        "mean": 0.18278921982646867,
+        "std": 0.022424064824813312
+      },
+      "local_structure_first": {
+        "mean": 0.19349397163589677,
+        "std": 0.02829495593591841
+      },
+      "use_attr_rate": 1.0,
+      "purity": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "cmi_attr": {
+        "mean": 0.9905821351946729,
+        "std": 0.056742686753195416
+      },
+      "cmi_struct": {
+        "mean": 0.034567264535690735,
+        "std": 0.0067000479417706725
+      },
+      "cmi_attr_given_struct": {
+        "mean": 0.998633337552649,
+        "std": 0.05644514900280479
+      },
+      "cmi_struct_given_attr": {
+        "mean": 0.04257808494560365,
+        "std": 0.015234582693243617
+      },
+      "local_cmi_attr_given_struct": {
+        "mean": 1.0438252106877197,
+        "std": 0.06784022902225666
+      },
+      "local_cmi_struct_given_attr": {
+        "mean": 0.05721534891350227,
+        "std": 0.013346317600865682
+      },
+      "local_head_attr_share": {
+        "mean": 0.49348601746797954,
+        "std": 0.052203772729773244
+      },
+      "gnn_raw_mass": {
+        "mean": 0.9777946781176551,
+        "std": 0.043467552174428305
+      },
+      "gnn_hop_mass": {
+        "mean": 0.5711342917176994,
+        "std": 0.2814489241714915
+      }
+    },
+    "complementary": {
+      "attribute_only": {
+        "mean": 0.6864727963528715,
+        "std": 0.12165612120853293
+      },
+      "linear_gnn": {
+        "mean": 0.20995823430134344,
+        "std": 0.018617575720040327
+      },
+      "mlp_gnn": {
+        "mean": 0.2297595748907867,
+        "std": 0.03469507899083242
+      },
+      "structure_only": {
+        "mean": 1.0910409236503233,
+        "std": 0.12331041919524223
+      },
+      "structure_first": {
+        "mean": 0.21984485560555353,
+        "std": 0.03308762077497668
+      },
+      "local_structure_first": {
+        "mean": 0.22442195778894905,
+        "std": 0.03328744981436268
+      },
+      "use_attr_rate": 1.0,
+      "purity": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "cmi_attr": {
+        "mean": 0.5313115498005556,
+        "std": 0.06775340167100977
+      },
+      "cmi_struct": {
+        "mean": 0.3052647682735632,
+        "std": 0.09241740447215122
+      },
+      "cmi_attr_given_struct": {
+        "mean": 0.9718039930463334,
+        "std": 0.058205484763413654
+      },
+      "cmi_struct_given_attr": {
+        "mean": 0.7457093339745005,
+        "std": 0.059324041810610455
+      },
+      "local_cmi_attr_given_struct": {
+        "mean": 1.0159077345482614,
+        "std": 0.05755615627846961
+      },
+      "local_cmi_struct_given_attr": {
+        "mean": 0.6800052822224093,
+        "std": 0.05610593538767129
+      },
+      "local_head_attr_share": {
+        "mean": 0.21793888747145218,
+        "std": 0.025527465788045614
+      },
+      "gnn_raw_mass": {
+        "mean": 0.9984747935235729,
+        "std": 0.04378264955598056
+      },
+      "gnn_hop_mass": {
+        "mean": 2.0646692020451827,
+        "std": 0.6775433844310195
+      }
+    }
+  },
+  "diagnostics": {
+    "shortcut_vs_graph_signal": {
+      "cmi_attr_given_struct": {
+        "auroc_high": 0.359375,
+        "auroc_best": 0.640625,
+        "direction": "low"
+      },
+      "cmi_struct_given_attr": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "local_cmi_attr_given_struct": {
+        "auroc_high": 0.546875,
+        "auroc_best": 0.546875,
+        "direction": "high"
+      },
+      "local_cmi_struct_given_attr": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "local_head_attr_share": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      },
+      "cmi_attr": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      },
+      "cmi_struct": {
+        "auroc_high": 0.453125,
+        "auroc_best": 0.546875,
+        "direction": "low"
+      }
+    },
+    "shortcut_vs_attribute_signal": {
+      "cmi_attr_given_struct": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "cmi_struct_given_attr": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      },
+      "local_cmi_attr_given_struct": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "local_cmi_struct_given_attr": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      },
+      "local_head_attr_share": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "cmi_attr": {
+        "auroc_high": 0.265625,
+        "auroc_best": 0.734375,
+        "direction": "low"
+      },
+      "cmi_struct": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      }
+    },
+    "graph_signal_vs_attribute_signal": {
+      "cmi_attr_given_struct": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "cmi_struct_given_attr": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      },
+      "local_cmi_attr_given_struct": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "local_cmi_struct_given_attr": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      },
+      "local_head_attr_share": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "cmi_attr": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "cmi_struct": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      }
+    },
+    "shortcut_vs_complementary": {
+      "cmi_attr_given_struct": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "cmi_struct_given_attr": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "local_cmi_attr_given_struct": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "local_cmi_struct_given_attr": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "local_head_attr_share": {
+        "auroc_high": 0.0,
+        "auroc_best": 1.0,
+        "direction": "low"
+      },
+      "cmi_attr": {
+        "auroc_high": 0.859375,
+        "auroc_best": 0.859375,
+        "direction": "high"
+      },
+      "cmi_struct": {
+        "auroc_high": 1.0,
+        "auroc_best": 1.0,
+        "direction": "high"
+      }
+    }
+  },
+  "tests": {
+    "reverse_sf_minus_gnn": {
+      "diff": -3.2056431852759952,
+      "t": -3.1204542171925946
+    },
+    "reverse_sf_minus_attr": {
+      "diff": -4.15452960352831,
+      "t": -4.291314581906871
+    },
+    "reverse_sf_minus_mlp": {
+      "diff": -2.4162137476218124,
+      "t": -4.126437339055937
+    },
+    "reverse_sf_minus_structure": {
+      "diff": -9.5133654117922e-05,
+      "t": -1.265808555999411
+    },
+    "reverse_gnn_minus_attr": {
+      "diff": -0.9488864182523149,
+      "t": -2.1737718849965395
+    },
+    "shortcut_sf_minus_gnn": {
+      "diff": -0.009997660006493483,
+      "t": -3.9994396828028362
+    },
+    "shortcut_sf_minus_attr": {
+      "diff": -0.04161328863444814,
+      "t": -10.010477737915728
+    },
+    "shortcut_local_minus_sf": {
+      "diff": 0.0011790410792385676,
+      "t": 1.5460835099784067
+    },
+    "graph_signal_sf_minus_gnn": {
+      "diff": -0.03427409006540072,
+      "t": -4.392636053150221
+    },
+    "graph_signal_sf_minus_attr": {
+      "diff": -0.49806223852075404,
+      "t": -5.450742071456977
+    },
+    "graph_signal_local_minus_sf": {
+      "diff": 0.0015509928822006781,
+      "t": 2.0811731419563606
+    },
+    "attribute_signal_sf_minus_gnn": {
+      "diff": 0.013895425728409398,
+      "t": 5.776761672675868
+    },
+    "attribute_signal_sf_minus_attr": {
+      "diff": 0.013939613008907229,
+      "t": 6.134886251910541
+    },
+    "attribute_signal_local_minus_sf": {
+      "diff": 0.01070475180942812,
+      "t": 2.1594341624082842
+    },
+    "complementary_sf_minus_gnn": {
+      "diff": 0.009886621304210086,
+      "t": 1.0108627232162117
+    },
+    "complementary_sf_minus_attr": {
+      "diff": -0.46662794074731795,
+      "t": -9.773832184876623
+    },
+    "complementary_local_minus_sf": {
+      "diff": 0.004577102183395517,
+      "t": 2.6640279304129897
+    },
+    "testd_sf_minus_attr": {
+      "diff": 1.0485821044113337,
+      "t": 6.903637951311351
+    },
+    "testd_sf_minus_gnn": {
+      "diff": 0.5051774983800531,
+      "t": 8.563197792075574
+    }
+  },
+  "test_d": {
+    "attribute_only": {
+      "mean": 0.16875586836976983,
+      "std": 0.022699947227880615
+    },
+    "linear_gnn": {
+      "mean": 0.7121604744010506,
+      "std": 0.2875064475514057
+    },
+    "mlp_gnn": {
+      "mean": 0.6961014942375829,
+      "std": 0.3317378131020016
+    },
+    "structure_only": {
+      "mean": 1.2297503574784194,
+      "std": 0.43686697260667373
+    },
+    "structure_first": {
+      "mean": 1.2173379727811036,
+      "std": 0.41840172639306544
+    }
+  },
+  "mean_degree": {
+    "mean": 16.475911458333336,
+    "std": 0.3239941879848567
+  },
+  "elapsed_sec": 34.61361837387085
+}
