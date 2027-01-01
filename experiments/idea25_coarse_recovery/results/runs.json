@@ -1,0 +1,1750 @@
+{
+  "runs": [
+    {
+      "seed": 0,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.03013632865064791,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.9523809523809524,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.04279504881662686,
+            "cond": 48.594809561005434,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.042795048816626845,
+            "cond": 48.59480956100544,
+            "full_rank": true
+          },
+          "coarse_slope": 0.09650429170037478,
+          "rmse": {
+            "coarse": 1.0996877185440377,
+            "graph_local": 0.3249210498969984,
+            "oracle_group": 0.32492104989699505,
+            "fine_label": 0.03013632865064791
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": 0.9047619047619048,
+            "oracle_group": 0.9047619047619048,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9859355528837757
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.038482507734118876,
+          "rmse": {
+            "coarse": 1.0961208434299141,
+            "graph_local": 0.7575451823509557,
+            "oracle_group": 0.7575451823509556,
+            "fine_label": 0.03013632865064791
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": -0.14285714285714288,
+            "oracle_group": -0.14285714285714288,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.43142872802674403,
+          "rmse": {
+            "coarse": 1.17734054010162,
+            "graph_local": 1.083073581999735,
+            "oracle_group": 1.083073581999735,
+            "fine_label": 0.03013632865064791
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.75,
+            "oracle_group": 0.75,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": -0.4523809523809524,
+            "oracle_group": -0.4523809523809524,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 1.4517543085071653e-17,
+            "cond": 1.4168034110286522e+17,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 4.7070996199005343e-17,
+            "cond": 4.36967691861163e+16,
+            "full_rank": false
+          },
+          "coarse_slope": 0.05622129098233086,
+          "rmse": {
+            "coarse": 1.096886882754881,
+            "graph_local": 0.18801952481822903,
+            "oracle_group": 0.18801952481822912,
+            "fine_label": 0.03013632865064791
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": 0.9285714285714287,
+            "oracle_group": 0.9285714285714287,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9685845711834538
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.02170297094359673,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.880952380952381,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.11273909788461166,
+            "cond": 18.378353086641813,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.1127390978846118,
+            "cond": 18.378353086641788,
+            "full_rank": true
+          },
+          "coarse_slope": -0.11316953812639796,
+          "rmse": {
+            "coarse": 1.101275326319328,
+            "graph_local": 0.11834322448462106,
+            "oracle_group": 0.11834322448462357,
+            "fine_label": 0.02170297094359673
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9881748045103165
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.4103464608387456,
+          "rmse": {
+            "coarse": 1.16977955954226,
+            "graph_local": 0.8501645701071023,
+            "oracle_group": 0.8501645701071022,
+            "fine_label": 0.02170297094359673
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.75,
+            "oracle_group": 0.75,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": 0.09523809523809526,
+            "oracle_group": 0.09523809523809526,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.32954479244794,
+          "rmse": {
+            "coarse": 1.1439404574668892,
+            "graph_local": 1.089538850578719,
+            "oracle_group": 1.089538850578719,
+            "fine_label": 0.02170297094359673
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.5,
+            "oracle_group": 0.5,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": 0.09523809523809526,
+            "oracle_group": 0.09523809523809526,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 1.0918101176197146e-17,
+            "cond": 1.8674021558196272e+17,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 8.868002822845044e-17,
+            "cond": 2.2991068091864108e+16,
+            "full_rank": false
+          },
+          "coarse_slope": 0.2172994001686322,
+          "rmse": {
+            "coarse": 1.1167896083478068,
+            "graph_local": 0.19417377755391832,
+            "oracle_group": 0.19417377755391643,
+            "fine_label": 0.02170297094359673
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9761904761904763,
+            "graph_local": 0.9523809523809524,
+            "oracle_group": 0.9523809523809524,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9692278828764955
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.05771432638978436,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.9523809523809524,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.018482114969973793,
+            "cond": 113.00755232682516,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.018482114969973828,
+            "cond": 113.00755232682488,
+            "full_rank": true
+          },
+          "coarse_slope": -0.31602534913159364,
+          "rmse": {
+            "coarse": 1.1401193013425157,
+            "graph_local": 0.3677731332878684,
+            "oracle_group": 0.3677731332878705,
+            "fine_label": 0.05771432638978436
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.9523809523809524,
+            "oracle_group": 0.9523809523809524,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9879935841565529
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.3369073374752044,
+          "rmse": {
+            "coarse": 1.1460831357474166,
+            "graph_local": 0.5569444281425486,
+            "oracle_group": 0.5569444281425484,
+            "fine_label": 0.05771432638978436
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.5714285714285715,
+            "oracle_group": 0.5714285714285715,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.05430474002656141,
+          "rmse": {
+            "coarse": 1.0967903194272606,
+            "graph_local": 1.093526122722105,
+            "oracle_group": 1.093526122722105,
+            "fine_label": 0.05771432638978436
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": -0.8095238095238096,
+            "oracle_group": -0.8095238095238096,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 1.2002968790210596e-17,
+            "cond": 1.71528932845065e+17,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 2.134969795439443e-17,
+            "cond": 9.643492062301829e+16,
+            "full_rank": false
+          },
+          "coarse_slope": -0.4164122596896674,
+          "rmse": {
+            "coarse": 1.171921144966612,
+            "graph_local": 0.34891146420150776,
+            "oracle_group": 0.3489114642015085,
+            "fine_label": 0.05771432638978436
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.6904761904761906,
+            "oracle_group": 0.6904761904761906,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9611803363414637
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.028102923797698524,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.9523809523809524,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.08861982432999126,
+            "cond": 23.08751868550476,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.0886198243299913,
+            "cond": 23.087518685504744,
+            "full_rank": true
+          },
+          "coarse_slope": -0.30897776590497816,
+          "rmse": {
+            "coarse": 1.138185951338195,
+            "graph_local": 0.2560748884265255,
+            "oracle_group": 0.2560748884265249,
+            "fine_label": 0.028102923797698524
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.880952380952381,
+            "oracle_group": 0.880952380952381,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9830237702080847
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.09960654074122732,
+          "rmse": {
+            "coarse": 1.0999643007654538,
+            "graph_local": 0.2737320398517035,
+            "oracle_group": 0.2737320398517038,
+            "fine_label": 0.028102923797698524
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.880952380952381,
+            "oracle_group": 0.880952380952381,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.42450278459173,
+          "rmse": {
+            "coarse": 1.1748202475809364,
+            "graph_local": 1.0736659296217794,
+            "oracle_group": 1.0736659296217794,
+            "fine_label": 0.028102923797698524
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.75,
+            "oracle_group": 0.75,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.38095238095238104,
+            "oracle_group": 0.38095238095238104,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 4.1737162213290415e-17,
+            "cond": 4.872488777186571e+16,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 2.4215982038507744e-17,
+            "cond": 8.39791895090143e+16,
+            "full_rank": false
+          },
+          "coarse_slope": 0.003791558483501878,
+          "rmse": {
+            "coarse": 1.095451676668457,
+            "graph_local": 0.15595256674134478,
+            "oracle_group": 0.15595256674134478,
+            "fine_label": 0.028102923797698524
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.9523809523809524,
+            "oracle_group": 0.9523809523809524,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9864295232400254
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.05587618920025306,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.9523809523809524,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.13199445304992363,
+            "cond": 15.59271754568188,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.13199445304992363,
+            "cond": 15.592717545681877,
+            "full_rank": true
+          },
+          "coarse_slope": -0.3082915491033717,
+          "rmse": {
+            "coarse": 1.1379998590722922,
+            "graph_local": 0.3403174906401388,
+            "oracle_group": 0.3403174906401385,
+            "fine_label": 0.05587618920025306
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.5952380952380953,
+            "oracle_group": 0.5952380952380953,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9843300916270101
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.09306820164415386,
+          "rmse": {
+            "coarse": 1.0993915090436512,
+            "graph_local": 0.5449895113152402,
+            "oracle_group": 0.5449895113152404,
+            "fine_label": 0.05587618920025306
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.14285714285714288,
+            "oracle_group": 0.14285714285714288,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.4415845813934153,
+          "rmse": {
+            "coarse": 1.18109988676843,
+            "graph_local": 1.083104668921331,
+            "oracle_group": 1.083104668921331,
+            "fine_label": 0.05587618920025306
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": -0.19047619047619052,
+            "oracle_group": -0.19047619047619052,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 9.176546939244689e-18,
+            "cond": 2.2250613612184054e+17,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 3.495472953909723e-17,
+            "cond": 5.841378346550274e+16,
+            "full_rank": false
+          },
+          "coarse_slope": 0.09361656207772873,
+          "rmse": {
+            "coarse": 1.099438065875133,
+            "graph_local": 0.27683934851692393,
+            "oracle_group": 0.27683934851692354,
+            "fine_label": 0.05587618920025306
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.9523809523809524,
+            "oracle_group": 0.9523809523809524,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.986908845453992
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.04208270019698369,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.9761904761904763,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.029435911942005098,
+            "cond": 71.54809945604636,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.029435911942005094,
+            "cond": 71.54809945604643,
+            "full_rank": true
+          },
+          "coarse_slope": 0.17641045483563134,
+          "rmse": {
+            "coarse": 1.1095587630113666,
+            "graph_local": 0.2899964648798075,
+            "oracle_group": 0.2899964648798074,
+            "fine_label": 0.04208270019698369
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 1.0,
+            "graph_local": 0.880952380952381,
+            "oracle_group": 0.880952380952381,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9857110653686489
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.052482167410233926,
+          "rmse": {
+            "coarse": 1.096701590176688,
+            "graph_local": 0.7457591714852829,
+            "oracle_group": 0.7457591714852826,
+            "fine_label": 0.04208270019698369
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 1.0,
+            "graph_local": 0.14285714285714288,
+            "oracle_group": 0.14285714285714288,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.9651907858314572,
+          "rmse": {
+            "coarse": 1.4599976894002078,
+            "graph_local": 1.0781760163387795,
+            "oracle_group": 1.0781760163387795,
+            "fine_label": 0.04208270019698369
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 1.0,
+            "graph_local": -0.261904761904762,
+            "oracle_group": -0.261904761904762,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 1.8782468209899663e-17,
+            "cond": 1.099108007083294e+17,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 6.317918688568573e-17,
+            "cond": 3.267525623531785e+16,
+            "full_rank": false
+          },
+          "coarse_slope": 0.2690612023442679,
+          "rmse": {
+            "coarse": 1.128004401856191,
+            "graph_local": 0.22826689910649292,
+            "oracle_group": 0.22826689910649292,
+            "fine_label": 0.04208270019698369
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 1.0,
+            "graph_local": 0.8095238095238096,
+            "oracle_group": 0.8095238095238096,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9878868783472925
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.05125557461982953,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.9285714285714287,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.13652070517890724,
+            "cond": 14.983608830895479,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.13652070517890727,
+            "cond": 14.983608830895475,
+            "full_rank": true
+          },
+          "coarse_slope": -0.08405929725691613,
+          "rmse": {
+            "coarse": 1.09866553848536,
+            "graph_local": 0.24681087001169855,
+            "oracle_group": 0.24681087001169894,
+            "fine_label": 0.05125557461982953
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.9285714285714287,
+            "oracle_group": 0.9285714285714287,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9784568789688889
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.06038623697677903,
+          "rmse": {
+            "coarse": 1.0971082433453028,
+            "graph_local": 0.40489188725164427,
+            "oracle_group": 0.40489188725164454,
+            "fine_label": 0.05125557461982953
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.8333333333333335,
+            "oracle_group": 0.8333333333333335,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.0009454072239992728,
+          "rmse": {
+            "coarse": 1.0954455229699098,
+            "graph_local": 1.0849818053988083,
+            "oracle_group": 1.0849818053988083,
+            "fine_label": 0.05125557461982953
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.75,
+            "oracle_group": 0.75,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.023809523809523815,
+            "oracle_group": 0.023809523809523815,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 2.7126922779041653e-17,
+            "cond": 7.479976551357038e+16,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 5.360174454644677e-17,
+            "cond": 3.785487730196561e+16,
+            "full_rank": false
+          },
+          "coarse_slope": -0.08177549779919413,
+          "rmse": {
+            "coarse": 1.0984931643120526,
+            "graph_local": 0.1288034866723335,
+            "oracle_group": 0.12880348667233285,
+            "fine_label": 0.05125557461982953
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.9523809523809524,
+            "oracle_group": 0.9523809523809524,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9854378545815329
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "cluster_acc": 1.0,
+      "fine_label_rmse": 0.0413521562712812,
+      "fine_label_sign": 1.0,
+      "fine_label_cmi_spearman": 0.9047619047619048,
+      "regimes": {
+        "fine_aligned": {
+          "n_bags": 32,
+          "bags_per_community": 4.0,
+          "diag_true": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.06951432933282224,
+            "cond": 30.08307432301934,
+            "full_rank": true
+          },
+          "diag_graph": {
+            "rank": 24,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 0.06951432933282223,
+            "cond": 30.08307432301935,
+            "full_rank": true
+          },
+          "coarse_slope": -0.3560006402853034,
+          "rmse": {
+            "coarse": 1.151840464597223,
+            "graph_local": 0.275976968903923,
+            "oracle_group": 0.2759769689039229,
+            "fine_label": 0.0413521562712812
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.8333333333333335,
+            "oracle_group": 0.8333333333333335,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9830826061524717
+        },
+        "two_bags": {
+          "n_bags": 16,
+          "bags_per_community": 2.0,
+          "diag_true": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 16,
+            "n_rows": 16,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": 0.1313867453604691,
+          "rmse": {
+            "coarse": 1.103296187275392,
+            "graph_local": 0.8833838715563369,
+            "oracle_group": 0.8833838715563367,
+            "fine_label": 0.0413521562712812
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.875,
+            "oracle_group": 0.875,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.261904761904762,
+            "oracle_group": 0.261904761904762,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "one_bag": {
+          "n_bags": 8,
+          "bags_per_community": 1.0,
+          "diag_true": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 8,
+            "n_rows": 8,
+            "n_cols": 24,
+            "sigma_min": 0.0,
+            "cond": Infinity,
+            "full_rank": false
+          },
+          "coarse_slope": -0.08383909563064851,
+          "rmse": {
+            "coarse": 1.0986487127176572,
+            "graph_local": 1.0805333707768352,
+            "oracle_group": 1.080533370776835,
+            "fine_label": 0.0413521562712812
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 0.625,
+            "oracle_group": 0.625,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.6190476190476191,
+            "oracle_group": 0.6190476190476191,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 1.0
+        },
+        "fine_mixed": {
+          "n_bags": 32,
+          "bags_per_community": null,
+          "diag_true": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 3.742816783289665e-17,
+            "cond": 5.4881562619323256e+16,
+            "full_rank": false
+          },
+          "diag_graph": {
+            "rank": 20,
+            "n_rows": 32,
+            "n_cols": 24,
+            "sigma_min": 7.252096182754343e-17,
+            "cond": 2.8324449716102696e+16,
+            "full_rank": false
+          },
+          "coarse_slope": 0.5207547228864057,
+          "rmse": {
+            "coarse": 1.2129243510658432,
+            "graph_local": 0.2997521837678595,
+            "oracle_group": 0.29975218376785956,
+            "fine_label": 0.0413521562712812
+          },
+          "sign_acc": {
+            "coarse": 0.5,
+            "graph_local": 1.0,
+            "oracle_group": 1.0,
+            "fine_label": 1.0
+          },
+          "slope_abs_spearman": {
+            "fine_label": 0.9285714285714287,
+            "graph_local": 0.8333333333333335,
+            "oracle_group": 0.8333333333333335,
+            "coarse": NaN
+          },
+          "bag_fit_r2": 0.9526461709795254
+        }
+      }
+    }
+  ],
+  "summary": {
+    "n_seeds": 8,
+    "cluster_acc": [
+      1.0,
+      0.0
+    ],
+    "fine_label_rmse": [
+      0.041027896258759376,
+      0.013436973569080442
+    ],
+    "fine_label_sign": [
+      1.0,
+      0.0
+    ],
+    "fine_label_cmi_spearman": [
+      0.9375,
+      0.031011194776888552
+    ],
+    "regimes": {
+      "fine_aligned": {
+        "diag_true_rank": [
+          24.0,
+          0.0
+        ],
+        "diag_true_sigma_min": [
+          0.07876268568810772,
+          0.04608571277151541
+        ],
+        "diag_true_full_rank_rate": [
+          1.0,
+          0.0
+        ],
+        "diag_graph_rank": [
+          24.0,
+          0.0
+        ],
+        "n_bags": 32,
+        "bags_per_community": 4.0,
+        "rmse": {
+          "coarse": [
+            1.1221666153387897,
+            0.02191917721712994
+          ],
+          "graph_local": [
+            0.27752676131644766,
+            0.07675028573605408
+          ],
+          "oracle_group": [
+            0.2775267613164477,
+            0.07675028573605336
+          ],
+          "fine_label": [
+            0.041027896258759376,
+            0.013436973569080442
+          ]
+        },
+        "sign_acc": {
+          "coarse": [
+            0.5,
+            0.0
+          ],
+          "graph_local": [
+            0.96875,
+            0.057863756235784464
+          ],
+          "oracle_group": [
+            0.96875,
+            0.057863756235784464
+          ],
+          "fine_label": [
+            1.0,
+            0.0
+          ]
+        },
+        "slope_abs_spearman": {
+          "fine_label": [
+            0.9494047619047621,
+            0.029676748922814827
+          ],
+          "graph_local": [
+            0.8720238095238095,
+            0.12269085144188549
+          ],
+          "oracle_group": [
+            0.8720238095238095,
+            0.12269085144188549
+          ],
+          "coarse": [
+            NaN,
+            NaN
+          ]
+        },
+        "coarse_slope": [
+          -0.15170117415906936,
+          0.20470204236071357
+        ],
+        "bag_fit_r2": [
+          0.9845885442344686,
+          0.003160256083090531
+        ],
+        "graph_minus_coarse": [
+          -0.8446398540223421,
+          -34.03035782632015
+        ],
+        "graph_minus_fine": [
+          0.23649886505768827,
+          9.809499316861753
+        ]
+      },
+      "two_bags": {
+        "diag_true_rank": [
+          16.0,
+          0.0
+        ],
+        "diag_true_sigma_min": [
+          0.0,
+          0.0
+        ],
+        "diag_true_full_rank_rate": [
+          0.0,
+          0.0
+        ],
+        "diag_graph_rank": [
+          16.0,
+          0.0
+        ],
+        "n_bags": 16,
+        "bags_per_community": 2.0,
+        "rmse": {
+          "coarse": [
+            1.1135556711657597,
+            0.028204150074652008
+          ],
+          "graph_local": [
+            0.6271763327576018,
+            0.21792673095884127
+          ],
+          "oracle_group": [
+            0.6271763327576018,
+            0.21792673095884108
+          ],
+          "fine_label": [
+            0.041027896258759376,
+            0.013436973569080442
+          ]
+        },
+        "sign_acc": {
+          "coarse": [
+            0.5,
+            0.0
+          ],
+          "graph_local": [
+            0.90625,
+            0.08838834764831845
+          ],
+          "oracle_group": [
+            0.90625,
+            0.08838834764831845
+          ],
+          "fine_label": [
+            1.0,
+            0.0
+          ]
+        },
+        "slope_abs_spearman": {
+          "fine_label": [
+            0.9494047619047621,
+            0.029676748922814827
+          ],
+          "graph_local": [
+            0.34821428571428575,
+            0.3714672707905039
+          ],
+          "oracle_group": [
+            0.34821428571428575,
+            0.3714672707905039
+          ],
+          "coarse": [
+            NaN,
+            NaN
+          ]
+        },
+        "coarse_slope": [
+          -0.0723437844611042,
+          0.2013345459152159
+        ],
+        "bag_fit_r2": [
+          1.0,
+          0.0
+        ],
+        "graph_minus_coarse": [
+          -0.48637933840815795,
+          -6.515539491737944
+        ],
+        "graph_minus_fine": [
+          0.5861484364988425,
+          7.468383133364383
+        ]
+      },
+      "one_bag": {
+        "diag_true_rank": [
+          8.0,
+          0.0
+        ],
+        "diag_true_sigma_min": [
+          0.0,
+          0.0
+        ],
+        "diag_true_full_rank_rate": [
+          0.0,
+          0.0
+        ],
+        "diag_graph_rank": [
+          8.0,
+          0.0
+        ],
+        "n_bags": 8,
+        "bags_per_community": 1.0,
+        "rmse": {
+          "coarse": [
+            1.1785104220541138,
+            0.11976626088213801
+          ],
+          "graph_local": [
+            1.0833250432947614,
+            0.006246535859981709
+          ],
+          "oracle_group": [
+            1.0833250432947614,
+            0.006246535859981723
+          ],
+          "fine_label": [
+            0.041027896258759376,
+            0.013436973569080442
+          ]
+        },
+        "sign_acc": {
+          "coarse": [
+            0.5,
+            0.0
+          ],
+          "graph_local": [
+            0.75,
+            0.1336306209562122
+          ],
+          "oracle_group": [
+            0.75,
+            0.1336306209562122
+          ],
+          "fine_label": [
+            1.0,
+            0.0
+          ]
+        },
+        "slope_abs_spearman": {
+          "fine_label": [
+            0.9494047619047621,
+            0.029676748922814827
+          ],
+          "graph_local": [
+            -0.07440476190476192,
+            0.456468731266345
+          ],
+          "oracle_group": [
+            -0.07440476190476192,
+            0.456468731266345
+          ],
+          "coarse": [
+            NaN,
+            NaN
+          ]
+        },
+        "coarse_slope": [
+          0.01981831502187502,
+          0.479338844504847
+        ],
+        "bag_fit_r2": [
+          1.0,
+          0.0
+        ],
+        "graph_minus_coarse": [
+          -0.09518537875935232,
+          -2.193671757318167
+        ],
+        "graph_minus_fine": [
+          1.042297147036002,
+          228.33437909236832
+        ]
+      },
+      "fine_mixed": {
+        "diag_true_rank": [
+          20.0,
+          0.0
+        ],
+        "diag_true_sigma_min": [
+          2.146123512823156e-17,
+          1.256455824165495e-17
+        ],
+        "diag_true_full_rank_rate": [
+          0.0,
+          0.0
+        ],
+        "diag_graph_rank": [
+          20.0,
+          0.0
+        ],
+        "n_bags": 32,
+        "bags_per_community": null,
+        "rmse": {
+          "coarse": [
+            1.127488661980872,
+            0.043059179204933656
+          ],
+          "graph_local": [
+            0.2275899064223262,
+            0.07552236986654871
+          ],
+          "oracle_group": [
+            0.22758990642232596,
+            0.07552236986654907
+          ],
+          "fine_label": [
+            0.041027896258759376,
+            0.013436973569080442
+          ]
+        },
+        "sign_acc": {
+          "coarse": [
+            0.5,
+            0.0
+          ],
+          "graph_local": [
+            1.0,
+            0.0
+          ],
+          "oracle_group": [
+            1.0,
+            0.0
+          ],
+          "fine_label": [
+            1.0,
+            0.0
+          ]
+        },
+        "slope_abs_spearman": {
+          "fine_label": [
+            0.9494047619047621,
+            0.029676748922814827
+          ],
+          "graph_local": [
+            0.8839285714285716,
+            0.09728872268682703
+          ],
+          "oracle_group": [
+            0.8839285714285716,
+            0.09728872268682703
+          ],
+          "coarse": [
+            NaN,
+            NaN
+          ]
+        },
+        "coarse_slope": [
+          0.08281962243175071,
+          0.27462998345359513
+        ],
+        "bag_fit_r2": [
+          0.9747877578754727,
+          0.013691845895007342
+        ],
+        "graph_minus_coarse": [
+          -0.8998987555585458,
+          -48.7285532011948
+        ],
+        "graph_minus_fine": [
+          0.18656201016356683,
+          7.611262010762428
+        ]
+      }
+    },
+    "one_bag_minus_fine_aligned": [
+      0.8057982819783138,
+      29.599219282796554
+    ],
+    "two_bags_minus_fine_aligned": [
+      0.34964957144115416,
+      4.016762033221126
+    ],
+    "mixed_minus_fine_aligned": [
+      -0.04993685489412143,
+      -1.9361031461196159
+    ],
+    "elapsed_s": 1.5276621529999943
+  }
+}
