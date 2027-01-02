@@ -1,0 +1,266 @@
+# Idea 27 identifiability retest
+
+CPU seconds: 31.3
+Seeds: 8
+
+## sbm_aligned
+
+- mean_degree: 12.0271 ± 0.3800
+- mean_window: 13.0260 ± 0.3789
+- corr_x_mx: 0.8039 ± 0.0341
+- mse_gcr: 0.1874 ± 0.0262
+- mse_head: 0.1627 ± 0.0203
+- train_loss: 1142.3180 ± 187.5497
+- edf: 20.7562 ± 1.1314
+- sign_acc_head: 0.9318 ± 0.0188
+- sign_acc_gcr: 0.9719 ± 0.0242
+- mean_pred_corr: 0.9998 ± 0.0000
+- min_pred_corr: 0.9998 ± 0.0000
+- extreme_mean_pred_corr: 0.9999 ± 0.0000
+- extreme_min_pred_corr: 0.9987 ± 0.0004
+- frac_extreme_flip: 0.3016 ± 0.0427
+- extreme_pred_shift_mean: 0.1572 ± 0.0166
+- self_mse: 0.7915 ± 0.1467
+- neighbor_mse: 0.7546 ± 0.1466
+- near_mse_max_ratio: 1.0110 ± 0.0035
+- frac_emp_flip: 0.0115 ± 0.0096
+- frac_bound_cross: 0.3016 ± 0.0427
+- frac_ci_cross: 0.1755 ± 0.0405
+- frac_head_cross: 0.3359 ± 0.0415
+- corr_half_pred_se_gcr: 1.0000 ± 0.0000
+- corr_half_pred_se_head: 0.4334 ± 0.0964
+- corr_se_gcr_se_head: 0.4334 ± 0.0964
+- spearman_abs_beta_radius: 0.9671 ± 0.0085
+- spearman_abs_t_radius: 1.0000 ± 0.0000
+- spearman_head_abs_beta_abs_t: 0.8628 ± 0.0275
+- spearman_bound_score_abs_t: 1.0000 ± 0.0000
+- auroc_head_inv_t: 0.8857 ± 0.0373
+- auroc_gcr_inv_t: 0.9111 ± 0.0694
+- auroc_bound_width: 0.5696 ± 0.2138
+- auroc_bound_score: 0.9111 ± 0.0694
+- auroc_bound_cross: 0.8044 ± 0.1006
+- auroc_ci_cross: 0.8583 ± 0.0868
+- auroc_pred_std: 0.4286 ± 0.1071
+- auroc_sign_disagree: 0.5454 ± 0.0742
+- auroc_cmi: 0.8797 ± 0.0376
+- auroc_head_inv_t_on_gcr_err: 0.7878 ± 0.0741
+- frac_err_head: 0.0682 ± 0.0188
+- frac_err_gcr: 0.0281 ± 0.0242
+- frac_err_head_given_confident: 0.0103 ± 0.0084
+- coverage_head_ci: 0.6641 ± 0.0415
+- coverage_gcr_ci: 0.8245 ± 0.0405
+- coverage_bound: 0.6984 ± 0.0427
+- sign_acc_head_ci: 0.9897 ± 0.0084
+- sign_acc_gcr_ci: 0.9961 ± 0.0038
+- sign_acc_bound: 0.9962 ± 0.0045
+- gnn_n_near: 3.0000 ± 1.3093
+- gnn_best_mse: 0.6183 ± 0.1494
+- gnn_mean_pred_corr: 0.9781 ± 0.0110
+- gnn_min_pred_corr: 0.9632 ± 0.0152
+- gnn_frac_sign_disagree: 0.2156 ± 0.1326
+- gnn_auroc_pred_std: 0.4870 ± 0.1170
+- gnn_auroc_head_inv_t: 0.5569 ± 0.0538
+- gnn_auroc_bound_score: 0.5793 ± 0.0522
+- radius_edit_mean: 2.5677 ± 0.1613
+- radius_edit_frac1: 0.1693 ± 0.0644
+- radius_edit_frac_stable: 0.7370 ± 0.1008
+- spearman_edit_abs_beta: 0.5713 ± 0.0909
+- spearman_edit_abs_t: 0.6655 ± 0.1064
+- edit_auroc_inv_t: 0.9429 ± 0.0536
+- edit_auroc_inv_abs_beta: 0.8770 ± 0.0529
+- matched_cover: 0.6641 ± 0.0415
+- matched_acc_head: 0.9897 ± 0.0084
+- matched_acc_bound_on_gcr: 0.9976 ± 0.0033
+- matched_acc_head_on_gcr: 0.9913 ± 0.0075
+- matched_acc_pred: 0.9700 ± 0.0216
+- matched_acc_gcr_t: 0.9976 ± 0.0033
+- mean_cmi: 0.4394 ± 0.0636
+- corr_cmi_abs_t: 0.9552 ± 0.0093
+- global_pred_agree: 1.0000
+
+Paired differences:
+- auroc_bound_score - auroc_gcr_inv_t: 0.0000 ± 0.0000, t = 0.00
+- auroc_pred_std - auroc_gcr_inv_t: -0.4825 ± 0.0781, t = -17.48
+- auroc_head_inv_t - auroc_gcr_inv_t: -0.0254 ± 0.0545, t = -1.32
+- matched_acc_bound_on_gcr - matched_acc_gcr_t: 0.0000 ± 0.0000, t = 0.00
+- matched_acc_pred - matched_acc_gcr_t: -0.0276 ± 0.0221, t = -3.53
+- matched_acc_head_on_gcr - matched_acc_gcr_t: -0.0063 ± 0.0069, t = -2.58
+- auroc_gcr_inv_t - auroc_head_inv_t: 0.0254 ± 0.0545, t = 1.32
+- gnn_auroc_head_inv_t - gnn_auroc_pred_std: 0.0699 ± 0.1526, t = 1.29
+- edit_auroc_inv_t - edit_auroc_inv_abs_beta: 0.0659 ± 0.0312, t = 5.97
+- auroc_cmi - auroc_head_inv_t: -0.0060 ± 0.0057, t = -2.95
+
+## sbm_collinear
+
+- mean_degree: 12.0271 ± 0.3800
+- mean_window: 13.0260 ± 0.3789
+- corr_x_mx: 0.8039 ± 0.0341
+- mse_gcr: 0.2024 ± 0.0268
+- mse_head: 0.1829 ± 0.0292
+- train_loss: 1173.6770 ± 156.9265
+- edf: 18.3671 ± 1.0225
+- sign_acc_head: 0.8333 ± 0.0470
+- sign_acc_gcr: 0.9198 ± 0.0641
+- mean_pred_corr: 0.9998 ± 0.0000
+- min_pred_corr: 0.9998 ± 0.0000
+- extreme_mean_pred_corr: 0.9999 ± 0.0000
+- extreme_min_pred_corr: 0.9989 ± 0.0004
+- frac_extreme_flip: 0.4151 ± 0.0593
+- extreme_pred_shift_mean: 0.1436 ± 0.0163
+- self_mse: 0.8184 ± 0.1505
+- neighbor_mse: 0.7739 ± 0.1595
+- near_mse_max_ratio: 1.0103 ± 0.0023
+- frac_emp_flip: 0.0318 ± 0.0154
+- frac_bound_cross: 0.4151 ± 0.0593
+- frac_ci_cross: 0.2984 ± 0.0480
+- frac_head_cross: 0.4286 ± 0.0593
+- corr_half_pred_se_gcr: 1.0000 ± 0.0000
+- corr_half_pred_se_head: 0.4600 ± 0.0701
+- corr_se_gcr_se_head: 0.4600 ± 0.0701
+- spearman_abs_beta_radius: 0.9739 ± 0.0080
+- spearman_abs_t_radius: 1.0000 ± 0.0000
+- spearman_head_abs_beta_abs_t: 0.8623 ± 0.0411
+- spearman_bound_score_abs_t: 1.0000 ± 0.0000
+- auroc_head_inv_t: 0.8305 ± 0.0326
+- auroc_gcr_inv_t: 0.9156 ± 0.0245
+- auroc_bound_width: 0.5311 ± 0.0539
+- auroc_bound_score: 0.9156 ± 0.0245
+- auroc_bound_cross: 0.8116 ± 0.0484
+- auroc_ci_cross: 0.8290 ± 0.0503
+- auroc_pred_std: 0.3657 ± 0.0439
+- auroc_sign_disagree: 0.5890 ± 0.0492
+- auroc_cmi: 0.8287 ± 0.0311
+- auroc_head_inv_t_on_gcr_err: 0.7090 ± 0.0382
+- frac_err_head: 0.1667 ± 0.0470
+- frac_err_gcr: 0.0802 ± 0.0641
+- frac_err_head_given_confident: 0.0424 ± 0.0189
+- coverage_head_ci: 0.5714 ± 0.0593
+- coverage_gcr_ci: 0.7016 ± 0.0480
+- coverage_bound: 0.5849 ± 0.0593
+- sign_acc_head_ci: 0.9576 ± 0.0189
+- sign_acc_gcr_ci: 0.9905 ± 0.0054
+- sign_acc_bound: 0.9973 ± 0.0038
+- gnn_n_near: 2.5000 ± 0.7559
+- gnn_best_mse: 0.5719 ± 0.1646
+- gnn_mean_pred_corr: 0.9784 ± 0.0148
+- gnn_min_pred_corr: 0.9616 ± 0.0265
+- gnn_frac_sign_disagree: 0.2281 ± 0.0957
+- gnn_auroc_pred_std: 0.5079 ± 0.0695
+- gnn_auroc_head_inv_t: 0.5580 ± 0.1067
+- gnn_auroc_bound_score: 0.5842 ± 0.0841
+- radius_edit_mean: 2.4661 ± 0.1294
+- radius_edit_frac1: 0.2188 ± 0.0659
+- radius_edit_frac_stable: 0.6849 ± 0.0672
+- spearman_edit_abs_beta: 0.6737 ± 0.0603
+- spearman_edit_abs_t: 0.6872 ± 0.0655
+- edit_auroc_inv_t: 0.9203 ± 0.0362
+- edit_auroc_inv_abs_beta: 0.9128 ± 0.0397
+- matched_cover: 0.5714 ± 0.0593
+- matched_acc_head: 0.9576 ± 0.0189
+- matched_acc_bound_on_gcr: 0.9973 ± 0.0037
+- matched_acc_head_on_gcr: 0.9658 ± 0.0142
+- matched_acc_pred: 0.8913 ± 0.0788
+- matched_acc_gcr_t: 0.9973 ± 0.0037
+- mean_cmi: 0.3917 ± 0.0679
+- corr_cmi_abs_t: 0.9633 ± 0.0101
+- global_pred_agree: 1.0000
+
+Paired differences:
+- auroc_bound_score - auroc_gcr_inv_t: 0.0000 ± 0.0000, t = 0.00
+- auroc_pred_std - auroc_gcr_inv_t: -0.5499 ± 0.0310, t = -50.24
+- auroc_head_inv_t - auroc_gcr_inv_t: -0.0851 ± 0.0385, t = -6.25
+- matched_acc_bound_on_gcr - matched_acc_gcr_t: 0.0000 ± 0.0000, t = 0.00
+- matched_acc_pred - matched_acc_gcr_t: -0.1060 ± 0.0787, t = -3.81
+- matched_acc_head_on_gcr - matched_acc_gcr_t: -0.0315 ± 0.0147, t = -6.08
+- auroc_gcr_inv_t - auroc_head_inv_t: 0.0851 ± 0.0385, t = 6.25
+- gnn_auroc_head_inv_t - gnn_auroc_pred_std: 0.0501 ± 0.1380, t = 1.03
+- edit_auroc_inv_t - edit_auroc_inv_abs_beta: 0.0075 ± 0.0428, t = 0.50
+- auroc_cmi - auroc_head_inv_t: -0.0018 ± 0.0064, t = -0.79
+
+## er_mixed
+
+- mean_degree: 11.9125 ± 0.3489
+- mean_window: 12.9125 ± 0.3489
+- corr_x_mx: 0.8376 ± 0.0200
+- mse_gcr: 0.7268 ± 0.0858
+- mse_head: 0.7522 ± 0.1055
+- train_loss: 2467.9047 ± 224.4762
+- edf: 21.9588 ± 0.7146
+- sign_acc_head: 0.5484 ± 0.0313
+- sign_acc_gcr: 0.5646 ± 0.0383
+- mean_pred_corr: 0.9985 ± 0.0004
+- min_pred_corr: 0.9982 ± 0.0005
+- extreme_mean_pred_corr: 0.9988 ± 0.0002
+- extreme_min_pred_corr: 0.9888 ± 0.0019
+- frac_extreme_flip: 0.9812 ± 0.0193
+- extreme_pred_shift_mean: 0.3279 ± 0.0197
+- self_mse: 0.9494 ± 0.0760
+- neighbor_mse: 0.9547 ± 0.0702
+- near_mse_max_ratio: 1.0101 ± 0.0015
+- frac_emp_flip: 0.1609 ± 0.0449
+- frac_bound_cross: 0.9812 ± 0.0193
+- frac_ci_cross: 0.8917 ± 0.0723
+- frac_head_cross: 0.7609 ± 0.0521
+- corr_half_pred_se_gcr: 1.0000 ± 0.0000
+- corr_half_pred_se_head: 0.4597 ± 0.0653
+- corr_se_gcr_se_head: 0.4597 ± 0.0653
+- spearman_abs_beta_radius: 0.9784 ± 0.0048
+- spearman_abs_t_radius: 1.0000 ± 0.0000
+- spearman_head_abs_beta_abs_t: 0.9192 ± 0.0137
+- spearman_bound_score_abs_t: 1.0000 ± 0.0000
+- auroc_head_inv_t: 0.5384 ± 0.0191
+- auroc_gcr_inv_t: 0.5538 ± 0.0193
+- auroc_bound_width: 0.4786 ± 0.0266
+- auroc_bound_score: 0.5538 ± 0.0193
+- auroc_bound_cross: 0.5012 ± 0.0052
+- auroc_ci_cross: 0.5219 ± 0.0126
+- auroc_pred_std: 0.4323 ± 0.0414
+- auroc_sign_disagree: 0.5127 ± 0.0188
+- auroc_cmi: 0.5329 ± 0.0198
+- auroc_head_inv_t_on_gcr_err: 0.5115 ± 0.0265
+- frac_err_head: 0.4516 ± 0.0313
+- frac_err_gcr: 0.4354 ± 0.0383
+- frac_err_head_given_confident: 0.4079 ± 0.0729
+- coverage_head_ci: 0.2391 ± 0.0521
+- coverage_gcr_ci: 0.1083 ± 0.0723
+- coverage_bound: 0.0187 ± 0.0193
+- sign_acc_head_ci: 0.5921 ± 0.0729
+- sign_acc_gcr_ci: 0.7053 ± 0.1565
+- sign_acc_bound: 0.7036 ± 0.2454
+- gnn_n_near: 5.6250 ± 2.5036
+- gnn_best_mse: 0.8851 ± 0.0896
+- gnn_mean_pred_corr: 0.9702 ± 0.0053
+- gnn_min_pred_corr: 0.9510 ± 0.0106
+- gnn_frac_sign_disagree: 0.5536 ± 0.2701
+- gnn_auroc_pred_std: 0.4727 ± 0.0578
+- gnn_auroc_head_inv_t: 0.4749 ± 0.0367
+- gnn_auroc_bound_score: 0.4915 ± 0.0686
+- radius_edit_mean: 2.0182 ± 0.1191
+- radius_edit_frac1: 0.4271 ± 0.0620
+- radius_edit_frac_stable: 0.4453 ± 0.0686
+- spearman_edit_abs_beta: 0.6413 ± 0.1080
+- spearman_edit_abs_t: 0.7103 ± 0.0848
+- edit_auroc_inv_t: 0.8806 ± 0.0608
+- edit_auroc_inv_abs_beta: 0.8350 ± 0.0680
+- matched_cover: 0.2391 ± 0.0521
+- matched_acc_head: 0.5921 ± 0.0729
+- matched_acc_bound_on_gcr: 0.6346 ± 0.0852
+- matched_acc_head_on_gcr: 0.5805 ± 0.0727
+- matched_acc_pred: 0.4896 ± 0.0602
+- matched_acc_gcr_t: 0.6346 ± 0.0852
+- mean_cmi: 0.1222 ± 0.0183
+- corr_cmi_abs_t: 0.8007 ± 0.3438
+- global_pred_agree: 1.0000
+
+Paired differences:
+- auroc_bound_score - auroc_gcr_inv_t: 0.0000 ± 0.0000, t = 0.00
+- auroc_pred_std - auroc_gcr_inv_t: -0.1216 ± 0.0570, t = -6.03
+- auroc_head_inv_t - auroc_gcr_inv_t: -0.0155 ± 0.0259, t = -1.69
+- matched_acc_bound_on_gcr - matched_acc_gcr_t: 0.0000 ± 0.0000, t = 0.00
+- matched_acc_pred - matched_acc_gcr_t: -0.1450 ± 0.0909, t = -4.51
+- matched_acc_head_on_gcr - matched_acc_gcr_t: -0.0541 ± 0.0248, t = -6.18
+- auroc_gcr_inv_t - auroc_head_inv_t: 0.0155 ± 0.0259, t = 1.69
+- gnn_auroc_head_inv_t - gnn_auroc_pred_std: 0.0023 ± 0.0492, t = 0.12
+- edit_auroc_inv_t - edit_auroc_inv_abs_beta: 0.0456 ± 0.0301, t = 4.29
+- auroc_cmi - auroc_head_inv_t: -0.0055 ± 0.0110, t = -1.40
+
