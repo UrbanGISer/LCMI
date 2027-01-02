@@ -1,0 +1,1026 @@
+[
+  {
+    "seed": 11,
+    "scenario": "global",
+    "mean_degree": 32.963541666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.6923828125,
+    "shared_mse": 0.2270677418335107,
+    "mmoe_mse": 0.22660492633666757,
+    "multi_module_mse": 0.1102789544925177,
+    "mmoe_modules_mse": 0.11077555318974067,
+    "cmi_task_mse": 0.10697625790207031,
+    "local_multi_mse": 0.11822207922977819,
+    "local_cmi_mse": 0.10802917971343468,
+    "local_cmi_true_mse": 0.10802917971343468,
+    "oracle_mse": 0.10697625790207031,
+    "local_cmi_acc": 1.0,
+    "local_cmi_true_acc": 1.0,
+    "cmi_scores": [
+      [
+        0.8123454118067318,
+        0.02420601181478657
+      ],
+      [
+        0.024099760919130794,
+        0.6689299116351937
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "head": "local",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 23,
+    "scenario": "global",
+    "mean_degree": 32.713541666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.7014973958333334,
+    "shared_mse": 0.23622692194943407,
+    "mmoe_mse": 0.23696675221491764,
+    "multi_module_mse": 0.09425718543941716,
+    "mmoe_modules_mse": 0.09447211733372676,
+    "cmi_task_mse": 0.09668647871739892,
+    "local_multi_mse": 0.09671031790064008,
+    "local_cmi_mse": 0.09678699094838453,
+    "local_cmi_true_mse": 0.09678699094838453,
+    "oracle_mse": 0.09668647871739892,
+    "local_cmi_acc": 1.0,
+    "local_cmi_true_acc": 1.0,
+    "cmi_scores": [
+      [
+        0.7174987325399019,
+        0.006433831449994779
+      ],
+      [
+        -0.0,
+        0.6663824750777193
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 96,
+        "head": "local",
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "head": "local",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 37,
+    "scenario": "global",
+    "mean_degree": 32.229166666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.7171223958333334,
+    "shared_mse": 0.28933726180380803,
+    "mmoe_mse": 0.2970699973998228,
+    "multi_module_mse": 0.10589437870468113,
+    "mmoe_modules_mse": 0.10584308160601039,
+    "cmi_task_mse": 0.10704352091226965,
+    "local_multi_mse": 0.1262902386170197,
+    "local_cmi_mse": 0.11673737437647136,
+    "local_cmi_true_mse": 0.11673737437647136,
+    "oracle_mse": 0.10704352091226965,
+    "local_cmi_acc": 0.9817708333333333,
+    "local_cmi_true_acc": 0.9817708333333333,
+    "cmi_scores": [
+      [
+        0.6733222632390364,
+        0.010020974498799287
+      ],
+      [
+        -0.0,
+        0.7012062052340167
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.3
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 16,
+        "head": "global",
+        "alpha": 1.0
+      },
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 1.0
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 41,
+    "scenario": "global",
+    "mean_degree": 32.604166666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.7188585069444443,
+    "shared_mse": 0.23967219896952224,
+    "mmoe_mse": 0.23702226807413646,
+    "multi_module_mse": 0.10476645173559865,
+    "mmoe_modules_mse": 0.1057003869231021,
+    "cmi_task_mse": 0.10210816425633365,
+    "local_multi_mse": 0.10398797386195252,
+    "local_cmi_mse": 0.10831742045822894,
+    "local_cmi_true_mse": 0.10831742045822894,
+    "oracle_mse": 0.10210816425633365,
+    "local_cmi_acc": 1.0,
+    "local_cmi_true_acc": 1.0,
+    "cmi_scores": [
+      [
+        0.6631701551103704,
+        -0.0
+      ],
+      [
+        0.01321057746389941,
+        0.9089841791726505
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.3
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 96,
+        "head": "local",
+        "alpha": 0.3
+      },
+      {
+        "size": 48,
+        "head": "local",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 53,
+    "scenario": "global",
+    "mean_degree": 32.505208333333336,
+    "ari_mean": 1.0,
+    "window_purity": 0.6976996527777777,
+    "shared_mse": 0.24603068069582135,
+    "mmoe_mse": 0.23902894825097526,
+    "multi_module_mse": 0.10440657366932485,
+    "mmoe_modules_mse": 0.10425178368251284,
+    "cmi_task_mse": 0.09960507995536792,
+    "local_multi_mse": 0.11289752527844546,
+    "local_cmi_mse": 0.09960507995536792,
+    "local_cmi_true_mse": 0.09960507995536792,
+    "oracle_mse": 0.09960507995536792,
+    "local_cmi_acc": 0.9986979166666667,
+    "local_cmi_true_acc": 0.9986979166666667,
+    "cmi_scores": [
+      [
+        0.8106638901948521,
+        0.009798112810321483
+      ],
+      [
+        0.013380336806624073,
+        0.9182993544338315
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 0.1
+      },
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 67,
+    "scenario": "global",
+    "mean_degree": 32.776041666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.6978081597222222,
+    "shared_mse": 0.2759677589756223,
+    "mmoe_mse": 0.2771894470692588,
+    "multi_module_mse": 0.09762127582052307,
+    "mmoe_modules_mse": 0.09941595823733865,
+    "cmi_task_mse": 0.09492590293418071,
+    "local_multi_mse": 0.10476822386391302,
+    "local_cmi_mse": 0.09492590293418071,
+    "local_cmi_true_mse": 0.09492590293418071,
+    "oracle_mse": 0.09492590293418071,
+    "local_cmi_acc": 1.0,
+    "local_cmi_true_acc": 1.0,
+    "cmi_scores": [
+      [
+        0.7966711140435997,
+        -0.0
+      ],
+      [
+        0.010779533533336194,
+        0.744963919153908
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "alpha": 0.3
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 32,
+        "head": "global",
+        "alpha": 0.3
+      },
+      {
+        "size": 32,
+        "head": "global",
+        "alpha": 0.3
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 79,
+    "scenario": "global",
+    "mean_degree": 32.395833333333336,
+    "ari_mean": 1.0,
+    "window_purity": 0.7073567708333334,
+    "shared_mse": 0.24599017712575572,
+    "mmoe_mse": 0.26006660742190246,
+    "multi_module_mse": 0.1101453543503891,
+    "mmoe_modules_mse": 0.10965668718776891,
+    "cmi_task_mse": 0.11098631411076416,
+    "local_multi_mse": 0.11304320416057395,
+    "local_cmi_mse": 0.11713265722632354,
+    "local_cmi_true_mse": 0.11713265722632354,
+    "oracle_mse": 0.11098631411076416,
+    "local_cmi_acc": 0.9947916666666667,
+    "local_cmi_true_acc": 0.9947916666666667,
+    "cmi_scores": [
+      [
+        0.7518776161468711,
+        -0.0
+      ],
+      [
+        -0.0,
+        0.8822069708086672
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.3
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 64,
+        "head": "local",
+        "alpha": 0.1
+      },
+      {
+        "size": 16,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 83,
+    "scenario": "global",
+    "mean_degree": 32.484375,
+    "ari_mean": 1.0,
+    "window_purity": 0.6939019097222223,
+    "shared_mse": 0.2151322961282061,
+    "mmoe_mse": 0.2161931351253612,
+    "multi_module_mse": 0.08786890327030569,
+    "mmoe_modules_mse": 0.08855622355415593,
+    "cmi_task_mse": 0.08666276351000894,
+    "local_multi_mse": 0.09477416174398406,
+    "local_cmi_mse": 0.09350356381443328,
+    "local_cmi_true_mse": 0.09350356381443328,
+    "oracle_mse": 0.08588327772476287,
+    "local_cmi_acc": 0.9947916666666667,
+    "local_cmi_true_acc": 0.9947916666666667,
+    "cmi_scores": [
+      [
+        0.770214079781014,
+        0.0068953829410424525
+      ],
+      [
+        0.07848472820697129,
+        0.7039858145037445
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        false
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 0.1
+      },
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 11,
+    "scenario": "local",
+    "mean_degree": 32.963541666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.6923828125,
+    "shared_mse": 0.22685770464693664,
+    "mmoe_mse": 0.2302102385896549,
+    "multi_module_mse": 0.21710462816915374,
+    "mmoe_modules_mse": 0.23398517909043554,
+    "cmi_task_mse": 0.21710462816915374,
+    "local_multi_mse": 0.2412779545490002,
+    "local_cmi_mse": 0.2258039210338164,
+    "local_cmi_true_mse": 0.2258039210338164,
+    "oracle_mse": 0.1060417028526402,
+    "local_cmi_acc": 0.7278645833333333,
+    "local_cmi_true_acc": 0.7278645833333333,
+    "cmi_scores": [
+      [
+        0.09401582413559093,
+        0.3531521541092355
+      ],
+      [
+        0.227098495826939,
+        0.1009582881980966
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 64,
+        "alpha": 1.0
+      },
+      {
+        "size": 96,
+        "alpha": 1.0
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 32,
+        "head": "global",
+        "alpha": 3.0
+      },
+      {
+        "size": 16,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 23,
+    "scenario": "local",
+    "mean_degree": 32.713541666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.7014973958333334,
+    "shared_mse": 0.25613038746456185,
+    "mmoe_mse": 0.25709735176355764,
+    "multi_module_mse": 0.24061859973576222,
+    "mmoe_modules_mse": 0.25067349400993233,
+    "cmi_task_mse": 0.24061859973576222,
+    "local_multi_mse": 0.19168105081602826,
+    "local_cmi_mse": 0.20404896675444364,
+    "local_cmi_true_mse": 0.20404896675444364,
+    "oracle_mse": 0.0932664757675487,
+    "local_cmi_acc": 0.7434895833333333,
+    "local_cmi_true_acc": 0.7434895833333333,
+    "cmi_scores": [
+      [
+        0.21616136824677945,
+        0.18169936658088512
+      ],
+      [
+        0.11720775184033325,
+        0.13535962489266276
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 64,
+        "alpha": 0.3
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 96,
+        "head": "global",
+        "alpha": 0.1
+      },
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 3.0
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 37,
+    "scenario": "local",
+    "mean_degree": 32.229166666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.7171223958333334,
+    "shared_mse": 0.31989781834588105,
+    "mmoe_mse": 0.31986277182297845,
+    "multi_module_mse": 0.2984816516897202,
+    "mmoe_modules_mse": 0.3007328207458029,
+    "cmi_task_mse": 0.2984816516897202,
+    "local_multi_mse": 0.26177592761497787,
+    "local_cmi_mse": 0.24757464358382114,
+    "local_cmi_true_mse": 0.24757464358382114,
+    "oracle_mse": 0.10752947533842758,
+    "local_cmi_acc": 0.7916666666666667,
+    "local_cmi_true_acc": 0.7916666666666667,
+    "cmi_scores": [
+      [
+        0.09248620677094482,
+        0.1504020774213065
+      ],
+      [
+        0.10761655823028914,
+        0.16626926633571804
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 1.0
+      },
+      {
+        "size": 96,
+        "alpha": 0.3
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 16,
+        "head": "global",
+        "alpha": 3.0
+      },
+      {
+        "size": 96,
+        "head": "global",
+        "alpha": 1.0
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 41,
+    "scenario": "local",
+    "mean_degree": 32.604166666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.7188585069444443,
+    "shared_mse": 0.21883800509665274,
+    "mmoe_mse": 0.21338614725503668,
+    "multi_module_mse": 0.2159094421181733,
+    "mmoe_modules_mse": 0.20913883561046576,
+    "cmi_task_mse": 0.2159094421181733,
+    "local_multi_mse": 0.19471016116730683,
+    "local_cmi_mse": 0.20539963431778221,
+    "local_cmi_true_mse": 0.20539963431778221,
+    "oracle_mse": 0.10757444205044245,
+    "local_cmi_acc": 0.75390625,
+    "local_cmi_true_acc": 0.75390625,
+    "cmi_scores": [
+      [
+        0.1352248852172702,
+        0.08057531243832304
+      ],
+      [
+        0.06474938971778357,
+        0.21045184556046076
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 1.0
+      },
+      {
+        "size": 96,
+        "alpha": 0.3
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 48,
+        "head": "global",
+        "alpha": 3.0
+      },
+      {
+        "size": 16,
+        "head": "global",
+        "alpha": 0.3
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 53,
+    "scenario": "local",
+    "mean_degree": 32.505208333333336,
+    "ari_mean": 1.0,
+    "window_purity": 0.6976996527777777,
+    "shared_mse": 0.23192071158357286,
+    "mmoe_mse": 0.23310442428862432,
+    "multi_module_mse": 0.22255534581405606,
+    "mmoe_modules_mse": 0.2288150190489583,
+    "cmi_task_mse": 0.22255534581405606,
+    "local_multi_mse": 0.2236859764835789,
+    "local_cmi_mse": 0.2156186143623265,
+    "local_cmi_true_mse": 0.2156186143623265,
+    "oracle_mse": 0.09909092800034822,
+    "local_cmi_acc": 0.7682291666666667,
+    "local_cmi_true_acc": 0.7682291666666667,
+    "cmi_scores": [
+      [
+        0.1225405064550992,
+        0.1475639599680793
+      ],
+      [
+        0.10784822803449363,
+        0.2488966782693304
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "alpha": 0.3
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 64,
+        "head": "global",
+        "alpha": 0.1
+      },
+      {
+        "size": 96,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 67,
+    "scenario": "local",
+    "mean_degree": 32.776041666666664,
+    "ari_mean": 1.0,
+    "window_purity": 0.6978081597222222,
+    "shared_mse": 0.275211610294037,
+    "mmoe_mse": 0.273665220512359,
+    "multi_module_mse": 0.25714896093047945,
+    "mmoe_modules_mse": 0.2523357795238173,
+    "cmi_task_mse": 0.25714896093047945,
+    "local_multi_mse": 0.25386246755199177,
+    "local_cmi_mse": 0.28144332274134065,
+    "local_cmi_true_mse": 0.28144332274134065,
+    "oracle_mse": 0.10114450781557568,
+    "local_cmi_acc": 0.7630208333333333,
+    "local_cmi_true_acc": 0.7630208333333333,
+    "cmi_scores": [
+      [
+        0.11784199538208653,
+        0.05560756516081082
+      ],
+      [
+        0.1478349181437586,
+        0.17328212427062412
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.3
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 64,
+        "head": "global",
+        "alpha": 1.0
+      },
+      {
+        "size": 24,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 79,
+    "scenario": "local",
+    "mean_degree": 32.395833333333336,
+    "ari_mean": 1.0,
+    "window_purity": 0.7073567708333334,
+    "shared_mse": 0.25123479874647303,
+    "mmoe_mse": 0.25174329796514566,
+    "multi_module_mse": 0.24961676894900536,
+    "mmoe_modules_mse": 0.24800422773433634,
+    "cmi_task_mse": 0.24961676894900536,
+    "local_multi_mse": 0.2224980272139218,
+    "local_cmi_mse": 0.2760450840697247,
+    "local_cmi_true_mse": 0.2760450840697247,
+    "oracle_mse": 0.11515004457718091,
+    "local_cmi_acc": 0.7721354166666666,
+    "local_cmi_true_acc": 0.7721354166666666,
+    "cmi_scores": [
+      [
+        0.1824948150858473,
+        0.019599267467161546
+      ],
+      [
+        0.06694070080992871,
+        0.1856895203269335
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 1.0
+      },
+      {
+        "size": 96,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 16,
+        "head": "global",
+        "alpha": 0.1
+      },
+      {
+        "size": 16,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "seed": 83,
+    "scenario": "local",
+    "mean_degree": 32.484375,
+    "ari_mean": 1.0,
+    "window_purity": 0.6939019097222223,
+    "shared_mse": 0.20798734565779353,
+    "mmoe_mse": 0.2075981823901344,
+    "multi_module_mse": 0.19960033638991145,
+    "mmoe_modules_mse": 0.20027291894186222,
+    "cmi_task_mse": 0.19960033638991145,
+    "local_multi_mse": 0.18808402099069582,
+    "local_cmi_mse": 0.21011921858673174,
+    "local_cmi_true_mse": 0.21011921858673174,
+    "oracle_mse": 0.0862216282049198,
+    "local_cmi_acc": 0.7721354166666667,
+    "local_cmi_true_acc": 0.7721354166666667,
+    "cmi_scores": [
+      [
+        0.10622022657938765,
+        0.1894228251443698
+      ],
+      [
+        0.16944497399613953,
+        0.12306965155575773
+      ]
+    ],
+    "chosen": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "local_multi_cfg": [
+      {
+        "size": 96,
+        "alpha": 0.1
+      },
+      {
+        "size": 64,
+        "alpha": 0.1
+      }
+    ],
+    "local_cmi_cfg": [
+      {
+        "size": 48,
+        "head": "global",
+        "alpha": 0.1
+      },
+      {
+        "size": 32,
+        "head": "global",
+        "alpha": 0.1
+      }
+    ],
+    "aris": [
+      1.0,
+      1.0
+    ]
+  }
+]
