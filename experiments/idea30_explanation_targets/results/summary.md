@@ -1,0 +1,537 @@
+# Idea 30 retest summary
+
+seeds: 8
+seconds: 30.2
+seeds are 0..n-1; graph seed is 10000 + 100*seed + regime_index
+
+## disagree pool (ushape, steep, confound, saturated)
+
+- multi separated: 0.846 ± 0.159
+- multi textbook: 0.846 ± 0.159
+- multi one_head: 0.916 ± 0.059
+- multi one_unadj: 0.774 ± 0.213
+- multi one_shap: 0.576 ± 0.184
+- multi one_cmi: 0.675 ± 0.098
+- multi one_ice: 0.797 ± 0.221
+- multi pooled: 0.675 ± 0.098
+- separated_minus_textbook: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_head: -0.069 ± 0.119, t = -3.30
+- separated_minus_one_unadj: 0.072 ± 0.311, t = 1.31
+- separated_minus_one_shap: 0.270 ± 0.105, t = 14.53
+- separated_minus_one_cmi: 0.171 ± 0.117, t = 8.27
+- separated_minus_one_ice: 0.050 ± 0.173, t = 1.62
+- separated_minus_pooled: 0.171 ± 0.117, t = 8.27
+
+- separated: dep 0.938 ± 0.246, slope_sign 0.907 ± 0.095, causal_sign 0.899 ± 0.107, model_sign 0.769 ± 0.140, contrib 0.719 ± 0.457
+- textbook: dep 0.938 ± 0.246, slope_sign 0.907 ± 0.095, causal_sign 0.899 ± 0.107, model_sign 0.769 ± 0.140, contrib 0.719 ± 0.457
+- one_head: dep 1.000 ± 0.000, slope_sign 0.907 ± 0.095, causal_sign 0.899 ± 0.107, model_sign 0.772 ± 0.134, contrib 1.000 ± 0.000
+- one_unadj: dep 1.000 ± 0.000, slope_sign 0.660 ± 0.390, causal_sign 0.654 ± 0.389, model_sign 0.557 ± 0.299, contrib 1.000 ± 0.000
+- one_shap: dep 0.719 ± 0.457, slope_sign 0.492 ± 0.094, causal_sign 0.446 ± 0.115, model_sign 0.504 ± 0.090, contrib 0.719 ± 0.457
+- one_cmi: dep 0.938 ± 0.246, slope_sign 0.500 ± 0.000, causal_sign 0.500 ± 0.000, model_sign 0.500 ± 0.000, contrib 0.938 ± 0.246
+- one_ice: dep 0.688 ± 0.471, slope_sign 0.815 ± 0.144, causal_sign 0.793 ± 0.136, model_sign 1.000 ± 0.000, contrib 0.688 ± 0.471
+- pooled: dep 0.938 ± 0.246, slope_sign 0.500 ± 0.000, causal_sign 0.500 ± 0.000, model_sign 0.500 ± 0.000, contrib 0.938 ± 0.246
+
+## aligned
+
+- pred_mse_gnn: 0.047 ± 0.011
+- pred_mse_gcr: 0.057 ± 0.005
+- pred_mse_gnn_xonly: 0.482 ± 0.110
+- corr_pred_y: 0.990 ± 0.003
+- corr_xonly_y: 0.885 ± 0.039
+- mean_degree: 13.011 ± 0.210
+- stage1_x: 0.868 ± 0.053
+- stage1_z: 0.653 ± 0.041
+- stage1_u: 0.017 ± 0.004
+- gauss_x: 1.496 ± 0.069
+- gauss_z: 1.118 ± 0.057
+- gauss_u: 0.038 ± 0.007
+- abs_stage2_x: 1.187 ± 0.011
+- abs_deriv_x: 1.200 ± 0.000
+- mean_stage2_x: 1.187 ± 0.011
+- mean_unadj_x: 1.177 ± 0.100
+- mean_causal_x: 1.200 ± 0.000
+- mean_abs_shap_x: 1.028 ± 0.035
+- mean_abs_ice_x: 1.252 ± 0.084
+- mean_ice_x: 1.245 ± 0.090
+- mean_xonly_ice_x: 1.167 ± 0.963
+- mean_gcr_x: 1.187 ± 0.011
+- mean_gcr_ice_x: 1.187 ± 0.011
+- mean_refit_x: 1.187 ± 0.012
+- ablation_x: 1.610 ± 0.057
+- ablation_z: 0.753 ± 0.054
+- ablation_u: 0.027 ± 0.004
+- ushape_near0_stage1: 0.849 ± 0.073
+- ushape_near0_gauss: 1.470 ± 0.089
+- ushape_near0_abs_deriv: 1.200 ± 0.000
+- ushape_near0_abs_stage2: 1.189 ± 0.013
+- ushape_near0_abs_shap: 0.288 ± 0.056
+- sat_far_abs_ice: 1.243 ± 0.062
+- sat_far_abs_shap: 1.868 ± 0.109
+- sat_far_abs_deriv: 1.200 ± 0.000
+- sat_near_abs_ice: 1.257 ± 0.104
+- sat_near_abs_shap: 0.590 ± 0.049
+- stage1_vs_abs_stage2: 0.176 ± 0.047
+- stage1_vs_abs_deriv: 0.000 ± 0.000
+- stage2_vs_deriv: 0.000 ± 0.000
+- stage2_vs_causal: 0.000 ± 0.000
+- unadj_vs_causal: 0.000 ± 0.000
+- shap_vs_causal: 0.000 ± 0.000
+- shap_vs_ice: 0.045 ± 0.143
+- abs_shap_vs_abs_ice: -0.031 ± 0.145
+- gcr_vs_stage2: 0.503 ± 0.042
+- gcr_ice_vs_gcr: 1.000 ± 0.000
+- gcr_ice_mae_vs_gcr: 0.000 ± 0.000
+- refit_vs_gnn_ice: 0.132 ± 0.081
+- refit_vs_causal: 0.000 ± 0.000
+- ice_vs_causal: 0.000 ± 0.000
+- ice_vs_deriv: 0.000 ± 0.000
+- head_vs_ablation_rank: 1.000 ± 0.000
+- shap_vs_ablation_rank: 1.000 ± 0.000
+- cmi_vs_ablation_rank: 1.000 ± 0.000
+- local_cmi_x: 0.868 ± 0.053
+- global_cmi_x: 1.621 ± 0.037
+- local_cmi_u: 0.017 ± 0.004
+- local_slope_sign: 1.000 ± 0.000
+- global_slope_sign: 1.000 ± 0.000
+- global_slope: 1.199 ± 0.011
+- global_unadj: 1.193 ± 0.157
+- unadj_sign_vs_causal: 0.999 ± 0.001
+- adj_sign_vs_causal: 1.000 ± 0.000
+- xonly_ice_sign_vs_causal: 0.711 ± 0.173
+- full_ice_sign_vs_causal: 0.990 ± 0.014
+- multi separated: 0.998 ± 0.003
+- multi textbook: 0.998 ± 0.003
+- multi one_head: 0.998 ± 0.003
+- multi one_unadj: 0.998 ± 0.003
+- multi one_shap: 0.682 ± 0.046
+- multi one_cmi: 0.700 ± 0.000
+- multi one_ice: 0.996 ± 0.006
+- multi pooled: 0.700 ± 0.000
+- separated_minus_textbook: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_head: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_unadj: 0.000 ± 0.001, t = 1.53
+- separated_minus_one_shap: 0.315 ± 0.045, t = 19.67
+- separated_minus_one_cmi: 0.298 ± 0.003, t = 300.59
+- separated_minus_one_ice: 0.002 ± 0.003, t = 2.04
+- separated_minus_pooled: 0.298 ± 0.003, t = 300.59
+
+## ushape
+
+- pred_mse_gnn: 0.051 ± 0.012
+- pred_mse_gcr: 1.391 ± 0.321
+- pred_mse_gnn_xonly: 0.245 ± 0.033
+- corr_pred_y: 0.990 ± 0.003
+- corr_xonly_y: 0.949 ± 0.011
+- mean_degree: 13.077 ± 0.232
+- stage1_x: 0.308 ± 0.038
+- stage1_z: 0.125 ± 0.017
+- stage1_u: 0.023 ± 0.004
+- gauss_x: 0.306 ± 0.047
+- gauss_z: 0.172 ± 0.041
+- gauss_u: 0.039 ± 0.003
+- abs_stage2_x: 0.831 ± 0.077
+- abs_deriv_x: 1.648 ± 0.035
+- mean_stage2_x: 0.100 ± 0.056
+- mean_unadj_x: 0.114 ± 0.079
+- mean_causal_x: 1.006 ± 0.018
+- mean_abs_shap_x: 1.086 ± 0.162
+- mean_abs_ice_x: 1.690 ± 0.067
+- mean_ice_x: 0.002 ± 0.192
+- mean_xonly_ice_x: -0.070 ± 0.706
+- mean_gcr_x: 0.096 ± 0.049
+- mean_gcr_ice_x: 0.096 ± 0.049
+- mean_refit_x: 0.096 ± 0.044
+- ablation_x: 3.241 ± 0.601
+- ablation_z: 0.383 ± 0.070
+- ablation_u: 0.144 ± 0.079
+- ushape_near0_stage1: 0.230 ± 0.033
+- ushape_near0_gauss: 0.157 ± 0.035
+- ushape_near0_abs_deriv: 0.345 ± 0.016
+- ushape_near0_abs_stage2: 0.508 ± 0.069
+- ushape_near0_abs_shap: 1.074 ± 0.445
+- sat_far_abs_ice: 2.964 ± 0.187
+- sat_far_abs_shap: 1.604 ± 0.486
+- sat_far_abs_deriv: 3.080 ± 0.084
+- sat_near_abs_ice: 1.057 ± 0.074
+- sat_near_abs_shap: 0.843 ± 0.397
+- stage1_vs_abs_stage2: 0.271 ± 0.088
+- stage1_vs_abs_deriv: 0.341 ± 0.076
+- stage2_vs_deriv: 0.752 ± 0.045
+- stage2_vs_causal: 0.752 ± 0.045
+- unadj_vs_causal: 0.746 ± 0.045
+- shap_vs_causal: 0.004 ± 0.057
+- shap_vs_ice: 0.013 ± 0.073
+- abs_shap_vs_abs_ice: 0.006 ± 0.311
+- gcr_vs_stage2: 0.805 ± 0.044
+- gcr_ice_vs_gcr: 1.000 ± 0.000
+- gcr_ice_mae_vs_gcr: 0.000 ± 0.000
+- refit_vs_gnn_ice: 0.602 ± 0.076
+- refit_vs_causal: 0.657 ± 0.099
+- ice_vs_causal: 0.941 ± 0.015
+- ice_vs_deriv: 0.941 ± 0.015
+- head_vs_ablation_rank: 1.000 ± 0.000
+- shap_vs_ablation_rank: 0.938 ± 0.177
+- cmi_vs_ablation_rank: 1.000 ± 0.000
+- local_cmi_x: 0.308 ± 0.038
+- global_cmi_x: 0.023 ± 0.021
+- local_cmi_u: 0.023 ± 0.004
+- local_slope_sign: 0.781 ± 0.034
+- global_slope_sign: 0.486 ± 0.020
+- global_slope: 0.241 ± 0.220
+- global_unadj: 0.268 ± 0.253
+- unadj_sign_vs_causal: 0.749 ± 0.045
+- adj_sign_vs_causal: 0.750 ± 0.041
+- xonly_ice_sign_vs_causal: 0.781 ± 0.113
+- full_ice_sign_vs_causal: 0.805 ± 0.039
+- multi separated: 0.823 ± 0.074
+- multi textbook: 0.823 ± 0.074
+- multi one_head: 0.858 ± 0.016
+- multi one_unadj: 0.855 ± 0.016
+- multi one_shap: 0.621 ± 0.141
+- multi one_cmi: 0.700 ± 0.000
+- multi one_ice: 0.890 ± 0.142
+- multi pooled: 0.700 ± 0.000
+- separated_minus_textbook: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_head: -0.035 ± 0.071, t = -1.40
+- separated_minus_one_unadj: -0.032 ± 0.072, t = -1.26
+- separated_minus_one_shap: 0.202 ± 0.074, t = 7.69
+- separated_minus_one_cmi: 0.123 ± 0.074, t = 4.72
+- separated_minus_one_ice: -0.067 ± 0.175, t = -1.08
+- separated_minus_pooled: 0.123 ± 0.074, t = 4.72
+
+## steep
+
+- pred_mse_gnn: 4.299 ± 1.631
+- pred_mse_gcr: 9.952 ± 0.688
+- pred_mse_gnn_xonly: 8.729 ± 1.263
+- corr_pred_y: 0.806 ± 0.081
+- corr_xonly_y: 0.529 ± 0.083
+- mean_degree: 12.930 ± 0.243
+- stage1_x: 0.030 ± 0.008
+- stage1_z: 0.024 ± 0.006
+- stage1_u: 0.021 ± 0.003
+- gauss_x: 0.074 ± 0.017
+- gauss_z: 0.056 ± 0.013
+- gauss_u: 0.038 ± 0.005
+- abs_stage2_x: 7.426 ± 1.257
+- abs_deriv_x: 15.000 ± 0.000
+- mean_stage2_x: 6.637 ± 1.542
+- mean_unadj_x: 7.044 ± 1.569
+- mean_causal_x: 15.000 ± 0.000
+- mean_abs_shap_x: 1.714 ± 0.880
+- mean_abs_ice_x: 35.131 ± 15.488
+- mean_ice_x: 15.743 ± 21.962
+- mean_xonly_ice_x: 20.595 ± 25.469
+- mean_gcr_x: 6.246 ± 1.472
+- mean_gcr_ice_x: 6.246 ± 1.472
+- mean_refit_x: 6.298 ± 1.558
+- ablation_x: 7.755 ± 3.819
+- ablation_z: 7.586 ± 3.590
+- ablation_u: 6.405 ± 2.991
+- ushape_near0_stage1: 0.030 ± 0.008
+- ushape_near0_gauss: 0.074 ± 0.017
+- ushape_near0_abs_deriv: 15.000 ± 0.000
+- ushape_near0_abs_stage2: 7.426 ± 1.257
+- ushape_near0_abs_shap: 1.714 ± 0.880
+- sat_far_abs_ice: 0.000 ± 0.000
+- sat_far_abs_shap: 0.000 ± 0.000
+- sat_far_abs_deriv: 0.000 ± 0.000
+- sat_near_abs_ice: 35.131 ± 15.488
+- sat_near_abs_shap: 1.714 ± 0.880
+- stage1_vs_abs_stage2: 0.412 ± 0.084
+- stage1_vs_abs_deriv: 0.000 ± 0.000
+- stage2_vs_deriv: 0.000 ± 0.000
+- stage2_vs_causal: 0.000 ± 0.000
+- unadj_vs_causal: 0.000 ± 0.000
+- shap_vs_causal: 0.000 ± 0.000
+- shap_vs_ice: 0.092 ± 0.143
+- abs_shap_vs_abs_ice: -0.007 ± 0.156
+- gcr_vs_stage2: 0.475 ± 0.037
+- gcr_ice_vs_gcr: 1.000 ± 0.000
+- gcr_ice_mae_vs_gcr: 0.000 ± 0.000
+- refit_vs_gnn_ice: 0.042 ± 0.131
+- refit_vs_causal: 0.000 ± 0.000
+- ice_vs_causal: 0.000 ± 0.000
+- ice_vs_deriv: 0.000 ± 0.000
+- head_vs_ablation_rank: 0.562 ± 0.496
+- shap_vs_ablation_rank: 0.000 ± 0.845
+- cmi_vs_ablation_rank: 0.312 ± 0.704
+- local_cmi_x: 0.030 ± 0.008
+- global_cmi_x: 0.057 ± 0.021
+- local_cmi_u: 0.021 ± 0.003
+- local_slope_sign: 0.862 ± 0.040
+- global_slope_sign: 1.000 ± 0.000
+- global_slope: 13.261 ± 2.564
+- global_unadj: 13.177 ± 2.684
+- unadj_sign_vs_causal: 0.872 ± 0.041
+- adj_sign_vs_causal: 0.862 ± 0.040
+- xonly_ice_sign_vs_causal: 0.737 ± 0.154
+- full_ice_sign_vs_causal: 0.649 ± 0.158
+- multi separated: 0.650 ± 0.161
+- multi textbook: 0.650 ± 0.161
+- multi one_head: 0.869 ± 0.036
+- multi one_unadj: 0.873 ± 0.039
+- multi one_shap: 0.341 ± 0.119
+- multi one_cmi: 0.600 ± 0.185
+- multi one_ice: 0.510 ± 0.143
+- multi pooled: 0.600 ± 0.185
+- separated_minus_textbook: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_head: -0.219 ± 0.134, t = -4.63
+- separated_minus_one_unadj: -0.224 ± 0.130, t = -4.86
+- separated_minus_one_shap: 0.308 ± 0.151, t = 5.77
+- separated_minus_one_cmi: 0.050 ± 0.106, t = 1.33
+- separated_minus_one_ice: 0.140 ± 0.166, t = 2.38
+- separated_minus_pooled: 0.050 ± 0.106, t = 1.33
+
+## confound
+
+- pred_mse_gnn: 0.066 ± 0.014
+- pred_mse_gcr: 0.082 ± 0.006
+- pred_mse_gnn_xonly: 0.356 ± 0.046
+- corr_pred_y: 0.977 ± 0.005
+- corr_xonly_y: 0.870 ± 0.014
+- mean_degree: 13.053 ± 0.261
+- stage1_x: 0.319 ± 0.023
+- stage1_z: 0.566 ± 0.014
+- stage1_u: 0.018 ± 0.004
+- gauss_x: 0.498 ± 0.030
+- gauss_z: 1.008 ± 0.053
+- gauss_u: 0.040 ± 0.005
+- abs_stage2_x: 0.886 ± 0.024
+- abs_deriv_x: 1.000 ± 0.000
+- mean_stage2_x: -0.886 ± 0.024
+- mean_unadj_x: 0.785 ± 0.074
+- mean_causal_x: -1.000 ± 0.000
+- mean_abs_shap_x: 0.760 ± 0.127
+- mean_abs_ice_x: 1.031 ± 0.272
+- mean_ice_x: -0.980 ± 0.314
+- mean_xonly_ice_x: 1.171 ± 0.124
+- mean_gcr_x: -0.881 ± 0.024
+- mean_gcr_ice_x: -0.881 ± 0.024
+- mean_refit_x: -0.872 ± 0.039
+- ablation_x: 0.923 ± 0.332
+- ablation_z: 3.951 ± 0.484
+- ablation_u: 0.037 ± 0.014
+- ushape_near0_stage1: 0.313 ± 0.019
+- ushape_near0_gauss: 0.499 ± 0.030
+- ushape_near0_abs_deriv: 1.000 ± 0.000
+- ushape_near0_abs_stage2: 0.889 ± 0.016
+- ushape_near0_abs_shap: 0.316 ± 0.122
+- sat_far_abs_ice: 0.968 ± 0.299
+- sat_far_abs_shap: 1.355 ± 0.211
+- sat_far_abs_deriv: 1.000 ± 0.000
+- sat_near_abs_ice: 1.059 ± 0.278
+- sat_near_abs_shap: 0.503 ± 0.091
+- stage1_vs_abs_stage2: 0.595 ± 0.055
+- stage1_vs_abs_deriv: 0.000 ± 0.000
+- stage2_vs_deriv: 0.000 ± 0.000
+- stage2_vs_causal: 0.000 ± 0.000
+- unadj_vs_causal: 0.000 ± 0.000
+- shap_vs_causal: 0.000 ± 0.000
+- shap_vs_ice: 0.060 ± 0.255
+- abs_shap_vs_abs_ice: -0.041 ± 0.127
+- gcr_vs_stage2: 0.511 ± 0.050
+- gcr_ice_vs_gcr: 1.000 ± 0.000
+- gcr_ice_mae_vs_gcr: 0.000 ± 0.000
+- refit_vs_gnn_ice: 0.026 ± 0.137
+- refit_vs_causal: 0.000 ± 0.000
+- ice_vs_causal: 0.000 ± 0.000
+- ice_vs_deriv: 0.000 ± 0.000
+- head_vs_ablation_rank: 1.000 ± 0.000
+- shap_vs_ablation_rank: 1.000 ± 0.000
+- cmi_vs_ablation_rank: 1.000 ± 0.000
+- local_cmi_x: 0.319 ± 0.023
+- global_cmi_x: 0.458 ± 0.040
+- local_cmi_u: 0.018 ± 0.004
+- local_slope_sign: 0.998 ± 0.002
+- global_slope_sign: 1.000 ± 0.000
+- global_slope: -1.008 ± 0.025
+- global_unadj: 0.932 ± 0.039
+- unadj_sign_vs_causal: 0.009 ± 0.010
+- adj_sign_vs_causal: 0.998 ± 0.002
+- xonly_ice_sign_vs_causal: 0.090 ± 0.030
+- full_ice_sign_vs_causal: 0.930 ± 0.078
+- multi separated: 0.985 ± 0.016
+- multi textbook: 0.985 ± 0.016
+- multi one_head: 0.985 ± 0.015
+- multi one_unadj: 0.419 ± 0.018
+- multi one_shap: 0.691 ± 0.079
+- multi one_cmi: 0.700 ± 0.000
+- multi one_ice: 0.972 ± 0.031
+- multi pooled: 0.700 ± 0.000
+- separated_minus_textbook: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_head: 0.000 ± 0.001, t = 0.00
+- separated_minus_one_unadj: 0.566 ± 0.034, t = 47.45
+- separated_minus_one_shap: 0.294 ± 0.086, t = 9.69
+- separated_minus_one_cmi: 0.285 ± 0.016, t = 51.29
+- separated_minus_one_ice: 0.013 ± 0.015, t = 2.42
+- separated_minus_pooled: 0.285 ± 0.016, t = 51.29
+
+## saturated
+
+- pred_mse_gnn: 0.047 ± 0.014
+- pred_mse_gcr: 0.214 ± 0.021
+- pred_mse_gnn_xonly: 0.181 ± 0.027
+- corr_pred_y: 0.977 ± 0.008
+- corr_xonly_y: 0.908 ± 0.018
+- mean_degree: 13.108 ± 0.147
+- stage1_x: 0.395 ± 0.040
+- stage1_z: 0.141 ± 0.022
+- stage1_u: 0.022 ± 0.004
+- gauss_x: 0.544 ± 0.032
+- gauss_z: 0.275 ± 0.032
+- gauss_u: 0.039 ± 0.005
+- abs_stage2_x: 0.724 ± 0.033
+- abs_deriv_x: 0.686 ± 0.056
+- mean_stage2_x: 0.722 ± 0.033
+- mean_unadj_x: 0.725 ± 0.058
+- mean_causal_x: 0.573 ± 0.060
+- mean_abs_shap_x: 0.880 ± 0.041
+- mean_abs_ice_x: 0.845 ± 0.103
+- mean_ice_x: 0.741 ± 0.084
+- mean_xonly_ice_x: 0.728 ± 0.361
+- mean_gcr_x: 0.725 ± 0.035
+- mean_gcr_ice_x: 0.725 ± 0.035
+- mean_refit_x: 0.725 ± 0.033
+- ablation_x: 0.840 ± 0.041
+- ablation_z: 0.222 ± 0.025
+- ablation_u: 0.057 ± 0.012
+- ushape_near0_stage1: 0.482 ± 0.051
+- ushape_near0_gauss: 0.635 ± 0.027
+- ushape_near0_abs_deriv: 2.410 ± 0.088
+- ushape_near0_abs_stage2: 0.867 ± 0.062
+- ushape_near0_abs_shap: 0.418 ± 0.055
+- sat_far_abs_ice: 0.264 ± 0.081
+- sat_far_abs_shap: 1.163 ± 0.084
+- sat_far_abs_deriv: 0.002 ± 0.000
+- sat_near_abs_ice: 1.210 ± 0.118
+- sat_near_abs_shap: 0.704 ± 0.044
+- stage1_vs_abs_stage2: 0.479 ± 0.090
+- stage1_vs_abs_deriv: 0.344 ± 0.050
+- stage2_vs_deriv: 0.524 ± 0.072
+- stage2_vs_causal: 0.416 ± 0.057
+- unadj_vs_causal: 0.392 ± 0.038
+- shap_vs_causal: -0.545 ± 0.048
+- shap_vs_ice: 0.020 ± 0.162
+- abs_shap_vs_abs_ice: -0.537 ± 0.136
+- gcr_vs_stage2: 0.728 ± 0.077
+- gcr_ice_vs_gcr: 1.000 ± 0.000
+- gcr_ice_mae_vs_gcr: 0.000 ± 0.000
+- refit_vs_gnn_ice: 0.255 ± 0.164
+- refit_vs_causal: 0.364 ± 0.114
+- ice_vs_causal: 0.446 ± 0.130
+- ice_vs_deriv: 0.727 ± 0.072
+- head_vs_ablation_rank: 1.000 ± 0.000
+- shap_vs_ablation_rank: 0.938 ± 0.177
+- cmi_vs_ablation_rank: 1.000 ± 0.000
+- local_cmi_x: 0.395 ± 0.040
+- global_cmi_x: 0.588 ± 0.037
+- local_cmi_u: 0.022 ± 0.004
+- local_slope_sign: 0.988 ± 0.006
+- global_slope_sign: 1.000 ± 0.000
+- global_slope: 0.668 ± 0.021
+- global_unadj: 0.668 ± 0.064
+- unadj_sign_vs_causal: 0.987 ± 0.009
+- adj_sign_vs_causal: 0.988 ± 0.007
+- xonly_ice_sign_vs_causal: 0.684 ± 0.143
+- full_ice_sign_vs_causal: 0.788 ± 0.061
+- multi separated: 0.927 ± 0.077
+- multi textbook: 0.927 ± 0.077
+- multi one_head: 0.951 ± 0.013
+- multi one_unadj: 0.950 ± 0.015
+- multi one_shap: 0.651 ± 0.148
+- multi one_cmi: 0.700 ± 0.000
+- multi one_ice: 0.815 ± 0.186
+- multi pooled: 0.700 ± 0.000
+- separated_minus_textbook: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_head: -0.023 ± 0.070, t = -0.94
+- separated_minus_one_unadj: -0.023 ± 0.067, t = -0.95
+- separated_minus_one_shap: 0.277 ± 0.075, t = 10.48
+- separated_minus_one_cmi: 0.227 ± 0.077, t = 8.37
+- separated_minus_one_ice: 0.112 ± 0.209, t = 1.52
+- separated_minus_pooled: 0.227 ± 0.077, t = 8.37
+
+## flip
+
+- pred_mse_gnn: 0.239 ± 0.160
+- pred_mse_gcr: 0.882 ± 0.099
+- pred_mse_gnn_xonly: 0.865 ± 0.389
+- corr_pred_y: 0.947 ± 0.035
+- corr_xonly_y: 0.792 ± 0.097
+- mean_degree: 13.022 ± 0.280
+- stage1_x: 0.518 ± 0.029
+- stage1_z: 0.070 ± 0.015
+- stage1_u: 0.018 ± 0.002
+- gauss_x: 0.588 ± 0.054
+- gauss_z: 0.153 ± 0.030
+- gauss_u: 0.040 ± 0.002
+- abs_stage2_x: 0.988 ± 0.043
+- abs_deriv_x: 1.500 ± 0.000
+- mean_stage2_x: 0.025 ± 0.135
+- mean_unadj_x: 0.007 ± 0.146
+- mean_causal_x: 0.000 ± 0.000
+- mean_abs_shap_x: 1.030 ± 0.405
+- mean_abs_ice_x: 2.241 ± 0.727
+- mean_ice_x: 0.352 ± 0.870
+- mean_xonly_ice_x: -0.367 ± 1.084
+- mean_gcr_x: 0.025 ± 0.123
+- mean_gcr_ice_x: 0.025 ± 0.123
+- mean_refit_x: 0.015 ± 0.133
+- ablation_x: 2.249 ± 0.389
+- ablation_z: 2.136 ± 1.233
+- ablation_u: 0.554 ± 0.340
+- ushape_near0_stage1: 0.484 ± 0.036
+- ushape_near0_gauss: 0.562 ± 0.064
+- ushape_near0_abs_deriv: 1.500 ± 0.000
+- ushape_near0_abs_stage2: 0.945 ± 0.065
+- ushape_near0_abs_shap: 0.906 ± 0.641
+- sat_far_abs_ice: 2.834 ± 1.143
+- sat_far_abs_shap: 1.249 ± 0.285
+- sat_far_abs_deriv: 1.500 ± 0.000
+- sat_near_abs_ice: 1.927 ± 0.533
+- sat_near_abs_shap: 0.916 ± 0.578
+- stage1_vs_abs_stage2: 0.312 ± 0.092
+- stage1_vs_abs_deriv: 0.000 ± 0.000
+- stage2_vs_deriv: 0.735 ± 0.018
+- stage2_vs_causal: 0.735 ± 0.018
+- unadj_vs_causal: 0.730 ± 0.023
+- shap_vs_causal: 0.030 ± 0.121
+- shap_vs_ice: -0.015 ± 0.200
+- abs_shap_vs_abs_ice: 0.011 ± 0.246
+- gcr_vs_stage2: 0.884 ± 0.009
+- gcr_ice_vs_gcr: 1.000 ± 0.000
+- gcr_ice_mae_vs_gcr: 0.000 ± 0.000
+- refit_vs_gnn_ice: 0.598 ± 0.132
+- refit_vs_causal: 0.728 ± 0.074
+- ice_vs_causal: 0.442 ± 0.115
+- ice_vs_deriv: 0.442 ± 0.115
+- head_vs_ablation_rank: 0.750 ± 0.267
+- shap_vs_ablation_rank: 0.562 ± 0.678
+- cmi_vs_ablation_rank: 0.750 ± 0.267
+- local_cmi_x: 0.518 ± 0.029
+- global_cmi_x: 0.025 ± 0.018
+- local_cmi_u: 0.018 ± 0.002
+- local_slope_sign: 0.942 ± 0.012
+- global_slope_sign: 0.500 ± 0.000
+- global_slope: 0.077 ± 0.333
+- global_unadj: 0.030 ± 0.341
+- unadj_sign_vs_causal: 0.939 ± 0.016
+- adj_sign_vs_causal: 0.942 ± 0.012
+- xonly_ice_sign_vs_causal: 0.637 ± 0.052
+- full_ice_sign_vs_causal: 0.769 ± 0.073
+- multi separated: 0.882 ± 0.095
+- multi textbook: 0.882 ± 0.095
+- multi one_head: 0.928 ± 0.015
+- multi one_unadj: 0.927 ± 0.013
+- multi one_shap: 0.606 ± 0.188
+- multi one_cmi: 0.700 ± 0.000
+- multi one_ice: 0.658 ± 0.221
+- multi pooled: 0.700 ± 0.000
+- separated_minus_textbook: 0.000 ± 0.000, t = 0.00
+- separated_minus_one_head: -0.046 ± 0.091, t = -1.43
+- separated_minus_one_unadj: -0.045 ± 0.092, t = -1.38
+- separated_minus_one_shap: 0.276 ± 0.102, t = 7.65
+- separated_minus_one_cmi: 0.182 ± 0.095, t = 5.40
+- separated_minus_one_ice: 0.224 ± 0.244, t = 2.60
+- separated_minus_pooled: 0.182 ± 0.095, t = 5.40
+
