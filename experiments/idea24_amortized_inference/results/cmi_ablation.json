@@ -1,0 +1,17 @@
+{
+  "note": "Matched-seed ablation. Local CMI columns removed from amort_head features. Same graphs as the main 8-seed run.",
+  "main_piecewise": {
+    "full_slope_rmse_mean": 0.3603623105689451,
+    "nocmi_slope_rmse_mean": 0.36836862912007395,
+    "nocmi_slope_rmse_sd": 0.046474871102438815,
+    "nocmi_minus_full": {"mean": 0.00800631855112887, "sd": 0.016322140532493173, "t": 1.3873969847453882, "wins": 4},
+    "nocmi_minus_local": {"mean": -0.07802202614196324, "sd": 0.10538030737068968, "t": -2.0941257486687186, "wins": 8}
+  },
+  "main_smooth": {
+    "full_slope_rmse_mean": 0.46387182481357847,
+    "nocmi_slope_rmse_mean": 0.4600393940295766,
+    "nocmi_slope_rmse_sd": 0.06723593151958175,
+    "nocmi_minus_full": {"mean": -0.0038324307840018057, "sd": 0.021408482927139434, "t": -0.5063297207968676, "wins": 5},
+    "nocmi_minus_local": {"mean": -0.07050234135007988, "sd": 0.08054887685714, "t": -2.475648853383171, "wins": 8}
+  }
+}

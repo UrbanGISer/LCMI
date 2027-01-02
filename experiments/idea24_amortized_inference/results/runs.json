@@ -1,0 +1,2754 @@
+[
+  {
+    "seed": 0,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 1,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.526041666666668,
+    "purity_1hop": 0.8303532402966024,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.5193398489845472,
+        "slope_rmse": 0.3765946181354946
+      },
+      "laplacian": {
+        "mse": 0.5193398489845472,
+        "slope_rmse": 0.3765946181354946
+      },
+      "shrink": {
+        "mse": 0.5193398489845472,
+        "slope_rmse": 0.3765946181354946
+      },
+      "amort_raw": {
+        "mse": 0.5930662132084368,
+        "slope_rmse": 0.5199040444070893
+      },
+      "amort_head": {
+        "mse": 0.5182430521533835,
+        "slope_rmse": 0.3635372535284139
+      },
+      "generic_node": {
+        "mse": 1.1860360866738522,
+        "slope_rmse": 0.8306780025593999,
+        "y_mse": 1.057160677442192
+      },
+      "generic_raw_y": {
+        "mse": 1.1329244270519074,
+        "slope_rmse": 0.8093034670753773,
+        "y_mse": 1.3499274213864931
+      },
+      "generic_obs": {
+        "mse": 1.216963281585845,
+        "slope_rmse": 0.8289904893462482,
+        "y_mse": 1.3827422519126549
+      },
+      "generic_finetune": {
+        "mse": 1.1853566917439182,
+        "slope_rmse": 0.8259746908983273,
+        "y_mse": 1.0828602936845952
+      },
+      "generic_head_y": {
+        "mse": 1.221193292144253,
+        "slope_rmse": 0.8338050277111998,
+        "y_mse": 1.321065653390438
+      },
+      "generic_cmi": {
+        "mse": 0.9463495154027407,
+        "slope_rmse": 0.7698691848371305
+      },
+      "amort_mismatch": {
+        "mse": 0.9283603096328649,
+        "slope_rmse": 0.705977234792579
+      },
+      "amort_shuffled": {
+        "mse": 1.159478224110423,
+        "slope_rmse": 0.8206325987653501
+      },
+      "amort_noy": {
+        "mse": 1.262339980574521,
+        "slope_rmse": 0.8370022948955799
+      },
+      "global": {
+        "mse": 0.9860845290846361,
+        "slope_rmse": 0.8329238906403876
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8510905108732552,
+    "shuffle_amort_slope_rmse": 0.9647846838318792,
+    "oracle_mse": 0.3183431652484199,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 0,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.15,
+    "mean_degree": 21.145833333333332,
+    "purity_1hop": 0.840638292788986,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "ridge",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.6930437969462478,
+        "slope_rmse": 0.44126848474549524
+      },
+      "laplacian": {
+        "mse": 0.6581088179940315,
+        "slope_rmse": 0.34968768124702815
+      },
+      "shrink": {
+        "mse": 0.6944977806572534,
+        "slope_rmse": 0.4449852465384953
+      },
+      "amort_raw": {
+        "mse": 0.7508906219304037,
+        "slope_rmse": 0.4886391336421666
+      },
+      "amort_head": {
+        "mse": 0.6882430202388565,
+        "slope_rmse": 0.41382339304801496
+      },
+      "generic_node": {
+        "mse": 1.4009380622372045,
+        "slope_rmse": 0.7986532180149504,
+        "y_mse": 1.3848316267909153
+      },
+      "generic_raw_y": {
+        "mse": 1.708313671428804,
+        "slope_rmse": 0.9188904841874701,
+        "y_mse": 1.8733512206471996
+      },
+      "generic_obs": {
+        "mse": 1.6479593602820164,
+        "slope_rmse": 0.8779663498677726,
+        "y_mse": 2.0984183227640036
+      },
+      "generic_finetune": {
+        "mse": 1.3427994577554574,
+        "slope_rmse": 0.7562803870665514,
+        "y_mse": 1.763594426419688
+      },
+      "generic_head_y": {
+        "mse": 1.7487627658012093,
+        "slope_rmse": 0.9269002204708757,
+        "y_mse": 1.859191077464335
+      },
+      "generic_cmi": {
+        "mse": 1.7993405431308314,
+        "slope_rmse": 0.9129616951155479
+      },
+      "amort_mismatch": {
+        "mse": 1.2249199022812314,
+        "slope_rmse": 0.7371573177847929
+      },
+      "amort_shuffled": {
+        "mse": 1.7604426760842926,
+        "slope_rmse": 0.9430719115292352
+      },
+      "amort_noy": {
+        "mse": 1.8446386642249613,
+        "slope_rmse": 0.9554011061540106
+      },
+      "global": {
+        "mse": 1.5828957315688013,
+        "slope_rmse": 0.9215211524925814
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9235418601081794,
+    "shuffle_amort_slope_rmse": 1.0543099859262848,
+    "oracle_mse": 0.34442815108755775,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 0,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.1875,
+    "purity_1hop": 0.8307235653927562,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.33386068191628,
+        "slope_rmse": 0.6608734831624068
+      },
+      "laplacian": {
+        "mse": 1.33386068191628,
+        "slope_rmse": 0.6608734831624068
+      },
+      "shrink": {
+        "mse": 1.33386068191628,
+        "slope_rmse": 0.6608734831624068
+      },
+      "amort_raw": {
+        "mse": 1.334198719385367,
+        "slope_rmse": 0.7014048703116692
+      },
+      "amort_head": {
+        "mse": 1.17403060690605,
+        "slope_rmse": 0.5336273370759366
+      },
+      "generic_node": {
+        "mse": 1.5825233284452518,
+        "slope_rmse": 0.8129492227282287,
+        "y_mse": 1.4556275061754205
+      },
+      "generic_raw_y": {
+        "mse": 1.6417166492860018,
+        "slope_rmse": 0.825599701470186,
+        "y_mse": 1.7868895757278804
+      },
+      "generic_obs": {
+        "mse": 1.6272876928938627,
+        "slope_rmse": 0.81386991755053,
+        "y_mse": 1.945306455377807
+      },
+      "generic_finetune": {
+        "mse": 1.5785782830966564,
+        "slope_rmse": 0.8042321691823044,
+        "y_mse": 1.5973361875312213
+      },
+      "generic_head_y": {
+        "mse": 1.6491315229120853,
+        "slope_rmse": 0.8309170446591702,
+        "y_mse": 1.8061198527423954
+      },
+      "generic_cmi": {
+        "mse": 1.2404414142545603,
+        "slope_rmse": 0.648631750598172
+      },
+      "amort_mismatch": {
+        "mse": 1.3214647746706036,
+        "slope_rmse": 0.6642435538888541
+      },
+      "amort_shuffled": {
+        "mse": 1.585816298943035,
+        "slope_rmse": 0.8096564125516901
+      },
+      "amort_noy": {
+        "mse": 1.62456520003365,
+        "slope_rmse": 0.8567161299111193
+      },
+      "global": {
+        "mse": 1.4374638604077594,
+        "slope_rmse": 0.8080688482499834
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8652921493083169,
+    "shuffle_amort_slope_rmse": 0.8729316787121941,
+    "oracle_mse": 0.7382344347284997,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 0,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 2,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.578125,
+    "purity_1hop": 0.8450166660299888,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.7798192676527522,
+        "slope_rmse": 0.86234932165208
+      },
+      "laplacian": {
+        "mse": 1.7798192676527522,
+        "slope_rmse": 0.86234932165208
+      },
+      "shrink": {
+        "mse": 1.7798192676527522,
+        "slope_rmse": 0.86234932165208
+      },
+      "amort_raw": {
+        "mse": 2.039799392856885,
+        "slope_rmse": 0.9807752339052006
+      },
+      "amort_head": {
+        "mse": 1.8297935247367612,
+        "slope_rmse": 0.8430786384304059
+      },
+      "generic_node": {
+        "mse": 1.9215561592847217,
+        "slope_rmse": 0.9417465500958665,
+        "y_mse": 1.8537809745278904
+      },
+      "generic_raw_y": {
+        "mse": 1.9120383922552149,
+        "slope_rmse": 0.9342606220529713,
+        "y_mse": 2.2750659953990344
+      },
+      "generic_obs": {
+        "mse": 1.8218598451265238,
+        "slope_rmse": 0.8942704719321716,
+        "y_mse": 2.591593230084568
+      },
+      "generic_finetune": {
+        "mse": 1.8446829046948752,
+        "slope_rmse": 0.9061919555250839,
+        "y_mse": 2.0638400563211103
+      },
+      "generic_head_y": {
+        "mse": 1.9181599519258437,
+        "slope_rmse": 0.9362352096511178,
+        "y_mse": 2.2478470417544507
+      },
+      "generic_cmi": {
+        "mse": 1.9082232078834886,
+        "slope_rmse": 0.920094942197337
+      },
+      "amort_mismatch": {
+        "mse": 1.7855870871210853,
+        "slope_rmse": 0.8618697281404372
+      },
+      "amort_shuffled": {
+        "mse": 1.9331374611160668,
+        "slope_rmse": 0.9467422593553605
+      },
+      "amort_noy": {
+        "mse": 1.8964656683510082,
+        "slope_rmse": 0.9360791024276623
+      },
+      "global": {
+        "mse": 1.9139599724305014,
+        "slope_rmse": 0.960626369297944
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9413316435141381,
+    "shuffle_amort_slope_rmse": 0.9773733930435964,
+    "oracle_mse": 0.8314982947556945,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 1,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.979166666666668,
+    "purity_1hop": 0.8351528946088314,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.5101843448921076,
+        "slope_rmse": 0.47323363622544684
+      },
+      "laplacian": {
+        "mse": 0.4403142356062607,
+        "slope_rmse": 0.35395209793594656
+      },
+      "shrink": {
+        "mse": 0.5101843448921076,
+        "slope_rmse": 0.47323363622544684
+      },
+      "amort_raw": {
+        "mse": 0.4467188162433668,
+        "slope_rmse": 0.417911328437237
+      },
+      "amort_head": {
+        "mse": 0.4567382320722736,
+        "slope_rmse": 0.3826068602966975
+      },
+      "generic_node": {
+        "mse": 0.9006635057575391,
+        "slope_rmse": 0.7863043928072548,
+        "y_mse": 0.7998817764514377
+      },
+      "generic_raw_y": {
+        "mse": 1.003387500923637,
+        "slope_rmse": 0.8377524051256994,
+        "y_mse": 1.1508007955869488
+      },
+      "generic_obs": {
+        "mse": 0.9089060328249957,
+        "slope_rmse": 0.8005629991150356,
+        "y_mse": 1.3513640909093938
+      },
+      "generic_finetune": {
+        "mse": 0.8318603955497917,
+        "slope_rmse": 0.7462535160876804,
+        "y_mse": 0.9120596075440237
+      },
+      "generic_head_y": {
+        "mse": 1.0212112207913535,
+        "slope_rmse": 0.8588469161574257,
+        "y_mse": 1.1268180259854386
+      },
+      "generic_cmi": {
+        "mse": 0.7840053499026479,
+        "slope_rmse": 0.8312934164119329
+      },
+      "amort_mismatch": {
+        "mse": 0.8241953789967059,
+        "slope_rmse": 0.723608996536008
+      },
+      "amort_shuffled": {
+        "mse": 1.0228469227064818,
+        "slope_rmse": 0.854034113511204
+      },
+      "amort_noy": {
+        "mse": 1.191189123759655,
+        "slope_rmse": 1.0161997788280905
+      },
+      "global": {
+        "mse": 1.0548589155401806,
+        "slope_rmse": 0.8417655734583166
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8667641676602138,
+    "shuffle_amort_slope_rmse": 1.0617868532102606,
+    "oracle_mse": 0.244634025987309,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 1,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.84375,
+    "purity_1hop": 0.8252748539792574,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.844152565683286,
+        "slope_rmse": 0.5334400750879891
+      },
+      "laplacian": {
+        "mse": 0.7955174739218234,
+        "slope_rmse": 0.4599033935187847
+      },
+      "shrink": {
+        "mse": 0.844152565683286,
+        "slope_rmse": 0.5334400750879891
+      },
+      "amort_raw": {
+        "mse": 0.78764596816851,
+        "slope_rmse": 0.5029982072943303
+      },
+      "amort_head": {
+        "mse": 0.8055216276103185,
+        "slope_rmse": 0.5316662023579299
+      },
+      "generic_node": {
+        "mse": 1.7540909547772883,
+        "slope_rmse": 0.9651516723423268,
+        "y_mse": 1.4512611192893774
+      },
+      "generic_raw_y": {
+        "mse": 1.735417905430601,
+        "slope_rmse": 0.9521482219289583,
+        "y_mse": 1.4750969723301322
+      },
+      "generic_obs": {
+        "mse": 1.7592417091287633,
+        "slope_rmse": 0.9627274424876,
+        "y_mse": 1.480003485471321
+      },
+      "generic_finetune": {
+        "mse": 1.7057476097223963,
+        "slope_rmse": 0.9435532964651022,
+        "y_mse": 1.4234918772138057
+      },
+      "generic_head_y": {
+        "mse": 1.832412191754466,
+        "slope_rmse": 0.9902476562666539,
+        "y_mse": 1.435985762927741
+      },
+      "generic_cmi": {
+        "mse": 1.0813468243318576,
+        "slope_rmse": 0.8422788685391402
+      },
+      "amort_mismatch": {
+        "mse": 1.3343833034203805,
+        "slope_rmse": 0.7957215438494004
+      },
+      "amort_shuffled": {
+        "mse": 1.714119520837743,
+        "slope_rmse": 0.9530022755260681
+      },
+      "amort_noy": {
+        "mse": 1.7012387541157272,
+        "slope_rmse": 0.9627001642836643
+      },
+      "global": {
+        "mse": 1.2802034092867738,
+        "slope_rmse": 0.9688426865376357
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9967403163956845,
+    "shuffle_amort_slope_rmse": 1.1802741494569324,
+    "oracle_mse": 0.2625884653924148,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 1,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.916666666666668,
+    "purity_1hop": 0.8343828903885617,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.154330723837146,
+        "slope_rmse": 0.7009708009484494
+      },
+      "laplacian": {
+        "mse": 1.150309536365897,
+        "slope_rmse": 0.706200993577686
+      },
+      "shrink": {
+        "mse": 1.154330723837146,
+        "slope_rmse": 0.7009708009484494
+      },
+      "amort_raw": {
+        "mse": 1.0218959136049532,
+        "slope_rmse": 0.6277733405044181
+      },
+      "amort_head": {
+        "mse": 1.0365856282550083,
+        "slope_rmse": 0.578636049393781
+      },
+      "generic_node": {
+        "mse": 1.2736272348349478,
+        "slope_rmse": 0.823062476294198,
+        "y_mse": 1.3001301462506702
+      },
+      "generic_raw_y": {
+        "mse": 1.2959614543253177,
+        "slope_rmse": 0.8408106776218193,
+        "y_mse": 1.626935735204898
+      },
+      "generic_obs": {
+        "mse": 1.2840812408656703,
+        "slope_rmse": 0.8266356164096291,
+        "y_mse": 1.628553626692487
+      },
+      "generic_finetune": {
+        "mse": 1.2483591243091252,
+        "slope_rmse": 0.8032337512337582,
+        "y_mse": 1.3213809674339785
+      },
+      "generic_head_y": {
+        "mse": 1.2920422442758517,
+        "slope_rmse": 0.8372656888667955,
+        "y_mse": 1.6363834524581065
+      },
+      "generic_cmi": {
+        "mse": 1.1841013009877626,
+        "slope_rmse": 0.6482173435067812
+      },
+      "amort_mismatch": {
+        "mse": 1.1395333650518857,
+        "slope_rmse": 0.6995727685342974
+      },
+      "amort_shuffled": {
+        "mse": 1.284384844412947,
+        "slope_rmse": 0.8299812817318107
+      },
+      "amort_noy": {
+        "mse": 1.3015776326485446,
+        "slope_rmse": 0.836953672182231
+      },
+      "global": {
+        "mse": 1.2713206955524117,
+        "slope_rmse": 0.8218484038303393
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9750234679250875,
+    "shuffle_amort_slope_rmse": 1.0770249430278491,
+    "oracle_mse": 0.7356090220905995,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 1,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 2,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.09375,
+    "purity_1hop": 0.8315345970913119,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.4367611963684537,
+        "slope_rmse": 0.7802045514932796
+      },
+      "laplacian": {
+        "mse": 1.4367611963684537,
+        "slope_rmse": 0.7802045514932796
+      },
+      "shrink": {
+        "mse": 1.4367611963684537,
+        "slope_rmse": 0.7802045514932796
+      },
+      "amort_raw": {
+        "mse": 1.393012086144085,
+        "slope_rmse": 0.7643235966176095
+      },
+      "amort_head": {
+        "mse": 1.1746936897025162,
+        "slope_rmse": 0.6873912666826596
+      },
+      "generic_node": {
+        "mse": 1.8524340602428215,
+        "slope_rmse": 0.9771679261951169,
+        "y_mse": 1.7525659109457354
+      },
+      "generic_raw_y": {
+        "mse": 1.8228331816816024,
+        "slope_rmse": 0.9700458447047042,
+        "y_mse": 1.8552589144506473
+      },
+      "generic_obs": {
+        "mse": 1.720315661682702,
+        "slope_rmse": 0.9326017727290461,
+        "y_mse": 2.000407923401687
+      },
+      "generic_finetune": {
+        "mse": 1.7157085160882046,
+        "slope_rmse": 0.9287444573489714,
+        "y_mse": 2.057809717754083
+      },
+      "generic_head_y": {
+        "mse": 1.835218135592911,
+        "slope_rmse": 0.9740741698047295,
+        "y_mse": 1.8470367328225312
+      },
+      "generic_cmi": {
+        "mse": 1.3766645548429608,
+        "slope_rmse": 0.765878778933807
+      },
+      "amort_mismatch": {
+        "mse": 1.4258816965690395,
+        "slope_rmse": 0.768860942015241
+      },
+      "amort_shuffled": {
+        "mse": 1.8592862451861945,
+        "slope_rmse": 0.9973049053172017
+      },
+      "amort_noy": {
+        "mse": 1.8414031173980652,
+        "slope_rmse": 0.9828274142271789
+      },
+      "global": {
+        "mse": 1.7881330696946574,
+        "slope_rmse": 0.9848100456400968
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9886169848056732,
+    "shuffle_amort_slope_rmse": 1.148179389695877,
+    "oracle_mse": 0.6859695971078403,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 2,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 1,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.130208333333332,
+    "purity_1hop": 0.8292151485784336,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.5223930429004561,
+        "slope_rmse": 0.37115341385226963
+      },
+      "laplacian": {
+        "mse": 0.5223930429004561,
+        "slope_rmse": 0.37115341385226963
+      },
+      "shrink": {
+        "mse": 0.5223930429004561,
+        "slope_rmse": 0.37115341385226963
+      },
+      "amort_raw": {
+        "mse": 0.5053071830914485,
+        "slope_rmse": 0.3544445804306241
+      },
+      "amort_head": {
+        "mse": 0.4813457233970881,
+        "slope_rmse": 0.30119437587506703
+      },
+      "generic_node": {
+        "mse": 1.2328828942750842,
+        "slope_rmse": 0.8305524886255059,
+        "y_mse": 1.140015788891726
+      },
+      "generic_raw_y": {
+        "mse": 1.209587444179713,
+        "slope_rmse": 0.8348258477762234,
+        "y_mse": 1.2599419044646256
+      },
+      "generic_obs": {
+        "mse": 1.1760811875370933,
+        "slope_rmse": 0.799209280474556,
+        "y_mse": 1.3338253077499276
+      },
+      "generic_finetune": {
+        "mse": 1.166622978767572,
+        "slope_rmse": 0.7933681997618569,
+        "y_mse": 1.1868434469242723
+      },
+      "generic_head_y": {
+        "mse": 1.2334304097219637,
+        "slope_rmse": 0.8389956879252328,
+        "y_mse": 1.2169365163142747
+      },
+      "generic_cmi": {
+        "mse": 0.8531889526574464,
+        "slope_rmse": 0.6795584269181579
+      },
+      "amort_mismatch": {
+        "mse": 0.8856871470511589,
+        "slope_rmse": 0.66171205088861
+      },
+      "amort_shuffled": {
+        "mse": 1.1964885767578992,
+        "slope_rmse": 0.808383075992881
+      },
+      "amort_noy": {
+        "mse": 1.172193289784255,
+        "slope_rmse": 0.8038798722045243
+      },
+      "global": {
+        "mse": 1.1773857550054005,
+        "slope_rmse": 0.831503132615463
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8328019916885873,
+    "shuffle_amort_slope_rmse": 0.8454204745728964,
+    "oracle_mse": 0.2737611512410142,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 2,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.265625,
+    "purity_1hop": 0.823344013835927,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.4860387855392332,
+        "slope_rmse": 0.8316777306930175
+      },
+      "laplacian": {
+        "mse": 1.537560350106061,
+        "slope_rmse": 0.8462425169494237
+      },
+      "shrink": {
+        "mse": 1.4860387855392332,
+        "slope_rmse": 0.8316777306930175
+      },
+      "amort_raw": {
+        "mse": 0.8365440594558416,
+        "slope_rmse": 0.5410393334775405
+      },
+      "amort_head": {
+        "mse": 0.840044388347662,
+        "slope_rmse": 0.5630304536068172
+      },
+      "generic_node": {
+        "mse": 1.8830737458753188,
+        "slope_rmse": 0.9793429471707408,
+        "y_mse": 1.916465804758264
+      },
+      "generic_raw_y": {
+        "mse": 1.7132002062174263,
+        "slope_rmse": 0.9475335622374566,
+        "y_mse": 2.256535281092162
+      },
+      "generic_obs": {
+        "mse": 1.7500296297829885,
+        "slope_rmse": 0.9497466330044128,
+        "y_mse": 2.4048080964904286
+      },
+      "generic_finetune": {
+        "mse": 1.9113121546800298,
+        "slope_rmse": 0.9794253625268655,
+        "y_mse": 2.209308592800291
+      },
+      "generic_head_y": {
+        "mse": 1.7464547571198923,
+        "slope_rmse": 0.9598761704735443,
+        "y_mse": 2.1345361994570973
+      },
+      "generic_cmi": {
+        "mse": 1.342809697767838,
+        "slope_rmse": 0.7968180344994223
+      },
+      "amort_mismatch": {
+        "mse": 1.4975023359690625,
+        "slope_rmse": 0.834463793432602
+      },
+      "amort_shuffled": {
+        "mse": 1.8699836698907946,
+        "slope_rmse": 0.9738985550917506
+      },
+      "amort_noy": {
+        "mse": 1.8402416073120267,
+        "slope_rmse": 0.9664225944491925
+      },
+      "global": {
+        "mse": 1.8714652048257296,
+        "slope_rmse": 0.9782939719773251
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9630619423341299,
+    "shuffle_amort_slope_rmse": 1.1968340902552508,
+    "oracle_mse": 0.34366009766337885,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 2,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.546875,
+    "purity_1hop": 0.8327552543514307,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.2636984387440342,
+        "slope_rmse": 0.6812273285459635
+      },
+      "laplacian": {
+        "mse": 1.278598825371214,
+        "slope_rmse": 0.6917564702130877
+      },
+      "shrink": {
+        "mse": 1.2636984387440342,
+        "slope_rmse": 0.6812273285459635
+      },
+      "amort_raw": {
+        "mse": 1.1761705418792239,
+        "slope_rmse": 0.5851702246445559
+      },
+      "amort_head": {
+        "mse": 1.1832001782524715,
+        "slope_rmse": 0.6401139501873
+      },
+      "generic_node": {
+        "mse": 1.4803637382649766,
+        "slope_rmse": 0.8195277344727613,
+        "y_mse": 1.5030627792708746
+      },
+      "generic_raw_y": {
+        "mse": 1.4599018366566063,
+        "slope_rmse": 0.8035193689614842,
+        "y_mse": 1.9269570133601623
+      },
+      "generic_obs": {
+        "mse": 1.4068497970238238,
+        "slope_rmse": 0.7921206561059948,
+        "y_mse": 2.063069916002193
+      },
+      "generic_finetune": {
+        "mse": 1.4049332519833,
+        "slope_rmse": 0.7974904762013718,
+        "y_mse": 1.57697119298566
+      },
+      "generic_head_y": {
+        "mse": 1.4771994677710092,
+        "slope_rmse": 0.8130412228703248,
+        "y_mse": 1.940427737565718
+      },
+      "generic_cmi": {
+        "mse": 1.1924872071181778,
+        "slope_rmse": 0.632915604765209
+      },
+      "amort_mismatch": {
+        "mse": 1.2664987712444493,
+        "slope_rmse": 0.680832077507495
+      },
+      "amort_shuffled": {
+        "mse": 1.4658920725349913,
+        "slope_rmse": 0.8113695934241844
+      },
+      "amort_noy": {
+        "mse": 1.4907262774071712,
+        "slope_rmse": 0.8174251785604942
+      },
+      "global": {
+        "mse": 1.4884765974287901,
+        "slope_rmse": 0.8237719268726212
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8207300544298334,
+    "shuffle_amort_slope_rmse": 0.9247047155806581,
+    "oracle_mse": 0.7362317639594094,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 2,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.3,
+    "mean_degree": 22.145833333333332,
+    "purity_1hop": 0.8228842105893578,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 2.256874490085754,
+        "slope_rmse": 0.7260753695686543
+      },
+      "laplacian": {
+        "mse": 2.1116030671109596,
+        "slope_rmse": 0.5558014389717276
+      },
+      "shrink": {
+        "mse": 2.266129501805541,
+        "slope_rmse": 0.7170185892618204
+      },
+      "amort_raw": {
+        "mse": 2.3721115406173165,
+        "slope_rmse": 0.6614434016206024
+      },
+      "amort_head": {
+        "mse": 1.8269668126949152,
+        "slope_rmse": 0.49668525021910076
+      },
+      "generic_node": {
+        "mse": 2.779127779054557,
+        "slope_rmse": 0.9722208808800222,
+        "y_mse": 1.6437227616276933
+      },
+      "generic_raw_y": {
+        "mse": 2.722260166672936,
+        "slope_rmse": 0.9639767588955306,
+        "y_mse": 1.9019871582872003
+      },
+      "generic_obs": {
+        "mse": 2.5056347546532933,
+        "slope_rmse": 0.8884501770130523,
+        "y_mse": 2.367828800588563
+      },
+      "generic_finetune": {
+        "mse": 2.5085155887003565,
+        "slope_rmse": 0.9139218603555199,
+        "y_mse": 2.0302866878107144
+      },
+      "generic_head_y": {
+        "mse": 2.797293916496769,
+        "slope_rmse": 0.9754101491126793,
+        "y_mse": 1.9222688282079647
+      },
+      "generic_cmi": {
+        "mse": 3.0164412951632653,
+        "slope_rmse": 1.1371080615886717
+      },
+      "amort_mismatch": {
+        "mse": 2.2497771630485652,
+        "slope_rmse": 0.7074950128866173
+      },
+      "amort_shuffled": {
+        "mse": 2.8570125880254493,
+        "slope_rmse": 1.0026815387226633
+      },
+      "amort_noy": {
+        "mse": 2.7879539277253693,
+        "slope_rmse": 1.0042517817568128
+      },
+      "global": {
+        "mse": 1.7539040655470646,
+        "slope_rmse": 0.9688969318863218
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9679980249584678,
+    "shuffle_amort_slope_rmse": 1.1333331287132236,
+    "oracle_mse": 0.7183822291943144,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 3,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.15,
+    "mean_degree": 21.380208333333332,
+    "purity_1hop": 0.826815906032707,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "ridge",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.6919410953993662,
+        "slope_rmse": 0.4862694492723047
+      },
+      "laplacian": {
+        "mse": 0.563477246120351,
+        "slope_rmse": 0.38585959282679605
+      },
+      "shrink": {
+        "mse": 0.706092179763315,
+        "slope_rmse": 0.493152500598728
+      },
+      "amort_raw": {
+        "mse": 0.7439007155099717,
+        "slope_rmse": 0.5069995183060315
+      },
+      "amort_head": {
+        "mse": 0.6389459913904693,
+        "slope_rmse": 0.44592099079175956
+      },
+      "generic_node": {
+        "mse": 1.0946256096042621,
+        "slope_rmse": 0.749981855045659,
+        "y_mse": 0.9210111322697356
+      },
+      "generic_raw_y": {
+        "mse": 1.2109280655260164,
+        "slope_rmse": 0.7911907527571198,
+        "y_mse": 1.217259414951395
+      },
+      "generic_obs": {
+        "mse": 1.2094787788950307,
+        "slope_rmse": 0.7815678053163174,
+        "y_mse": 1.3440399978305233
+      },
+      "generic_finetune": {
+        "mse": 1.124605030342795,
+        "slope_rmse": 0.7309740280764309,
+        "y_mse": 1.0480999424585908
+      },
+      "generic_head_y": {
+        "mse": 1.1829894341462555,
+        "slope_rmse": 0.801374689357294,
+        "y_mse": 1.1684053339578608
+      },
+      "generic_cmi": {
+        "mse": 1.0548703453999329,
+        "slope_rmse": 0.796912612446183
+      },
+      "amort_mismatch": {
+        "mse": 0.9466600167970798,
+        "slope_rmse": 0.6744282297190337
+      },
+      "amort_shuffled": {
+        "mse": 1.1533699037359426,
+        "slope_rmse": 0.7985231673595481
+      },
+      "amort_noy": {
+        "mse": 1.0814916253506763,
+        "slope_rmse": 0.7670171869433084
+      },
+      "global": {
+        "mse": 0.9454631521773119,
+        "slope_rmse": 0.7878477138573817
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8059869168929727,
+    "shuffle_amort_slope_rmse": 0.905940925824655,
+    "oracle_mse": 0.2775942937586958,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 3,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.15,
+    "mean_degree": 21.083333333333332,
+    "purity_1hop": 0.8296027088172715,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "ridge",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.6520225762601669,
+        "slope_rmse": 0.515838707817271
+      },
+      "laplacian": {
+        "mse": 0.7599998470299479,
+        "slope_rmse": 0.4169168871578507
+      },
+      "shrink": {
+        "mse": 0.6763955486157702,
+        "slope_rmse": 0.5436828521811299
+      },
+      "amort_raw": {
+        "mse": 0.9472059907650678,
+        "slope_rmse": 0.5026725311593994
+      },
+      "amort_head": {
+        "mse": 0.6888783235867517,
+        "slope_rmse": 0.4446994679387339
+      },
+      "generic_node": {
+        "mse": 1.4531634820222392,
+        "slope_rmse": 0.9755543231861251,
+        "y_mse": 1.3137976508970366
+      },
+      "generic_raw_y": {
+        "mse": 1.4198332804757077,
+        "slope_rmse": 0.9950066304313111,
+        "y_mse": 1.5892937200336343
+      },
+      "generic_obs": {
+        "mse": 1.3487087309475334,
+        "slope_rmse": 0.9655097609863427,
+        "y_mse": 1.9086305480358023
+      },
+      "generic_finetune": {
+        "mse": 1.2410523320149884,
+        "slope_rmse": 0.9264720010783708,
+        "y_mse": 1.4261346318224024
+      },
+      "generic_head_y": {
+        "mse": 1.4358667736782427,
+        "slope_rmse": 1.0004275386166,
+        "y_mse": 1.5452757490132827
+      },
+      "generic_cmi": {
+        "mse": 1.332437703444057,
+        "slope_rmse": 0.8896981002330204
+      },
+      "amort_mismatch": {
+        "mse": 1.149722073285733,
+        "slope_rmse": 0.7929133665054282
+      },
+      "amort_shuffled": {
+        "mse": 1.5902928309550077,
+        "slope_rmse": 1.0224556850113717
+      },
+      "amort_noy": {
+        "mse": 1.8507242804679465,
+        "slope_rmse": 1.1013704402473123
+      },
+      "global": {
+        "mse": 1.3726883040331024,
+        "slope_rmse": 1.020294866691024
+      }
+    },
+    "shuffle_local_slope_rmse": 1.0252801743116595,
+    "shuffle_amort_slope_rmse": 1.0728590790156212,
+    "oracle_mse": 0.3683565823544993,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 3,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.40625,
+    "purity_1hop": 0.8293817106601195,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.058454654551944,
+        "slope_rmse": 0.6261236748312659
+      },
+      "laplacian": {
+        "mse": 1.058454654551944,
+        "slope_rmse": 0.6261236748312659
+      },
+      "shrink": {
+        "mse": 1.058454654551944,
+        "slope_rmse": 0.6261236748312659
+      },
+      "amort_raw": {
+        "mse": 0.9700354857761828,
+        "slope_rmse": 0.5407177028848495
+      },
+      "amort_head": {
+        "mse": 0.979362370649676,
+        "slope_rmse": 0.5438563873698927
+      },
+      "generic_node": {
+        "mse": 1.3573321814419095,
+        "slope_rmse": 0.8065833374328865,
+        "y_mse": 1.2739054757285337
+      },
+      "generic_raw_y": {
+        "mse": 1.3701421150908197,
+        "slope_rmse": 0.8081044598116885,
+        "y_mse": 1.6194553759352255
+      },
+      "generic_obs": {
+        "mse": 1.3426304500206094,
+        "slope_rmse": 0.7950532515456679,
+        "y_mse": 1.775903968073817
+      },
+      "generic_finetune": {
+        "mse": 1.3225425184574817,
+        "slope_rmse": 0.788041219687296,
+        "y_mse": 1.534655389336888
+      },
+      "generic_head_y": {
+        "mse": 1.3767620796931874,
+        "slope_rmse": 0.8105659677312828,
+        "y_mse": 1.5992570151488177
+      },
+      "generic_cmi": {
+        "mse": 1.0569138080261729,
+        "slope_rmse": 0.5901990650467274
+      },
+      "amort_mismatch": {
+        "mse": 1.0452345908815779,
+        "slope_rmse": 0.6132124735140653
+      },
+      "amort_shuffled": {
+        "mse": 1.3591849222957342,
+        "slope_rmse": 0.8130359898818283
+      },
+      "amort_noy": {
+        "mse": 1.4247763322934615,
+        "slope_rmse": 0.8418355009558479
+      },
+      "global": {
+        "mse": 1.2543980784826876,
+        "slope_rmse": 0.799802554886235
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8465048934178495,
+    "shuffle_amort_slope_rmse": 0.968769697725954,
+    "oracle_mse": 0.6045687307250524,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 3,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.645833333333332,
+    "purity_1hop": 0.8350105271923255,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.5261903862233483,
+        "slope_rmse": 0.8290735047971842
+      },
+      "laplacian": {
+        "mse": 1.432952418388883,
+        "slope_rmse": 0.8136796256224468
+      },
+      "shrink": {
+        "mse": 1.5261903862233483,
+        "slope_rmse": 0.8290735047971842
+      },
+      "amort_raw": {
+        "mse": 1.7167405175960186,
+        "slope_rmse": 0.7568421390993944
+      },
+      "amort_head": {
+        "mse": 1.4451048300091327,
+        "slope_rmse": 0.7542124281768552
+      },
+      "generic_node": {
+        "mse": 1.715464305920909,
+        "slope_rmse": 1.0056457998374042,
+        "y_mse": 1.7006400297346822
+      },
+      "generic_raw_y": {
+        "mse": 1.7398156694034583,
+        "slope_rmse": 1.0027466387369333,
+        "y_mse": 1.7824161458672931
+      },
+      "generic_obs": {
+        "mse": 1.6858583757757795,
+        "slope_rmse": 0.9661020539608275,
+        "y_mse": 2.0535625667593065
+      },
+      "generic_finetune": {
+        "mse": 1.681272400816138,
+        "slope_rmse": 0.9736525518191067,
+        "y_mse": 1.9004320081852935
+      },
+      "generic_head_y": {
+        "mse": 1.7373239136144427,
+        "slope_rmse": 1.0007186160244441,
+        "y_mse": 1.7685744820131257
+      },
+      "generic_cmi": {
+        "mse": 1.4943410569339193,
+        "slope_rmse": 0.7762967165065296
+      },
+      "amort_mismatch": {
+        "mse": 1.4846029694947607,
+        "slope_rmse": 0.8162915059357223
+      },
+      "amort_shuffled": {
+        "mse": 1.726158864111702,
+        "slope_rmse": 1.0029800077155384
+      },
+      "amort_noy": {
+        "mse": 1.7732976220377539,
+        "slope_rmse": 1.095717345510232
+      },
+      "global": {
+        "mse": 1.678785768106192,
+        "slope_rmse": 1.0059962963723843
+      }
+    },
+    "shuffle_local_slope_rmse": 1.0193255762623483,
+    "shuffle_amort_slope_rmse": 1.1463134444107883,
+    "oracle_mse": 0.7084703096416632,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 4,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.625,
+    "purity_1hop": 0.8299820170917552,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "ridge",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.4839845425525052,
+        "slope_rmse": 0.36062357230933545
+      },
+      "laplacian": {
+        "mse": 0.4927820536517964,
+        "slope_rmse": 0.33006750756618203
+      },
+      "shrink": {
+        "mse": 0.4839845425525052,
+        "slope_rmse": 0.36062357230933545
+      },
+      "amort_raw": {
+        "mse": 0.5003897296241671,
+        "slope_rmse": 0.40766276616210523
+      },
+      "amort_head": {
+        "mse": 0.47723019901748814,
+        "slope_rmse": 0.3516560578694673
+      },
+      "generic_node": {
+        "mse": 1.0780119718066297,
+        "slope_rmse": 0.8427817076023397,
+        "y_mse": 0.9629302417764146
+      },
+      "generic_raw_y": {
+        "mse": 1.0443336353567525,
+        "slope_rmse": 0.8446953860102205,
+        "y_mse": 1.2428974139027713
+      },
+      "generic_obs": {
+        "mse": 1.0604621980777396,
+        "slope_rmse": 0.849807051907049,
+        "y_mse": 1.3848441797985938
+      },
+      "generic_finetune": {
+        "mse": 1.0427745093831282,
+        "slope_rmse": 0.8287728122115905,
+        "y_mse": 1.1379098268890282
+      },
+      "generic_head_y": {
+        "mse": 1.104546809717743,
+        "slope_rmse": 0.8777900274530757,
+        "y_mse": 1.2492615054298846
+      },
+      "generic_cmi": {
+        "mse": 0.901125341108232,
+        "slope_rmse": 0.7336556103889827
+      },
+      "amort_mismatch": {
+        "mse": 0.7835604940091643,
+        "slope_rmse": 0.6770041144294149
+      },
+      "amort_shuffled": {
+        "mse": 1.0972146562226934,
+        "slope_rmse": 0.8765487050445672
+      },
+      "amort_noy": {
+        "mse": 1.3245154601527722,
+        "slope_rmse": 0.9898146568542399
+      },
+      "global": {
+        "mse": 0.9651744460996473,
+        "slope_rmse": 0.8384113665229581
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8731198599653157,
+    "shuffle_amort_slope_rmse": 0.7640885096679542,
+    "oracle_mse": 0.2738879881996366,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 4,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.15625,
+    "purity_1hop": 0.8319783265884366,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.7152223802130704,
+        "slope_rmse": 0.5622654701081824
+      },
+      "laplacian": {
+        "mse": 0.7152223802130704,
+        "slope_rmse": 0.5622654701081824
+      },
+      "shrink": {
+        "mse": 0.7152223802130704,
+        "slope_rmse": 0.5622654701081824
+      },
+      "amort_raw": {
+        "mse": 0.8033856620869488,
+        "slope_rmse": 0.5224687815893148
+      },
+      "amort_head": {
+        "mse": 0.7016757612136533,
+        "slope_rmse": 0.5151401050312039
+      },
+      "generic_node": {
+        "mse": 1.7661949828582757,
+        "slope_rmse": 0.9269375931736855,
+        "y_mse": 1.0756290071048278
+      },
+      "generic_raw_y": {
+        "mse": 1.7458573557922519,
+        "slope_rmse": 0.9057395816202004,
+        "y_mse": 1.3415013511804412
+      },
+      "generic_obs": {
+        "mse": 1.7941761050484168,
+        "slope_rmse": 0.9117861569228851,
+        "y_mse": 1.3580744305914507
+      },
+      "generic_finetune": {
+        "mse": 1.767371248989074,
+        "slope_rmse": 0.8995643232654587,
+        "y_mse": 1.2077519557755383
+      },
+      "generic_head_y": {
+        "mse": 1.780832094906144,
+        "slope_rmse": 0.9197231762332471,
+        "y_mse": 1.2485454476772508
+      },
+      "generic_cmi": {
+        "mse": 1.3170253521113244,
+        "slope_rmse": 0.8818593748724675
+      },
+      "amort_mismatch": {
+        "mse": 1.2706557497872686,
+        "slope_rmse": 0.7602046376176864
+      },
+      "amort_shuffled": {
+        "mse": 1.9152883275974155,
+        "slope_rmse": 0.9556751633591292
+      },
+      "amort_noy": {
+        "mse": 1.5983539691550588,
+        "slope_rmse": 0.8615134994205929
+      },
+      "global": {
+        "mse": 1.1896710023611596,
+        "slope_rmse": 0.9283024089030838
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9289458157272468,
+    "shuffle_amort_slope_rmse": 1.0012099831791108,
+    "oracle_mse": 0.35649053224805727,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 4,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.192708333333332,
+    "purity_1hop": 0.8253059248854705,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.2347970717518861,
+        "slope_rmse": 0.6970507070976779
+      },
+      "laplacian": {
+        "mse": 1.239689427579829,
+        "slope_rmse": 0.7029085934491828
+      },
+      "shrink": {
+        "mse": 1.2347970717518861,
+        "slope_rmse": 0.6970507070976779
+      },
+      "amort_raw": {
+        "mse": 1.1281830369149555,
+        "slope_rmse": 0.6173710389701211
+      },
+      "amort_head": {
+        "mse": 1.075583901297056,
+        "slope_rmse": 0.6068674562804461
+      },
+      "generic_node": {
+        "mse": 1.4385285903462572,
+        "slope_rmse": 0.8412566062168491,
+        "y_mse": 1.449101458597025
+      },
+      "generic_raw_y": {
+        "mse": 1.4061327792833216,
+        "slope_rmse": 0.8431545855408195,
+        "y_mse": 1.570104042569701
+      },
+      "generic_obs": {
+        "mse": 1.3565459153236892,
+        "slope_rmse": 0.8089680995622752,
+        "y_mse": 1.7555722455771543
+      },
+      "generic_finetune": {
+        "mse": 1.3544142759725393,
+        "slope_rmse": 0.8029816561749689,
+        "y_mse": 1.6606552175363425
+      },
+      "generic_head_y": {
+        "mse": 1.412048528029504,
+        "slope_rmse": 0.8450157682717859,
+        "y_mse": 1.542403113709267
+      },
+      "generic_cmi": {
+        "mse": 1.1963399252070297,
+        "slope_rmse": 0.6904165334046495
+      },
+      "amort_mismatch": {
+        "mse": 1.256727619091104,
+        "slope_rmse": 0.7046100514235778
+      },
+      "amort_shuffled": {
+        "mse": 1.439637867321826,
+        "slope_rmse": 0.8388942907606317
+      },
+      "amort_noy": {
+        "mse": 1.3789960716675365,
+        "slope_rmse": 0.8061280364876092
+      },
+      "global": {
+        "mse": 1.4815093213644637,
+        "slope_rmse": 0.8482875166961179
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8664465986956053,
+    "shuffle_amort_slope_rmse": 0.8710124978034975,
+    "oracle_mse": 0.6515710569012992,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 4,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 2,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.598958333333332,
+    "purity_1hop": 0.8312718544282367,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.246656496086879,
+        "slope_rmse": 0.7245129217345675
+      },
+      "laplacian": {
+        "mse": 1.246656496086879,
+        "slope_rmse": 0.7245129217345675
+      },
+      "shrink": {
+        "mse": 1.246656496086879,
+        "slope_rmse": 0.7245129217345675
+      },
+      "amort_raw": {
+        "mse": 1.125443421329187,
+        "slope_rmse": 0.6346568411500138
+      },
+      "amort_head": {
+        "mse": 1.1102649235146214,
+        "slope_rmse": 0.6069479998992772
+      },
+      "generic_node": {
+        "mse": 1.6468633409831057,
+        "slope_rmse": 0.9586728803725155,
+        "y_mse": 1.7193252940416681
+      },
+      "generic_raw_y": {
+        "mse": 1.6362616903277425,
+        "slope_rmse": 0.9525123185314043,
+        "y_mse": 2.1254968253333075
+      },
+      "generic_obs": {
+        "mse": 1.6404363398743362,
+        "slope_rmse": 0.950703014726524,
+        "y_mse": 2.6540972730012338
+      },
+      "generic_finetune": {
+        "mse": 1.6136314909675507,
+        "slope_rmse": 0.9375190895955219,
+        "y_mse": 2.145206070524746
+      },
+      "generic_head_y": {
+        "mse": 1.6581242581211006,
+        "slope_rmse": 0.9623938935461919,
+        "y_mse": 2.1477375057952663
+      },
+      "generic_cmi": {
+        "mse": 1.3610939470101402,
+        "slope_rmse": 0.7509214980729397
+      },
+      "amort_mismatch": {
+        "mse": 1.2447204801029608,
+        "slope_rmse": 0.7268974135020183
+      },
+      "amort_shuffled": {
+        "mse": 1.7101804463350172,
+        "slope_rmse": 0.9874973837361054
+      },
+      "amort_noy": {
+        "mse": 1.7525882515971218,
+        "slope_rmse": 1.0042744941491646
+      },
+      "global": {
+        "mse": 1.7419406361477772,
+        "slope_rmse": 0.9671812280908763
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9593643076239455,
+    "shuffle_amort_slope_rmse": 0.9345557707455455,
+    "oracle_mse": 0.6547323324208251,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 5,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 1,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.526041666666668,
+    "purity_1hop": 0.8351047188915315,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.4045486297523127,
+        "slope_rmse": 0.3472456719070169
+      },
+      "laplacian": {
+        "mse": 0.4045486297523127,
+        "slope_rmse": 0.3472456719070169
+      },
+      "shrink": {
+        "mse": 0.4045486297523127,
+        "slope_rmse": 0.3472456719070169
+      },
+      "amort_raw": {
+        "mse": 0.4528263217102738,
+        "slope_rmse": 0.4018613500569487
+      },
+      "amort_head": {
+        "mse": 0.39723357907308116,
+        "slope_rmse": 0.28414307238435293
+      },
+      "generic_node": {
+        "mse": 0.8829370173199568,
+        "slope_rmse": 0.8326352085871082,
+        "y_mse": 0.8778685108390671
+      },
+      "generic_raw_y": {
+        "mse": 0.8405684379911934,
+        "slope_rmse": 0.8185254743058402,
+        "y_mse": 1.155219003854079
+      },
+      "generic_obs": {
+        "mse": 0.709731104476273,
+        "slope_rmse": 0.731289886990957,
+        "y_mse": 1.347063361439484
+      },
+      "generic_finetune": {
+        "mse": 0.7156566674941909,
+        "slope_rmse": 0.7315690176794889,
+        "y_mse": 1.0832020390471153
+      },
+      "generic_head_y": {
+        "mse": 0.8837951852535507,
+        "slope_rmse": 0.836690046253124,
+        "y_mse": 1.1409055573921474
+      },
+      "generic_cmi": {
+        "mse": 0.783984115701635,
+        "slope_rmse": 0.6892184889905133
+      },
+      "amort_mismatch": {
+        "mse": 0.6437178404898274,
+        "slope_rmse": 0.6283295444986272
+      },
+      "amort_shuffled": {
+        "mse": 0.9022959361291399,
+        "slope_rmse": 0.8384441461716431
+      },
+      "amort_noy": {
+        "mse": 0.9194969025694113,
+        "slope_rmse": 0.8805272386776716
+      },
+      "global": {
+        "mse": 0.8604584936567584,
+        "slope_rmse": 0.8213662709433247
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8430404881859774,
+    "shuffle_amort_slope_rmse": 0.9548523852131793,
+    "oracle_mse": 0.2575871194328477,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 5,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.703125,
+    "purity_1hop": 0.8426990370719287,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.6663636238608028,
+        "slope_rmse": 0.4819369284557778
+      },
+      "laplacian": {
+        "mse": 0.6663636238608028,
+        "slope_rmse": 0.4819369284557778
+      },
+      "shrink": {
+        "mse": 0.6663636238608028,
+        "slope_rmse": 0.4819369284557778
+      },
+      "amort_raw": {
+        "mse": 0.7252954018309988,
+        "slope_rmse": 0.44626060901636216
+      },
+      "amort_head": {
+        "mse": 0.7522153956123464,
+        "slope_rmse": 0.42675915290751315
+      },
+      "generic_node": {
+        "mse": 1.6497338476008065,
+        "slope_rmse": 0.948895136473293,
+        "y_mse": 1.0393515999299574
+      },
+      "generic_raw_y": {
+        "mse": 1.596907775077133,
+        "slope_rmse": 0.9340135966206928,
+        "y_mse": 1.3523193667730602
+      },
+      "generic_obs": {
+        "mse": 1.582535781311707,
+        "slope_rmse": 0.9406858747871317,
+        "y_mse": 1.2540146362773592
+      },
+      "generic_finetune": {
+        "mse": 1.5858444776087124,
+        "slope_rmse": 0.9350369345710904,
+        "y_mse": 1.0431224628852915
+      },
+      "generic_head_y": {
+        "mse": 1.617228591431841,
+        "slope_rmse": 0.9484829256393794,
+        "y_mse": 1.2681099695884601
+      },
+      "generic_cmi": {
+        "mse": 2.163010055745286,
+        "slope_rmse": 1.1152860454797195
+      },
+      "amort_mismatch": {
+        "mse": 1.1236388910572401,
+        "slope_rmse": 0.7105681412148014
+      },
+      "amort_shuffled": {
+        "mse": 1.7272854129328026,
+        "slope_rmse": 0.9736824024295552
+      },
+      "amort_noy": {
+        "mse": 1.4757925139771955,
+        "slope_rmse": 0.9352511132620651
+      },
+      "global": {
+        "mse": 1.2140566375976356,
+        "slope_rmse": 0.9699792193602818
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9644591839955029,
+    "shuffle_amort_slope_rmse": 1.087122514827955,
+    "oracle_mse": 0.3290445966881937,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 5,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.802083333333332,
+    "purity_1hop": 0.8335422591263697,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.4270575823618066,
+        "slope_rmse": 0.7479157663442246
+      },
+      "laplacian": {
+        "mse": 1.4066761469855023,
+        "slope_rmse": 0.7378992797178426
+      },
+      "shrink": {
+        "mse": 1.4270575823618066,
+        "slope_rmse": 0.7479157663442246
+      },
+      "amort_raw": {
+        "mse": 2.2087814072879133,
+        "slope_rmse": 1.106027552176693
+      },
+      "amort_head": {
+        "mse": 1.3434333717818845,
+        "slope_rmse": 0.6338045576507434
+      },
+      "generic_node": {
+        "mse": 1.563760682175922,
+        "slope_rmse": 0.8325370710163854,
+        "y_mse": 1.6049403923132533
+      },
+      "generic_raw_y": {
+        "mse": 1.5682855039280037,
+        "slope_rmse": 0.8336030198540312,
+        "y_mse": 2.001188693704526
+      },
+      "generic_obs": {
+        "mse": 1.5253622054500682,
+        "slope_rmse": 0.8180613776008309,
+        "y_mse": 2.470890150905574
+      },
+      "generic_finetune": {
+        "mse": 1.5224869665438223,
+        "slope_rmse": 0.8161561557941506,
+        "y_mse": 1.8988389966008656
+      },
+      "generic_head_y": {
+        "mse": 1.5707057703509717,
+        "slope_rmse": 0.8370611698315471,
+        "y_mse": 1.9772113101238544
+      },
+      "generic_cmi": {
+        "mse": 1.574093896259167,
+        "slope_rmse": 0.7993999409930082
+      },
+      "amort_mismatch": {
+        "mse": 1.4383253168471077,
+        "slope_rmse": 0.7490751045037922
+      },
+      "amort_shuffled": {
+        "mse": 1.601677749745556,
+        "slope_rmse": 0.8506945576650037
+      },
+      "amort_noy": {
+        "mse": 1.522874936062989,
+        "slope_rmse": 0.8069124819220564
+      },
+      "global": {
+        "mse": 1.6711836850048458,
+        "slope_rmse": 0.8701658227099963
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8273839066444688,
+    "shuffle_amort_slope_rmse": 0.9465504887431343,
+    "oracle_mse": 0.7013889281556588,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 5,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 2,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.927083333333332,
+    "purity_1hop": 0.8394765681902356,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.314455813059006,
+        "slope_rmse": 0.8656753127722101
+      },
+      "laplacian": {
+        "mse": 1.314455813059006,
+        "slope_rmse": 0.8656753127722101
+      },
+      "shrink": {
+        "mse": 1.314455813059006,
+        "slope_rmse": 0.8656753127722101
+      },
+      "amort_raw": {
+        "mse": 1.7611088250404197,
+        "slope_rmse": 1.043901270248109
+      },
+      "amort_head": {
+        "mse": 1.7589632776996487,
+        "slope_rmse": 0.9724851524855498
+      },
+      "generic_node": {
+        "mse": 1.2868068280574172,
+        "slope_rmse": 0.9644538901267002,
+        "y_mse": 1.151801108739081
+      },
+      "generic_raw_y": {
+        "mse": 1.2732671270458036,
+        "slope_rmse": 0.9538535716445028,
+        "y_mse": 1.4083046359773672
+      },
+      "generic_obs": {
+        "mse": 1.2450867365634561,
+        "slope_rmse": 0.9196398919716826,
+        "y_mse": 1.7046563014111276
+      },
+      "generic_finetune": {
+        "mse": 1.2453757049389884,
+        "slope_rmse": 0.9203637897613984,
+        "y_mse": 1.5721402298292575
+      },
+      "generic_head_y": {
+        "mse": 1.2779209994824565,
+        "slope_rmse": 0.9568086577047223,
+        "y_mse": 1.3927532964600702
+      },
+      "generic_cmi": {
+        "mse": 1.4504224354273694,
+        "slope_rmse": 0.8903621437174754
+      },
+      "amort_mismatch": {
+        "mse": 1.2611305996150464,
+        "slope_rmse": 0.8307567083253081
+      },
+      "amort_shuffled": {
+        "mse": 1.2778230303845364,
+        "slope_rmse": 0.9507840959227747
+      },
+      "amort_noy": {
+        "mse": 1.2613934408860092,
+        "slope_rmse": 0.9399697636734047
+      },
+      "global": {
+        "mse": 1.436080925687652,
+        "slope_rmse": 1.0531894863427764
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9565271030984486,
+    "shuffle_amort_slope_rmse": 1.1053643859530689,
+    "oracle_mse": 0.7056245068219487,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 6,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.84375,
+    "purity_1hop": 0.8242115804601818,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.5938285235948454,
+        "slope_rmse": 0.6836187058112518
+      },
+      "laplacian": {
+        "mse": 0.6126019152993957,
+        "slope_rmse": 0.6942442959897431
+      },
+      "shrink": {
+        "mse": 0.5938285235948454,
+        "slope_rmse": 0.6836187058112518
+      },
+      "amort_raw": {
+        "mse": 0.4848090610501504,
+        "slope_rmse": 0.3163298034151486
+      },
+      "amort_head": {
+        "mse": 0.5064075181433402,
+        "slope_rmse": 0.34689350064041063
+      },
+      "generic_node": {
+        "mse": 0.7374464494755625,
+        "slope_rmse": 0.798686400992972,
+        "y_mse": 0.7892877411254967
+      },
+      "generic_raw_y": {
+        "mse": 0.80165973032245,
+        "slope_rmse": 0.8275920495051414,
+        "y_mse": 0.9860830046358986
+      },
+      "generic_obs": {
+        "mse": 0.8056088526819726,
+        "slope_rmse": 0.8335781468271534,
+        "y_mse": 1.094326737994909
+      },
+      "generic_finetune": {
+        "mse": 0.7453878105315781,
+        "slope_rmse": 0.8071620982280858,
+        "y_mse": 1.014007600803646
+      },
+      "generic_head_y": {
+        "mse": 0.8104744681036482,
+        "slope_rmse": 0.8326732400718034,
+        "y_mse": 0.9430201941306274
+      },
+      "generic_cmi": {
+        "mse": 0.5993314812043901,
+        "slope_rmse": 0.6592469841891129
+      },
+      "amort_mismatch": {
+        "mse": 0.5896684869323124,
+        "slope_rmse": 0.6798339549518336
+      },
+      "amort_shuffled": {
+        "mse": 0.7639943631709966,
+        "slope_rmse": 0.8135468941207604
+      },
+      "amort_noy": {
+        "mse": 0.7589539886074786,
+        "slope_rmse": 0.8090047915652437
+      },
+      "global": {
+        "mse": 0.7821003189411191,
+        "slope_rmse": 0.8224282785535745
+      }
+    },
+    "shuffle_local_slope_rmse": 0.855859018810683,
+    "shuffle_amort_slope_rmse": 1.1008552069442974,
+    "oracle_mse": 0.3242296428320555,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 6,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.197916666666668,
+    "purity_1hop": 0.8295038046959311,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.6949164764506205,
+        "slope_rmse": 0.45890388368490387
+      },
+      "laplacian": {
+        "mse": 0.6949164764506205,
+        "slope_rmse": 0.45890388368490387
+      },
+      "shrink": {
+        "mse": 0.6949164764506205,
+        "slope_rmse": 0.45890388368490387
+      },
+      "amort_raw": {
+        "mse": 0.8391533828856464,
+        "slope_rmse": 0.4766909105914569
+      },
+      "amort_head": {
+        "mse": 0.7752061969971809,
+        "slope_rmse": 0.3835854061225476
+      },
+      "generic_node": {
+        "mse": 1.560292269861502,
+        "slope_rmse": 0.9731025419630599,
+        "y_mse": 1.2966130541961836
+      },
+      "generic_raw_y": {
+        "mse": 1.478848366158966,
+        "slope_rmse": 0.932480553297469,
+        "y_mse": 1.40083299195524
+      },
+      "generic_obs": {
+        "mse": 1.5740427286264436,
+        "slope_rmse": 0.9401722728646603,
+        "y_mse": 1.4454293987310067
+      },
+      "generic_finetune": {
+        "mse": 1.5856173267233664,
+        "slope_rmse": 0.9518062830243139,
+        "y_mse": 1.373670842685147
+      },
+      "generic_head_y": {
+        "mse": 1.5245884079752545,
+        "slope_rmse": 0.9430372264204698,
+        "y_mse": 1.3564800757383169
+      },
+      "generic_cmi": {
+        "mse": 1.329243714207853,
+        "slope_rmse": 0.8013204277148396
+      },
+      "amort_mismatch": {
+        "mse": 1.188683427466765,
+        "slope_rmse": 0.7661108561757958
+      },
+      "amort_shuffled": {
+        "mse": 1.5526437536299922,
+        "slope_rmse": 0.976892869045418
+      },
+      "amort_noy": {
+        "mse": 1.6694738162674048,
+        "slope_rmse": 0.9971280221720201
+      },
+      "global": {
+        "mse": 1.2660275426559293,
+        "slope_rmse": 0.9428978621982468
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9679349411467079,
+    "shuffle_amort_slope_rmse": 1.0178176165413841,
+    "oracle_mse": 0.36129382587723446,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 6,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.328125,
+    "purity_1hop": 0.8241633991225918,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "ridge",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.2537418722772364,
+        "slope_rmse": 0.6900368216472733
+      },
+      "laplacian": {
+        "mse": 1.256320999726959,
+        "slope_rmse": 0.6923618458753134
+      },
+      "shrink": {
+        "mse": 1.2537418722772364,
+        "slope_rmse": 0.6900368216472733
+      },
+      "amort_raw": {
+        "mse": 1.1892232746813578,
+        "slope_rmse": 0.6216418025411853
+      },
+      "amort_head": {
+        "mse": 1.112044875138076,
+        "slope_rmse": 0.5866692160947762
+      },
+      "generic_node": {
+        "mse": 1.4716748641966106,
+        "slope_rmse": 0.8315627156365745,
+        "y_mse": 1.467554804431062
+      },
+      "generic_raw_y": {
+        "mse": 1.4798251395276776,
+        "slope_rmse": 0.8386859356841078,
+        "y_mse": 1.5648083884110042
+      },
+      "generic_obs": {
+        "mse": 1.4375573298698778,
+        "slope_rmse": 0.8193893948287264,
+        "y_mse": 1.7764364695523334
+      },
+      "generic_finetune": {
+        "mse": 1.4294146803568137,
+        "slope_rmse": 0.814088930503202,
+        "y_mse": 1.572777683106463
+      },
+      "generic_head_y": {
+        "mse": 1.480288651055353,
+        "slope_rmse": 0.8379873562263399,
+        "y_mse": 1.534139471587163
+      },
+      "generic_cmi": {
+        "mse": 1.2441899031497885,
+        "slope_rmse": 0.678304266143422
+      },
+      "amort_mismatch": {
+        "mse": 1.2486904362903757,
+        "slope_rmse": 0.6847425389711432
+      },
+      "amort_shuffled": {
+        "mse": 1.4748002210298115,
+        "slope_rmse": 0.8305428824928541
+      },
+      "amort_noy": {
+        "mse": 1.4458085238511955,
+        "slope_rmse": 0.8139761171241464
+      },
+      "global": {
+        "mse": 1.4470577116817533,
+        "slope_rmse": 0.8227731798612649
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8444730351199571,
+    "shuffle_amort_slope_rmse": 0.9035281204902585,
+    "oracle_mse": 0.7225700080462324,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 6,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 2,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.515625,
+    "purity_1hop": 0.8415990083778376,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.5603158377088546,
+        "slope_rmse": 0.763477196350875
+      },
+      "laplacian": {
+        "mse": 1.5603158377088546,
+        "slope_rmse": 0.763477196350875
+      },
+      "shrink": {
+        "mse": 1.5603158377088546,
+        "slope_rmse": 0.763477196350875
+      },
+      "amort_raw": {
+        "mse": 1.6492372638822719,
+        "slope_rmse": 0.7515085853684301
+      },
+      "amort_head": {
+        "mse": 1.3331161307548471,
+        "slope_rmse": 0.6322773338276713
+      },
+      "generic_node": {
+        "mse": 1.9497891475564977,
+        "slope_rmse": 0.9693999243765521,
+        "y_mse": 1.8388962010964194
+      },
+      "generic_raw_y": {
+        "mse": 1.9543134059447032,
+        "slope_rmse": 0.9580114822515827,
+        "y_mse": 2.2722964264396754
+      },
+      "generic_obs": {
+        "mse": 1.9309958466163561,
+        "slope_rmse": 0.9164182808504729,
+        "y_mse": 3.039435819212296
+      },
+      "generic_finetune": {
+        "mse": 1.8752944136666,
+        "slope_rmse": 0.9060399287153786,
+        "y_mse": 2.625400785363506
+      },
+      "generic_head_y": {
+        "mse": 1.968541140447234,
+        "slope_rmse": 0.961562992141823,
+        "y_mse": 2.2921518119411877
+      },
+      "generic_cmi": {
+        "mse": 1.459764101412818,
+        "slope_rmse": 0.6821728884743775
+      },
+      "amort_mismatch": {
+        "mse": 1.534313265588767,
+        "slope_rmse": 0.7396942911186354
+      },
+      "amort_shuffled": {
+        "mse": 1.8944776592917512,
+        "slope_rmse": 0.939493324564964
+      },
+      "amort_noy": {
+        "mse": 1.9013790593998263,
+        "slope_rmse": 0.9844901430518316
+      },
+      "global": {
+        "mse": 2.0679062474255656,
+        "slope_rmse": 0.9856386308053303
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9645492500636219,
+    "shuffle_amort_slope_rmse": 0.9364409755125197,
+    "oracle_mse": 0.7710558838223835,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 7,
+    "regime": "main",
+    "setting": "piecewise",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.427083333333332,
+    "purity_1hop": 0.8259937345998799,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "ridge",
+    "generic_node_kind": "mlp",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.7721016963902823,
+        "slope_rmse": 0.4723861745831776
+      },
+      "laplacian": {
+        "mse": 0.6522481760128326,
+        "slope_rmse": 0.38472172086302037
+      },
+      "shrink": {
+        "mse": 0.7721016963902823,
+        "slope_rmse": 0.4723861745831776
+      },
+      "amort_raw": {
+        "mse": 0.8013909183663086,
+        "slope_rmse": 0.4613569185689612
+      },
+      "amort_head": {
+        "mse": 0.676537431377832,
+        "slope_rmse": 0.4069463731653919
+      },
+      "generic_node": {
+        "mse": 1.4226134587081363,
+        "slope_rmse": 0.8516503283812357,
+        "y_mse": 1.4806580036104586
+      },
+      "generic_raw_y": {
+        "mse": 1.3283794007442404,
+        "slope_rmse": 0.837839228426517,
+        "y_mse": 1.8187622738945344
+      },
+      "generic_obs": {
+        "mse": 1.2900656285689491,
+        "slope_rmse": 0.8173393793256785,
+        "y_mse": 1.9260323568489692
+      },
+      "generic_finetune": {
+        "mse": 1.2647106390273681,
+        "slope_rmse": 0.7786114181281767,
+        "y_mse": 1.72022952666161
+      },
+      "generic_head_y": {
+        "mse": 1.3482140113312058,
+        "slope_rmse": 0.8448648692463976,
+        "y_mse": 1.7909180482213605
+      },
+      "generic_cmi": {
+        "mse": 1.3000302739384098,
+        "slope_rmse": 0.722061529432123
+      },
+      "amort_mismatch": {
+        "mse": 0.9284859008529395,
+        "slope_rmse": 0.6461669816586563
+      },
+      "amort_shuffled": {
+        "mse": 1.3085606796398728,
+        "slope_rmse": 0.838904281065042
+      },
+      "amort_noy": {
+        "mse": 1.4596673923198455,
+        "slope_rmse": 0.9106297127854884
+      },
+      "global": {
+        "mse": 1.2650559381899222,
+        "slope_rmse": 0.8462177799014848
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8357020543299317,
+    "shuffle_amort_slope_rmse": 0.8771506395037016,
+    "oracle_mse": 0.27268875049811475,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 7,
+    "regime": "main",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.484375,
+    "purity_1hop": 0.8304189316369053,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 0.5572030830230145,
+        "slope_rmse": 0.41900260244461507
+      },
+      "laplacian": {
+        "mse": 0.545259241047907,
+        "slope_rmse": 0.3334182145175115
+      },
+      "shrink": {
+        "mse": 0.5572030830230145,
+        "slope_rmse": 0.41900260244461507
+      },
+      "amort_raw": {
+        "mse": 0.6600221511117269,
+        "slope_rmse": 0.41330994971193413
+      },
+      "amort_head": {
+        "mse": 0.5653542115743954,
+        "slope_rmse": 0.4322704174958667
+      },
+      "generic_node": {
+        "mse": 1.2133485882674855,
+        "slope_rmse": 0.8413639249932534,
+        "y_mse": 1.0640473268058566
+      },
+      "generic_raw_y": {
+        "mse": 1.1442095577620268,
+        "slope_rmse": 0.8025662129633139,
+        "y_mse": 1.3233947405938813
+      },
+      "generic_obs": {
+        "mse": 1.0652001721208875,
+        "slope_rmse": 0.7925392211400507,
+        "y_mse": 1.5374054143515345
+      },
+      "generic_finetune": {
+        "mse": 1.0641669899202841,
+        "slope_rmse": 0.7936841685567633,
+        "y_mse": 1.3549751191604655
+      },
+      "generic_head_y": {
+        "mse": 1.211531094177844,
+        "slope_rmse": 0.8299757355602729,
+        "y_mse": 1.2462508225321367
+      },
+      "generic_cmi": {
+        "mse": 1.0278758180980367,
+        "slope_rmse": 0.7341492279163545
+      },
+      "amort_mismatch": {
+        "mse": 1.0007397753177434,
+        "slope_rmse": 0.702519870192504
+      },
+      "amort_shuffled": {
+        "mse": 1.2306048188685685,
+        "slope_rmse": 0.8418301936016778
+      },
+      "amort_noy": {
+        "mse": 1.336615055497973,
+        "slope_rmse": 0.8970176502940264
+      },
+      "global": {
+        "mse": 1.1385159678670627,
+        "slope_rmse": 0.8490097851008933
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8486751220597557,
+    "shuffle_amort_slope_rmse": 0.9955511226643745,
+    "oracle_mse": 0.22142201725557076,
+    "noise_floor": 0.30250000000000005
+  },
+  {
+    "seed": 7,
+    "regime": "sparse",
+    "setting": "piecewise",
+    "hop": 2,
+    "lap_steps": 1,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.390625,
+    "purity_1hop": 0.8338305109422516,
+    "amort_raw_kind": "mlp",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.13471983913988,
+        "slope_rmse": 0.7162127968812353
+      },
+      "laplacian": {
+        "mse": 1.1477317410103651,
+        "slope_rmse": 0.720336215534815
+      },
+      "shrink": {
+        "mse": 1.13471983913988,
+        "slope_rmse": 0.7162127968812353
+      },
+      "amort_raw": {
+        "mse": 1.0870580092060151,
+        "slope_rmse": 0.7476903586017412
+      },
+      "amort_head": {
+        "mse": 0.8842107425329218,
+        "slope_rmse": 0.6190495598464634
+      },
+      "generic_node": {
+        "mse": 1.2707991934933522,
+        "slope_rmse": 0.8083856593118572,
+        "y_mse": 1.1342900978369357
+      },
+      "generic_raw_y": {
+        "mse": 1.2562349455199482,
+        "slope_rmse": 0.8142963538912283,
+        "y_mse": 1.4628566263247769
+      },
+      "generic_obs": {
+        "mse": 1.200423780006956,
+        "slope_rmse": 0.7898619009299457,
+        "y_mse": 1.673182225280018
+      },
+      "generic_finetune": {
+        "mse": 1.2281671131777927,
+        "slope_rmse": 0.7837058854524152,
+        "y_mse": 1.4307302836036215
+      },
+      "generic_head_y": {
+        "mse": 1.2638382945673807,
+        "slope_rmse": 0.8178845700192595,
+        "y_mse": 1.4721787686718772
+      },
+      "generic_cmi": {
+        "mse": 1.1406514059598836,
+        "slope_rmse": 0.7166323526772704
+      },
+      "amort_mismatch": {
+        "mse": 1.1193137210497663,
+        "slope_rmse": 0.7082748473574486
+      },
+      "amort_shuffled": {
+        "mse": 1.303497574667646,
+        "slope_rmse": 0.8284590556624477
+      },
+      "amort_noy": {
+        "mse": 1.2767002581791924,
+        "slope_rmse": 0.8107301710581172
+      },
+      "global": {
+        "mse": 1.1586319510386112,
+        "slope_rmse": 0.8141192832074157
+      }
+    },
+    "shuffle_local_slope_rmse": 0.8299756726563781,
+    "shuffle_amort_slope_rmse": 0.9998725948699627,
+    "oracle_mse": 0.5591180315075834,
+    "noise_floor": 0.7224999999999999
+  },
+  {
+    "seed": 7,
+    "regime": "sparse",
+    "setting": "smooth",
+    "hop": 1,
+    "lap_steps": 0,
+    "shrink_alpha": 0.0,
+    "mean_degree": 21.328125,
+    "purity_1hop": 0.8274041799036609,
+    "amort_raw_kind": "ridge",
+    "amort_head_kind": "mlp",
+    "generic_node_kind": "ridge",
+    "generic_obs_kind": "ridge",
+    "generic_finetune_kind": "ridge",
+    "methods": {
+      "local": {
+        "mse": 1.7200699884121398,
+        "slope_rmse": 0.8869130759551526
+      },
+      "laplacian": {
+        "mse": 1.7200699884121398,
+        "slope_rmse": 0.8869130759551526
+      },
+      "shrink": {
+        "mse": 1.7200699884121398,
+        "slope_rmse": 0.8869130759551526
+      },
+      "amort_raw": {
+        "mse": 2.114159149277169,
+        "slope_rmse": 0.953350205328501
+      },
+      "amort_head": {
+        "mse": 1.6533620820458539,
+        "slope_rmse": 0.7053277547595974
+      },
+      "generic_node": {
+        "mse": 1.8865724223910767,
+        "slope_rmse": 0.9544735481252987,
+        "y_mse": 1.4393422989300864
+      },
+      "generic_raw_y": {
+        "mse": 1.8492574693591628,
+        "slope_rmse": 0.9425835641449022,
+        "y_mse": 1.7244940513293314
+      },
+      "generic_obs": {
+        "mse": 1.7776588932014477,
+        "slope_rmse": 0.9394083630076816,
+        "y_mse": 1.9915807362758555
+      },
+      "generic_finetune": {
+        "mse": 1.755010397964641,
+        "slope_rmse": 0.9393561098422315,
+        "y_mse": 1.7113122407821364
+      },
+      "generic_head_y": {
+        "mse": 1.8873536173139176,
+        "slope_rmse": 0.9506708436225648,
+        "y_mse": 1.7242449095757115
+      },
+      "generic_cmi": {
+        "mse": 2.1417891290294238,
+        "slope_rmse": 1.101106897372911
+      },
+      "amort_mismatch": {
+        "mse": 1.7009149133622816,
+        "slope_rmse": 0.7512625880646248
+      },
+      "amort_shuffled": {
+        "mse": 1.8742054833916033,
+        "slope_rmse": 0.9559647467413427
+      },
+      "amort_noy": {
+        "mse": 1.8953407499678443,
+        "slope_rmse": 0.9640895653282865
+      },
+      "global": {
+        "mse": 1.5195423280708906,
+        "slope_rmse": 0.9613710041995346
+      }
+    },
+    "shuffle_local_slope_rmse": 0.9554983756470111,
+    "shuffle_amort_slope_rmse": 1.1966028980668195,
+    "oracle_mse": 0.7198020118958761,
+    "noise_floor": 0.7224999999999999
+  }
+]
