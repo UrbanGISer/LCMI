@@ -1,0 +1,4187 @@
+{
+  "runs": [
+    {
+      "seed": 2501,
+      "cluster_acc": 1.0,
+      "weak_cluster_acc": 0.21484375,
+      "mean_window": 64.0,
+      "window_purity": 1.0,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.4247365476408559,
+          "lao_slope": -0.4247365476408559,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 6.661338147750939e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2534777161268813,
+          "y_true_roughness": 28.033480449506733,
+          "beta_roughness": 5.419687500000001,
+          "local_bag_r2": 0.9771335131881013,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": -0.04761904761904763,
+          "cmi_broadcast_spearman": -0.11904761904761905,
+          "methods": {
+            "eco": {
+              "rmse": 1.1749047343941863,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1749047343941863,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.8188794689915995,
+              "sign": 0.505859375,
+              "abs_spearman": -0.021917754574793148
+            },
+            "local_lao_graph": {
+              "rmse": 0.6020828667391656,
+              "sign": 1.0,
+              "abs_spearman": 0.6097549810599558
+            },
+            "local_lao_oracle": {
+              "rmse": 0.6020828667391673,
+              "sign": 1.0,
+              "abs_spearman": 0.6097549810599558
+            },
+            "smooth_heads": {
+              "rmse": 1.0829448207755958,
+              "sign": 0.544921875,
+              "abs_spearman": 0.044751397615042175
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954281146887273,
+              "sign": 0.875,
+              "abs_spearman": -0.07515363751845366
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954281146887273,
+              "sign": 0.875,
+              "abs_spearman": -0.07515363751845366
+            },
+            "fine_community": {
+              "rmse": 0.053275246726914825,
+              "sign": 1.0,
+              "abs_spearman": 0.9392545290166053
+            },
+            "fine_hop": {
+              "rmse": 0.053275246726914825,
+              "sign": 1.0,
+              "abs_spearman": 0.9392545290166053
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.29584433805082355,
+          "lao_slope": -0.29584433805082355,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 2.0816681711721685e-17,
+          "smooth_lambda": 100.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.2416851454156603,
+          "y_true_roughness": 27.19435550302595,
+          "beta_roughness": 5.419687500000001,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.30952380952380953,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.1346910911594972,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1346910911594972,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.709655949477311,
+              "sign": 0.517578125,
+              "abs_spearman": 0.03793730902598963
+            },
+            "local_lao_graph": {
+              "rmse": 1.0848695262667953,
+              "sign": 0.875,
+              "abs_spearman": 0.08529314152962314
+            },
+            "local_lao_oracle": {
+              "rmse": 1.0848695262667953,
+              "sign": 0.875,
+              "abs_spearman": 0.08529314152962314
+            },
+            "smooth_heads": {
+              "rmse": 1.1053438404642786,
+              "sign": 0.5,
+              "abs_spearman": 0.007855594322564401
+            },
+            "signal_then_hop": {
+              "rmse": 1.0948410343002104,
+              "sign": 0.75,
+              "abs_spearman": -0.0818370126228814
+            },
+            "signal_then_comm": {
+              "rmse": 1.0948410343002104,
+              "sign": 0.75,
+              "abs_spearman": -0.0818370126228814
+            },
+            "fine_community": {
+              "rmse": 0.024530021267546484,
+              "sign": 1.0,
+              "abs_spearman": 0.9552763186505075
+            },
+            "fine_hop": {
+              "rmse": 0.024530021267546484,
+              "sign": 1.0,
+              "abs_spearman": 0.9552763186505075
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": 0.41096901077078435,
+          "lao_slope": 0.41096901077078435,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2589232896683025,
+          "y_true_roughness": 27.753911856336398,
+          "beta_roughness": 5.419687500000001,
+          "local_bag_r2": 0.9834087607333817,
+          "cmi_fine_spearman": 0.9047619047619048,
+          "cmi_recon_spearman": 0.4047619047619048,
+          "cmi_broadcast_spearman": 0.2142857142857143,
+          "methods": {
+            "eco": {
+              "rmse": 1.1699980888078054,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1699980888078054,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.7314641233413817,
+              "sign": 0.501953125,
+              "abs_spearman": -0.06304672568979527
+            },
+            "local_lao_graph": {
+              "rmse": 0.26112070751710414,
+              "sign": 1.0,
+              "abs_spearman": 0.8918758082420664
+            },
+            "local_lao_oracle": {
+              "rmse": 0.26112070751710414,
+              "sign": 1.0,
+              "abs_spearman": 0.8918758082420664
+            },
+            "smooth_heads": {
+              "rmse": 0.9776061390247675,
+              "sign": 0.6171875,
+              "abs_spearman": 0.12826229386251015
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954235954128202,
+              "sign": 0.75,
+              "abs_spearman": 0.5906661631247068
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954235954128202,
+              "sign": 0.75,
+              "abs_spearman": 0.5906661631247068
+            },
+            "fine_community": {
+              "rmse": 0.03810143330134848,
+              "sign": 1.0,
+              "abs_spearman": 0.9177853309071767
+            },
+            "fine_hop": {
+              "rmse": 0.03810143330134848,
+              "sign": 1.0,
+              "abs_spearman": 0.9177853309071767
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.5942654535168185,
+          "lao_slope": -0.5942654535168185,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 2.275957200481571e-15,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2040363782774144,
+          "y_true_roughness": 24.89435584760285,
+          "beta_roughness": 4.61729668057973,
+          "local_bag_r2": 0.9637816827726677,
+          "cmi_fine_spearman": 0.9523809523809524,
+          "cmi_recon_spearman": 0.5714285714285715,
+          "cmi_broadcast_spearman": 0.523809523809524,
+          "methods": {
+            "eco": {
+              "rmse": 1.2944695551628664,
+              "sign": 0.482421875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2944695551628664,
+              "sign": 0.482421875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.5925703152461683,
+              "sign": 0.466796875,
+              "abs_spearman": -0.026449095770247535
+            },
+            "local_lao_graph": {
+              "rmse": 0.6663856856783895,
+              "sign": 0.587890625,
+              "abs_spearman": 0.6560937160252228
+            },
+            "local_lao_oracle": {
+              "rmse": 0.66638568567839,
+              "sign": 0.587890625,
+              "abs_spearman": 0.6560937160252228
+            },
+            "smooth_heads": {
+              "rmse": 1.1836429576088925,
+              "sign": 0.4921875,
+              "abs_spearman": 0.05638060619585492
+            },
+            "signal_then_hop": {
+              "rmse": 1.1499809644461052,
+              "sign": 0.607421875,
+              "abs_spearman": 0.6675399972534074
+            },
+            "signal_then_comm": {
+              "rmse": 1.1499809644461052,
+              "sign": 0.607421875,
+              "abs_spearman": 0.6675399972534074
+            },
+            "fine_community": {
+              "rmse": 0.2600894216334494,
+              "sign": 0.849609375,
+              "abs_spearman": 0.7888750128746523
+            },
+            "fine_hop": {
+              "rmse": 0.2600894216334494,
+              "sign": 0.849609375,
+              "abs_spearman": 0.7888750128746523
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": 0.3104175559662711,
+          "lao_slope": 0.3104175559662711,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 4.336808689942018e-18,
+          "smooth_lambda": 10.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.202566360832367,
+          "y_true_roughness": 24.668196168278612,
+          "beta_roughness": 4.61729668057973,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9047619047619048,
+          "cmi_recon_spearman": 0.023809523809523815,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.191158704393362,
+              "sign": 0.517578125,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.191158704393362,
+              "sign": 0.517578125,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.290383126411555,
+              "sign": 0.5234375,
+              "abs_spearman": -0.11591541281857613
+            },
+            "local_lao_graph": {
+              "rmse": 1.147004279283314,
+              "sign": 0.732421875,
+              "abs_spearman": 0.3631975200558474
+            },
+            "local_lao_oracle": {
+              "rmse": 1.147004279283314,
+              "sign": 0.732421875,
+              "abs_spearman": 0.3631975200558474
+            },
+            "smooth_heads": {
+              "rmse": 1.1840855327092306,
+              "sign": 0.517578125,
+              "abs_spearman": 0.017205900024032685
+            },
+            "signal_then_hop": {
+              "rmse": 1.151600697261823,
+              "sign": 0.314453125,
+              "abs_spearman": 0.5406216740481341
+            },
+            "signal_then_comm": {
+              "rmse": 1.151600697261823,
+              "sign": 0.314453125,
+              "abs_spearman": 0.5406216740481341
+            },
+            "fine_community": {
+              "rmse": 0.26464221503324864,
+              "sign": 0.849609375,
+              "abs_spearman": 0.7729798239891967
+            },
+            "fine_hop": {
+              "rmse": 0.26464221503324864,
+              "sign": 0.849609375,
+              "abs_spearman": 0.7729798239891967
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 1.6710277941221623,
+        "strong_rmse": 0.16361010483045663,
+        "fine_rmse": 0.036186552737233216,
+        "piecewise_fine_local_rmse": 0.6020828667391656
+      }
+    },
+    {
+      "seed": 2502,
+      "cluster_acc": 1.0,
+      "weak_cluster_acc": 0.19921875,
+      "mean_window": 64.0,
+      "window_purity": 1.0,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.492599991419275,
+          "lao_slope": -0.492599991419275,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 6.661338147750939e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2554803248369084,
+          "y_true_roughness": 27.532603147170615,
+          "beta_roughness": 5.0187500000000025,
+          "local_bag_r2": 0.9965711575082881,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.8571428571428572,
+          "cmi_broadcast_spearman": 0.8333333333333335,
+          "methods": {
+            "eco": {
+              "rmse": 1.2011056371303357,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2011056371303357,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 2.3018306115949354,
+              "sign": 0.458984375,
+              "abs_spearman": 0.007770031528593174
+            },
+            "local_lao_graph": {
+              "rmse": 0.2578542621009764,
+              "sign": 1.0,
+              "abs_spearman": 0.8039390714228493
+            },
+            "local_lao_oracle": {
+              "rmse": 0.25785426210097573,
+              "sign": 1.0,
+              "abs_spearman": 0.8039390714228493
+            },
+            "smooth_heads": {
+              "rmse": 0.909142289019855,
+              "sign": 0.66796875,
+              "abs_spearman": 0.1744052268227647
+            },
+            "signal_then_hop": {
+              "rmse": 1.095407019646786,
+              "sign": 0.875,
+              "abs_spearman": 0.724791430631373
+            },
+            "signal_then_comm": {
+              "rmse": 1.095407019646786,
+              "sign": 0.875,
+              "abs_spearman": 0.724791430631373
+            },
+            "fine_community": {
+              "rmse": 0.033222596841700376,
+              "sign": 1.0,
+              "abs_spearman": 0.9177853309071767
+            },
+            "fine_hop": {
+              "rmse": 0.033222596841700376,
+              "sign": 1.0,
+              "abs_spearman": 0.9177853309071767
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.5829937168457506,
+          "lao_slope": -0.5829937168457506,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.734723475976807e-18,
+          "smooth_lambda": 10.0,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.269929172534688,
+          "y_true_roughness": 28.384062256698297,
+          "beta_roughness": 5.0187500000000025,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9523809523809524,
+          "cmi_recon_spearman": -0.7380952380952381,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.2409196887315563,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2409196887315563,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.3602510016223828,
+              "sign": 0.498046875,
+              "abs_spearman": 0.0066248133175404265
+            },
+            "local_lao_graph": {
+              "rmse": 1.0873765951862044,
+              "sign": 0.875,
+              "abs_spearman": -0.5767272061432119
+            },
+            "local_lao_oracle": {
+              "rmse": 1.0873765951862044,
+              "sign": 0.875,
+              "abs_spearman": -0.5767272061432119
+            },
+            "smooth_heads": {
+              "rmse": 1.2218620918530763,
+              "sign": 0.5,
+              "abs_spearman": 0.05027775274373147
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954446945396414,
+              "sign": 0.75,
+              "abs_spearman": -0.6219544294526269
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954446945396414,
+              "sign": 0.75,
+              "abs_spearman": -0.6219544294526269
+            },
+            "fine_community": {
+              "rmse": 0.0452950699923548,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            },
+            "fine_hop": {
+              "rmse": 0.0452950699923548,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": 0.5340701743597592,
+          "lao_slope": 0.5340701743597592,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2641573258638648,
+          "y_true_roughness": 27.90471897025988,
+          "beta_roughness": 5.0187500000000025,
+          "local_bag_r2": 0.9874063080255896,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": -0.2142857142857143,
+          "cmi_broadcast_spearman": 0.07142857142857144,
+          "methods": {
+            "eco": {
+              "rmse": 1.2187005174121588,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2187005174121588,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.3929350030157035,
+              "sign": 0.517578125,
+              "abs_spearman": 0.002979766768519472
+            },
+            "local_lao_graph": {
+              "rmse": 0.14390230261450154,
+              "sign": 1.0,
+              "abs_spearman": 0.8878474725626853
+            },
+            "local_lao_oracle": {
+              "rmse": 0.14390230261450151,
+              "sign": 1.0,
+              "abs_spearman": 0.8878474725626853
+            },
+            "smooth_heads": {
+              "rmse": 1.1009533942885836,
+              "sign": 0.515625,
+              "abs_spearman": 0.2681205367871734
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954233151080208,
+              "sign": 1.0,
+              "abs_spearman": 0.23196118149254413
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954233151080208,
+              "sign": 1.0,
+              "abs_spearman": 0.23196118149254413
+            },
+            "fine_community": {
+              "rmse": 0.05849388270674091,
+              "sign": 1.0,
+              "abs_spearman": 0.9552763186505075
+            },
+            "fine_hop": {
+              "rmse": 0.05849388270674091,
+              "sign": 1.0,
+              "abs_spearman": 0.9552763186505075
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.14432089179636443,
+          "lao_slope": -0.14432089179636443,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 9.325873406851315e-14,
+          "smooth_lambda": 0.001,
+          "recon_mu": 0.1,
+          "y_recon_rmse": 1.3080905012676496,
+          "y_true_roughness": 29.149291020147757,
+          "beta_roughness": 4.166564939742571,
+          "local_bag_r2": 0.9879323725767859,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.1666666666666667,
+          "cmi_broadcast_spearman": -0.09523809523809526,
+          "methods": {
+            "eco": {
+              "rmse": 1.159020500167662,
+              "sign": 0.71875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.159020500167662,
+              "sign": 0.71875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.9959754530806453,
+              "sign": 0.501953125,
+              "abs_spearman": 0.027316972511186647
+            },
+            "local_lao_graph": {
+              "rmse": 1.4350305561565182,
+              "sign": 0.96875,
+              "abs_spearman": 0.44212629175678925
+            },
+            "local_lao_oracle": {
+              "rmse": 1.4350305561564898,
+              "sign": 0.96875,
+              "abs_spearman": 0.44212629175678925
+            },
+            "smooth_heads": {
+              "rmse": 1.0691621682581351,
+              "sign": 0.8359375,
+              "abs_spearman": 0.26005841158260945
+            },
+            "signal_then_hop": {
+              "rmse": 1.149159338217645,
+              "sign": 0.76953125,
+              "abs_spearman": 0.24608395989974935
+            },
+            "signal_then_comm": {
+              "rmse": 1.149159338217645,
+              "sign": 0.76953125,
+              "abs_spearman": 0.24608395989974935
+            },
+            "fine_community": {
+              "rmse": 0.21317358820574958,
+              "sign": 0.96875,
+              "abs_spearman": 0.8728034412515306
+            },
+            "fine_hop": {
+              "rmse": 0.21317358820574958,
+              "sign": 0.96875,
+              "abs_spearman": 0.8728034412515306
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.13341095179275386,
+          "lao_slope": -0.13341095179275386,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.734723475976807e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.319234833028545,
+          "y_true_roughness": 30.022467918629438,
+          "beta_roughness": 4.166564939742571,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.14285714285714288,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.157712607713265,
+              "sign": 0.71875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.157712607713265,
+              "sign": 0.71875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.45976629001375,
+              "sign": 0.4765625,
+              "abs_spearman": 0.02121447668829608
+            },
+            "local_lao_graph": {
+              "rmse": 1.138375423553155,
+              "sign": 0.96875,
+              "abs_spearman": 0.21825253773703662
+            },
+            "local_lao_oracle": {
+              "rmse": 1.138375423553155,
+              "sign": 0.96875,
+              "abs_spearman": 0.21825253773703662
+            },
+            "smooth_heads": {
+              "rmse": 1.1524657097250548,
+              "sign": 0.71875,
+              "abs_spearman": -0.04404355995582564
+            },
+            "signal_then_hop": {
+              "rmse": 1.1482406145693023,
+              "sign": 0.76953125,
+              "abs_spearman": 0.18151185612432907
+            },
+            "signal_then_comm": {
+              "rmse": 1.1482406145693023,
+              "sign": 0.76953125,
+              "abs_spearman": 0.18151185612432907
+            },
+            "fine_community": {
+              "rmse": 0.21515032094650385,
+              "sign": 0.96875,
+              "abs_spearman": 0.8641559664000182
+            },
+            "fine_hop": {
+              "rmse": 0.21515032094650385,
+              "sign": 0.96875,
+              "abs_spearman": 0.8641559664000182
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 1.2661904250432248,
+        "strong_rmse": 0.7677144945583454,
+        "fine_rmse": 0.05534432699793936,
+        "piecewise_fine_local_rmse": 0.2578542621009764
+      }
+    },
+    {
+      "seed": 2503,
+      "cluster_acc": 1.0,
+      "weak_cluster_acc": 0.21484375,
+      "mean_window": 64.0,
+      "window_purity": 1.0,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.03600863037571378,
+          "lao_slope": -0.03600863037571378,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 8.881784197001252e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2726918585258364,
+          "y_true_roughness": 28.892100158533122,
+          "beta_roughness": 5.151875000000003,
+          "local_bag_r2": 0.985814269603207,
+          "cmi_fine_spearman": 0.9047619047619048,
+          "cmi_recon_spearman": -0.2380952380952381,
+          "cmi_broadcast_spearman": -0.4285714285714286,
+          "methods": {
+            "eco": {
+              "rmse": 1.0960367792467254,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.0960367792467254,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 2.3581937540840965,
+              "sign": 0.5,
+              "abs_spearman": -0.10492555589887961
+            },
+            "local_lao_graph": {
+              "rmse": 0.2976126406279828,
+              "sign": 1.0,
+              "abs_spearman": 0.8934779872054565
+            },
+            "local_lao_oracle": {
+              "rmse": 0.297612640627982,
+              "sign": 1.0,
+              "abs_spearman": 0.8934779872054565
+            },
+            "smooth_heads": {
+              "rmse": 0.9900696461980729,
+              "sign": 0.81640625,
+              "abs_spearman": 0.24325627496252045
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954276112508263,
+              "sign": 1.0,
+              "abs_spearman": 0.24413774161430976
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954276112508263,
+              "sign": 1.0,
+              "abs_spearman": 0.24413774161430976
+            },
+            "fine_community": {
+              "rmse": 0.03171531151698722,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            },
+            "fine_hop": {
+              "rmse": 0.03171531151698722,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.42083089276179886,
+          "lao_slope": -0.42083089276179886,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.734723475976807e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.272896375848725,
+          "y_true_roughness": 28.8937433828964,
+          "beta_roughness": 5.151875000000003,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.6666666666666669,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.1734984619941744,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1734984619941744,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.3424195260185314,
+              "sign": 0.5234375,
+              "abs_spearman": -0.0205703864398439
+            },
+            "local_lao_graph": {
+              "rmse": 1.0916145331578144,
+              "sign": 0.625,
+              "abs_spearman": -0.7096622835627883
+            },
+            "local_lao_oracle": {
+              "rmse": 1.0916145331578144,
+              "sign": 0.625,
+              "abs_spearman": -0.7096622835627883
+            },
+            "smooth_heads": {
+              "rmse": 1.1226229781487729,
+              "sign": 0.5,
+              "abs_spearman": -0.03435511581465078
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954446629589583,
+              "sign": 0.75,
+              "abs_spearman": 0.09078632654696102
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954446629589583,
+              "sign": 0.75,
+              "abs_spearman": 0.09078632654696102
+            },
+            "fine_community": {
+              "rmse": 0.027270676376144887,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            },
+            "fine_hop": {
+              "rmse": 0.027270676376144887,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": -0.0617784391776221,
+          "lao_slope": -0.0617784391776221,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2823757829932556,
+          "y_true_roughness": 29.287111252255222,
+          "beta_roughness": 5.151875000000003,
+          "local_bag_r2": 0.9614405238515259,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": -0.4285714285714286,
+          "cmi_broadcast_spearman": -0.2142857142857143,
+          "methods": {
+            "eco": {
+              "rmse": 1.097185752526537,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.097185752526537,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.6074584841499593,
+              "sign": 0.509765625,
+              "abs_spearman": 0.01875658037788535
+            },
+            "local_lao_graph": {
+              "rmse": 0.17201330044725022,
+              "sign": 1.0,
+              "abs_spearman": 0.9181057666998547
+            },
+            "local_lao_oracle": {
+              "rmse": 0.17201330044724925,
+              "sign": 1.0,
+              "abs_spearman": 0.9181057666998547
+            },
+            "smooth_heads": {
+              "rmse": 0.928569490375257,
+              "sign": 0.861328125,
+              "abs_spearman": 0.2404507630377313
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954169387805044,
+              "sign": 1.0,
+              "abs_spearman": 0.14420755084057174
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954169387805044,
+              "sign": 1.0,
+              "abs_spearman": 0.14420755084057174
+            },
+            "fine_community": {
+              "rmse": 0.037256927848199645,
+              "sign": 1.0,
+              "abs_spearman": 0.9314267403668989
+            },
+            "fine_hop": {
+              "rmse": 0.037256927848199645,
+              "sign": 1.0,
+              "abs_spearman": 0.9314267403668989
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.3519082733222496,
+          "lao_slope": -0.3519082733222496,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 8.881784197001252e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.2434616172902422,
+          "y_true_roughness": 27.89303433982194,
+          "beta_roughness": 4.4113797958307215,
+          "local_bag_r2": 0.9784640941351004,
+          "cmi_fine_spearman": 1.0,
+          "cmi_recon_spearman": 0.5714285714285715,
+          "cmi_broadcast_spearman": 0.4285714285714286,
+          "methods": {
+            "eco": {
+              "rmse": 1.2026385295809574,
+              "sign": 0.720703125,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2026385295809574,
+              "sign": 0.720703125,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.6251510890005352,
+              "sign": 0.548828125,
+              "abs_spearman": -0.040420418197319785
+            },
+            "local_lao_graph": {
+              "rmse": 0.7787230591473936,
+              "sign": 0.849609375,
+              "abs_spearman": 0.6685498527998077
+            },
+            "local_lao_oracle": {
+              "rmse": 0.778723059147394,
+              "sign": 0.849609375,
+              "abs_spearman": 0.6685498527998077
+            },
+            "smooth_heads": {
+              "rmse": 1.0653813580254008,
+              "sign": 0.771484375,
+              "abs_spearman": 0.13342565531980638
+            },
+            "signal_then_hop": {
+              "rmse": 1.11888682734657,
+              "sign": 0.970703125,
+              "abs_spearman": 0.500198752446184
+            },
+            "signal_then_comm": {
+              "rmse": 1.11888682734657,
+              "sign": 0.970703125,
+              "abs_spearman": 0.500198752446184
+            },
+            "fine_community": {
+              "rmse": 0.25196477297049796,
+              "sign": 0.970703125,
+              "abs_spearman": 0.8399808561071629
+            },
+            "fine_hop": {
+              "rmse": 0.25196477297049796,
+              "sign": 0.970703125,
+              "abs_spearman": 0.8399808561071629
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.8735155950169691,
+          "lao_slope": -0.8735155950169691,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 4.336808689942018e-19,
+          "smooth_lambda": 10.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.2646367963527712,
+          "y_true_roughness": 27.805916319373562,
+          "beta_roughness": 4.4113797958307215,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.0,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.4441362452129816,
+              "sign": 0.720703125,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.4441362452129816,
+              "sign": 0.720703125,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.629758743620403,
+              "sign": 0.541015625,
+              "abs_spearman": -0.09654540889895973
+            },
+            "local_lao_graph": {
+              "rmse": 1.1235307654770164,
+              "sign": 0.728515625,
+              "abs_spearman": 0.4539501400476076
+            },
+            "local_lao_oracle": {
+              "rmse": 1.1235307654770164,
+              "sign": 0.728515625,
+              "abs_spearman": 0.4539501400476076
+            },
+            "smooth_heads": {
+              "rmse": 1.4096525192834681,
+              "sign": 0.720703125,
+              "abs_spearman": -0.0626697844783191
+            },
+            "signal_then_hop": {
+              "rmse": 1.1504775931376288,
+              "sign": 0.517578125,
+              "abs_spearman": 0.11764705356427599
+            },
+            "signal_then_comm": {
+              "rmse": 1.1504775931376288,
+              "sign": 0.517578125,
+              "abs_spearman": 0.11764705356427599
+            },
+            "fine_community": {
+              "rmse": 0.2526153097034914,
+              "sign": 0.970703125,
+              "abs_spearman": 0.8399808561071629
+            },
+            "fine_hop": {
+              "rmse": 0.2526153097034914,
+              "sign": 0.970703125,
+              "abs_spearman": 0.8399808561071629
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 1.2015033635420775,
+        "strong_rmse": 0.28354911467986676,
+        "fine_rmse": 0.026798083660124098,
+        "piecewise_fine_local_rmse": 0.2976126406279828
+      }
+    },
+    {
+      "seed": 2504,
+      "cluster_acc": 1.0,
+      "weak_cluster_acc": 0.205078125,
+      "mean_window": 64.0,
+      "window_purity": 1.0,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.4758788259871853,
+          "lao_slope": -0.4758788259871853,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.1102230246251565e-15,
+          "smooth_lambda": 0.001,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.2630064968414212,
+          "y_true_roughness": 27.74590224633846,
+          "beta_roughness": 4.609374999999996,
+          "local_bag_r2": 0.9789945582722289,
+          "cmi_fine_spearman": 0.9047619047619048,
+          "cmi_recon_spearman": 0.07142857142857144,
+          "cmi_broadcast_spearman": 0.30952380952380953,
+          "methods": {
+            "eco": {
+              "rmse": 1.194345283836689,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.194345283836689,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.4943321181615092,
+              "sign": 0.509765625,
+              "abs_spearman": -0.01203842583055813
+            },
+            "local_lao_graph": {
+              "rmse": 0.3984904390628212,
+              "sign": 0.875,
+              "abs_spearman": 0.8807978851237683
+            },
+            "local_lao_oracle": {
+              "rmse": 0.39849043906282156,
+              "sign": 0.875,
+              "abs_spearman": 0.8807978851237683
+            },
+            "smooth_heads": {
+              "rmse": 1.0837710895689674,
+              "sign": 0.513671875,
+              "abs_spearman": 0.2052801631647612
+            },
+            "signal_then_hop": {
+              "rmse": 1.0833407983885586,
+              "sign": 0.75,
+              "abs_spearman": 0.4324166580835651
+            },
+            "signal_then_comm": {
+              "rmse": 1.0833407983885586,
+              "sign": 0.75,
+              "abs_spearman": 0.4324166580835651
+            },
+            "fine_community": {
+              "rmse": 0.03293359327500028,
+              "sign": 1.0,
+              "abs_spearman": 0.9159084926929195
+            },
+            "fine_hop": {
+              "rmse": 0.03293359327500028,
+              "sign": 1.0,
+              "abs_spearman": 0.9159084926929195
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.5131117615949714,
+          "lao_slope": -0.5131117615949714,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.3877787807814457e-17,
+          "smooth_lambda": 100.0,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2859871097017783,
+          "y_true_roughness": 28.172280252011024,
+          "beta_roughness": 4.609374999999996,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.5000000000000001,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.2096626306070195,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2096626306070195,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.6506079412688575,
+              "sign": 0.51171875,
+              "abs_spearman": 0.011390044031311155
+            },
+            "local_lao_graph": {
+              "rmse": 1.0767959305076307,
+              "sign": 0.875,
+              "abs_spearman": 0.2954532449846077
+            },
+            "local_lao_oracle": {
+              "rmse": 1.0767959305076307,
+              "sign": 0.875,
+              "abs_spearman": 0.2954532449846077
+            },
+            "smooth_heads": {
+              "rmse": 1.14874826291894,
+              "sign": 0.5,
+              "abs_spearman": 0.3616801886279626
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954455353625507,
+              "sign": 0.5,
+              "abs_spearman": 0.5006237053821769
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954455353625507,
+              "sign": 0.5,
+              "abs_spearman": 0.5006237053821769
+            },
+            "fine_community": {
+              "rmse": 0.041106777651208945,
+              "sign": 1.0,
+              "abs_spearman": 0.9552763186505075
+            },
+            "fine_hop": {
+              "rmse": 0.041106777651208945,
+              "sign": 1.0,
+              "abs_spearman": 0.9552763186505075
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": 0.08883782275461749,
+          "lao_slope": 0.08883782275461749,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.287572739964807,
+          "y_true_roughness": 28.451602423675425,
+          "beta_roughness": 4.609374999999996,
+          "local_bag_r2": 0.9808809708172235,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.7142857142857144,
+          "cmi_broadcast_spearman": 0.6428571428571429,
+          "methods": {
+            "eco": {
+              "rmse": 1.0990414727169222,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.0990414727169222,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.5798689900611917,
+              "sign": 0.486328125,
+              "abs_spearman": 0.01715216623178952
+            },
+            "local_lao_graph": {
+              "rmse": 0.2587453039022348,
+              "sign": 1.0,
+              "abs_spearman": 0.9053341115345441
+            },
+            "local_lao_oracle": {
+              "rmse": 0.25874530390223416,
+              "sign": 1.0,
+              "abs_spearman": 0.9053341115345441
+            },
+            "smooth_heads": {
+              "rmse": 0.933944056278724,
+              "sign": 0.76171875,
+              "abs_spearman": 0.4194629696387086
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954192237303626,
+              "sign": 0.875,
+              "abs_spearman": 0.7723990341149678
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954192237303626,
+              "sign": 0.875,
+              "abs_spearman": 0.7723990341149678
+            },
+            "fine_community": {
+              "rmse": 0.028649292533308897,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            },
+            "fine_hop": {
+              "rmse": 0.028649292533308897,
+              "sign": 1.0,
+              "abs_spearman": 0.9547727766905849
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.2998054198613943,
+          "lao_slope": -0.2998054198613943,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 4.884981308350689e-15,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.304557851369567,
+          "y_true_roughness": 28.83137162096662,
+          "beta_roughness": 4.122672911734769,
+          "local_bag_r2": 0.975162086662453,
+          "cmi_fine_spearman": 0.9523809523809524,
+          "cmi_recon_spearman": 0.4523809523809524,
+          "cmi_broadcast_spearman": 0.3333333333333334,
+          "methods": {
+            "eco": {
+              "rmse": 1.1884373310268685,
+              "sign": 0.466796875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1884373310268685,
+              "sign": 0.466796875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 2.1142309208107024,
+              "sign": 0.46875,
+              "abs_spearman": 0.04958600839999542
+            },
+            "local_lao_graph": {
+              "rmse": 1.1170859549220304,
+              "sign": 0.763671875,
+              "abs_spearman": 0.7339724882983715
+            },
+            "local_lao_oracle": {
+              "rmse": 1.1170859549220307,
+              "sign": 0.763671875,
+              "abs_spearman": 0.7339724882983715
+            },
+            "smooth_heads": {
+              "rmse": 0.9834150911324574,
+              "sign": 0.5703125,
+              "abs_spearman": 0.3050906375527861
+            },
+            "signal_then_hop": {
+              "rmse": 1.1499748975490829,
+              "sign": 0.611328125,
+              "abs_spearman": 0.5693557523946853
+            },
+            "signal_then_comm": {
+              "rmse": 1.1499748975490829,
+              "sign": 0.611328125,
+              "abs_spearman": 0.5693557523946853
+            },
+            "fine_community": {
+              "rmse": 0.24766364333703744,
+              "sign": 0.908203125,
+              "abs_spearman": 0.8864648779482953
+            },
+            "fine_hop": {
+              "rmse": 0.24766364333703744,
+              "sign": 0.908203125,
+              "abs_spearman": 0.8864648779482953
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.6530052746623364,
+          "lao_slope": -0.6530052746623364,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 6.938893903907228e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.3118522030606827,
+          "y_true_roughness": 29.16145126162776,
+          "beta_roughness": 4.122672911734769,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.3333333333333334,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.3224658365102795,
+              "sign": 0.466796875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.3224658365102795,
+              "sign": 0.466796875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.5174440429355587,
+              "sign": 0.466796875,
+              "abs_spearman": -0.024025531866195167
+            },
+            "local_lao_graph": {
+              "rmse": 1.1369208043899222,
+              "sign": 0.716796875,
+              "abs_spearman": 0.1389675673201268
+            },
+            "local_lao_oracle": {
+              "rmse": 1.1369208043899222,
+              "sign": 0.716796875,
+              "abs_spearman": 0.1389675673201268
+            },
+            "smooth_heads": {
+              "rmse": 1.231357725344687,
+              "sign": 0.466796875,
+              "abs_spearman": 0.25841993325207996
+            },
+            "signal_then_hop": {
+              "rmse": 1.1499995148943563,
+              "sign": 0.513671875,
+              "abs_spearman": 0.3692629118458246
+            },
+            "signal_then_comm": {
+              "rmse": 1.1499995148943563,
+              "sign": 0.513671875,
+              "abs_spearman": 0.3692629118458246
+            },
+            "fine_community": {
+              "rmse": 0.24776416265067475,
+              "sign": 0.888671875,
+              "abs_spearman": 0.8752381810691112
+            },
+            "fine_hop": {
+              "rmse": 0.24776416265067475,
+              "sign": 0.888671875,
+              "abs_spearman": 0.8752381810691112
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 2.1646144034490007,
+        "strong_rmse": 0.6701854048292486,
+        "fine_rmse": 0.02656866270427785,
+        "piecewise_fine_local_rmse": 0.3984904390628212
+      }
+    },
+    {
+      "seed": 2505,
+      "cluster_acc": 1.0,
+      "weak_cluster_acc": 0.193359375,
+      "mean_window": 64.0,
+      "window_purity": 1.0,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.21038122410921833,
+          "lao_slope": -0.21038122410921833,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.5543122344752192e-15,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.304536395153336,
+          "y_true_roughness": 31.35646258571461,
+          "beta_roughness": 5.033125,
+          "local_bag_r2": 0.9810616976111183,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.30952380952380953,
+          "cmi_broadcast_spearman": 0.261904761904762,
+          "methods": {
+            "eco": {
+              "rmse": 1.1154641453035112,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1154641453035112,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 2.481820123682764,
+              "sign": 0.515625,
+              "abs_spearman": 0.0731584240281068
+            },
+            "local_lao_graph": {
+              "rmse": 0.36821683775782926,
+              "sign": 1.0,
+              "abs_spearman": 0.7617330998729701
+            },
+            "local_lao_oracle": {
+              "rmse": 0.3682168377578274,
+              "sign": 1.0,
+              "abs_spearman": 0.7617330998729701
+            },
+            "smooth_heads": {
+              "rmse": 0.9919816946992497,
+              "sign": 0.62890625,
+              "abs_spearman": 0.1326168768096039
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954321619975667,
+              "sign": 0.875,
+              "abs_spearman": 0.3402227028759112
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954321619975667,
+              "sign": 0.875,
+              "abs_spearman": 0.3402227028759112
+            },
+            "fine_community": {
+              "rmse": 0.05379927567766245,
+              "sign": 1.0,
+              "abs_spearman": 0.9392545290166053
+            },
+            "fine_hop": {
+              "rmse": 0.05379927567766245,
+              "sign": 1.0,
+              "abs_spearman": 0.9392545290166053
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": 0.17705318785210522,
+          "lao_slope": 0.17705318785210522,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 3.469446951953614e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.28380079923209,
+          "y_true_roughness": 30.75293435814918,
+          "beta_roughness": 5.033125,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9523809523809524,
+          "cmi_recon_spearman": 0.3571428571428572,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.1096611335577151,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1096611335577151,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.4007960777954689,
+              "sign": 0.49609375,
+              "abs_spearman": 0.0009451246552454195
+            },
+            "local_lao_graph": {
+              "rmse": 1.0838284881481957,
+              "sign": 1.0,
+              "abs_spearman": 0.8286126274590586
+            },
+            "local_lao_oracle": {
+              "rmse": 1.0838284881481957,
+              "sign": 1.0,
+              "abs_spearman": 0.8286126274590586
+            },
+            "smooth_heads": {
+              "rmse": 1.0983800398535746,
+              "sign": 0.5,
+              "abs_spearman": 0.0952214654787654
+            },
+            "signal_then_hop": {
+              "rmse": 1.0962482367486044,
+              "sign": 0.25,
+              "abs_spearman": 0.17327565489065128
+            },
+            "signal_then_comm": {
+              "rmse": 1.0962482367486044,
+              "sign": 0.25,
+              "abs_spearman": 0.17327565489065128
+            },
+            "fine_community": {
+              "rmse": 0.034556193472887894,
+              "sign": 1.0,
+              "abs_spearman": 0.9314267403668989
+            },
+            "fine_hop": {
+              "rmse": 0.034556193472887894,
+              "sign": 1.0,
+              "abs_spearman": 0.9314267403668989
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": -0.02836851640659055,
+          "lao_slope": -0.02836851640659055,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 0.01,
+          "y_recon_rmse": 1.2811614380501593,
+          "y_true_roughness": 30.706687116008247,
+          "beta_roughness": 5.033125,
+          "local_bag_r2": 0.9699009373493582,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.4047619047619048,
+          "cmi_broadcast_spearman": 0.2380952380952381,
+          "methods": {
+            "eco": {
+              "rmse": 1.095812380256361,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.095812380256361,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.9570808837893434,
+              "sign": 0.484375,
+              "abs_spearman": 0.03288347152126893
+            },
+            "local_lao_graph": {
+              "rmse": 0.23654380101506634,
+              "sign": 1.0,
+              "abs_spearman": 0.9211270184593905
+            },
+            "local_lao_oracle": {
+              "rmse": 0.23654380101506634,
+              "sign": 1.0,
+              "abs_spearman": 0.9211270184593905
+            },
+            "smooth_heads": {
+              "rmse": 0.9323658327068414,
+              "sign": 0.810546875,
+              "abs_spearman": 0.5790476834208809
+            },
+            "signal_then_hop": {
+              "rmse": 1.08337412897634,
+              "sign": 0.875,
+              "abs_spearman": 0.6181778647532071
+            },
+            "signal_then_comm": {
+              "rmse": 1.08337412897634,
+              "sign": 0.875,
+              "abs_spearman": 0.6181778647532071
+            },
+            "fine_community": {
+              "rmse": 0.03649413938881268,
+              "sign": 1.0,
+              "abs_spearman": 0.9135281125187399
+            },
+            "fine_hop": {
+              "rmse": 0.03649413938881268,
+              "sign": 1.0,
+              "abs_spearman": 0.9135281125187399
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": 0.1215953988795643,
+          "lao_slope": 0.1215953988795643,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 8.881784197001252e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.3638113040496598,
+          "y_true_roughness": 32.425259492944974,
+          "beta_roughness": 4.269324726237338,
+          "local_bag_r2": 0.9737890871163726,
+          "cmi_fine_spearman": 0.9047619047619048,
+          "cmi_recon_spearman": -0.09523809523809526,
+          "cmi_broadcast_spearman": -0.2380952380952381,
+          "methods": {
+            "eco": {
+              "rmse": 1.156410584969145,
+              "sign": 0.595703125,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.156410584969145,
+              "sign": 0.595703125,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.5519859298813115,
+              "sign": 0.4609375,
+              "abs_spearman": -0.04078403771987045
+            },
+            "local_lao_graph": {
+              "rmse": 0.37886168822065797,
+              "sign": 0.845703125,
+              "abs_spearman": 0.8718728005802178
+            },
+            "local_lao_oracle": {
+              "rmse": 0.37886168822065813,
+              "sign": 0.845703125,
+              "abs_spearman": 0.8718728005802178
+            },
+            "smooth_heads": {
+              "rmse": 0.9515181829379469,
+              "sign": 0.7890625,
+              "abs_spearman": 0.31606538463739253
+            },
+            "signal_then_hop": {
+              "rmse": 1.1499773822150035,
+              "sign": 0.939453125,
+              "abs_spearman": 0.3663002218731761
+            },
+            "signal_then_comm": {
+              "rmse": 1.1499773822150035,
+              "sign": 0.939453125,
+              "abs_spearman": 0.3663002218731761
+            },
+            "fine_community": {
+              "rmse": 0.29015860666338045,
+              "sign": 0.939453125,
+              "abs_spearman": 0.9011633500131606
+            },
+            "fine_hop": {
+              "rmse": 0.29015860666338045,
+              "sign": 0.939453125,
+              "abs_spearman": 0.9011633500131606
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.18348383653884326,
+          "lao_slope": -0.18348383653884326,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 6.938893903907228e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.3307384984924722,
+          "y_true_roughness": 30.754322418102017,
+          "beta_roughness": 4.269324726237338,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.880952380952381,
+          "cmi_recon_spearman": 0.14285714285714288,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.16454554151867,
+              "sign": 0.404296875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.16454554151867,
+              "sign": 0.404296875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.3677842404171396,
+              "sign": 0.474609375,
+              "abs_spearman": -0.003891721312413454
+            },
+            "local_lao_graph": {
+              "rmse": 1.1409610236299437,
+              "sign": 0.779296875,
+              "abs_spearman": -0.06571303043567825
+            },
+            "local_lao_oracle": {
+              "rmse": 1.1409610236299437,
+              "sign": 0.779296875,
+              "abs_spearman": -0.06571303043567825
+            },
+            "smooth_heads": {
+              "rmse": 1.1530022976286416,
+              "sign": 0.404296875,
+              "abs_spearman": 0.10664798769183233
+            },
+            "signal_then_hop": {
+              "rmse": 1.1486593850826672,
+              "sign": 0.435546875,
+              "abs_spearman": 0.3680990969146611
+            },
+            "signal_then_comm": {
+              "rmse": 1.1486593850826672,
+              "sign": 0.435546875,
+              "abs_spearman": 0.3680990969146611
+            },
+            "fine_community": {
+              "rmse": 0.2950189224867939,
+              "sign": 0.939453125,
+              "abs_spearman": 0.9002499649523351
+            },
+            "fine_hop": {
+              "rmse": 0.2950189224867939,
+              "sign": 0.939453125,
+              "abs_spearman": 0.9002499649523351
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 1.3563267026479935,
+        "strong_rmse": 0.44125321577750104,
+        "fine_rmse": 0.04108952646793896,
+        "piecewise_fine_local_rmse": 0.36821683775782926
+      }
+    },
+    {
+      "seed": 2506,
+      "cluster_acc": 1.0,
+      "weak_cluster_acc": 0.201171875,
+      "mean_window": 64.0,
+      "window_purity": 1.0,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": 0.22513908677484518,
+          "lao_slope": 0.22513908677484518,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.5543122344752192e-15,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2934461145640619,
+          "y_true_roughness": 29.624911496194066,
+          "beta_roughness": 4.883437499999999,
+          "local_bag_r2": 0.9892871034474552,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.3333333333333334,
+          "cmi_broadcast_spearman": 0.4523809523809524,
+          "methods": {
+            "eco": {
+              "rmse": 1.1183414542946226,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1183414542946226,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.85733738076055,
+              "sign": 0.525390625,
+              "abs_spearman": 0.007608740744555452
+            },
+            "local_lao_graph": {
+              "rmse": 0.5003526808490159,
+              "sign": 1.0,
+              "abs_spearman": 0.5529920692141312
+            },
+            "local_lao_oracle": {
+              "rmse": 0.5003526808490165,
+              "sign": 1.0,
+              "abs_spearman": 0.5529920692141312
+            },
+            "smooth_heads": {
+              "rmse": 0.905419672984698,
+              "sign": 0.70703125,
+              "abs_spearman": 0.3980256899383161
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954128730589157,
+              "sign": 0.875,
+              "abs_spearman": 0.6515489637335347
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954128730589157,
+              "sign": 0.875,
+              "abs_spearman": 0.6515489637335347
+            },
+            "fine_community": {
+              "rmse": 0.030631444841558296,
+              "sign": 1.0,
+              "abs_spearman": 0.9416349091907852
+            },
+            "fine_hop": {
+              "rmse": 0.030631444841558296,
+              "sign": 1.0,
+              "abs_spearman": 0.9416349091907852
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.6077423973296554,
+          "lao_slope": -0.6077423973296554,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 6.938893903907228e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.291698759240324,
+          "y_true_roughness": 29.572329625830903,
+          "beta_roughness": 4.883437499999999,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": -0.28571428571428575,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.252737331411496,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.252737331411496,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.550032360697125,
+              "sign": 0.484375,
+              "abs_spearman": -0.07479314725169087
+            },
+            "local_lao_graph": {
+              "rmse": 1.08906847017508,
+              "sign": 0.5,
+              "abs_spearman": 0.4223458188851123
+            },
+            "local_lao_oracle": {
+              "rmse": 1.08906847017508,
+              "sign": 0.5,
+              "abs_spearman": 0.4223458188851123
+            },
+            "smooth_heads": {
+              "rmse": 1.1356443363115298,
+              "sign": 0.5,
+              "abs_spearman": 0.09411075848868745
+            },
+            "signal_then_hop": {
+              "rmse": 1.0960739110840072,
+              "sign": 0.375,
+              "abs_spearman": -0.18428491319623258
+            },
+            "signal_then_comm": {
+              "rmse": 1.0960739110840072,
+              "sign": 0.375,
+              "abs_spearman": -0.18428491319623258
+            },
+            "fine_community": {
+              "rmse": 0.0329475191193042,
+              "sign": 1.0,
+              "abs_spearman": 0.933303578581156
+            },
+            "fine_hop": {
+              "rmse": 0.0329475191193042,
+              "sign": 1.0,
+              "abs_spearman": 0.933303578581156
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": 0.03437123263086139,
+          "lao_slope": 0.03437123263086139,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2969406578011586,
+          "y_true_roughness": 29.508917672790254,
+          "beta_roughness": 4.883437499999999,
+          "local_bag_r2": 0.9785402201070782,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.28571428571428575,
+          "cmi_broadcast_spearman": 0.523809523809524,
+          "methods": {
+            "eco": {
+              "rmse": 1.0959842068353745,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.0959842068353745,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.8130438676032492,
+              "sign": 0.52734375,
+              "abs_spearman": 0.01747912875796798
+            },
+            "local_lao_graph": {
+              "rmse": 0.3217430911516321,
+              "sign": 1.0,
+              "abs_spearman": 0.855163021709525
+            },
+            "local_lao_oracle": {
+              "rmse": 0.3217430911516314,
+              "sign": 1.0,
+              "abs_spearman": 0.855163021709525
+            },
+            "smooth_heads": {
+              "rmse": 0.9683917836585002,
+              "sign": 0.677734375,
+              "abs_spearman": 0.27781363010837595
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954247184210497,
+              "sign": 1.0,
+              "abs_spearman": 0.6563555006237054
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954247184210497,
+              "sign": 1.0,
+              "abs_spearman": 0.6563555006237054
+            },
+            "fine_community": {
+              "rmse": 0.03172022011283914,
+              "sign": 1.0,
+              "abs_spearman": 0.9177853309071767
+            },
+            "fine_hop": {
+              "rmse": 0.03172022011283914,
+              "sign": 1.0,
+              "abs_spearman": 0.9177853309071767
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": 0.19789325271620684,
+          "lao_slope": 0.19789325271620684,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.1102230246251565e-15,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2584873283563907,
+          "y_true_roughness": 26.687883588177563,
+          "beta_roughness": 3.9724578957454098,
+          "local_bag_r2": 0.9898693635810292,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": -0.09523809523809526,
+          "cmi_broadcast_spearman": -0.09523809523809526,
+          "methods": {
+            "eco": {
+              "rmse": 1.1669026263877378,
+              "sign": 0.41796875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1669026263877378,
+              "sign": 0.41796875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.688806944103558,
+              "sign": 0.4765625,
+              "abs_spearman": 0.03166619101978691
+            },
+            "local_lao_graph": {
+              "rmse": 0.924818605650789,
+              "sign": 0.66796875,
+              "abs_spearman": 0.8860848968883395
+            },
+            "local_lao_oracle": {
+              "rmse": 0.9248186056507891,
+              "sign": 0.66796875,
+              "abs_spearman": 0.8860848968883395
+            },
+            "smooth_heads": {
+              "rmse": 1.0509078862073784,
+              "sign": 0.552734375,
+              "abs_spearman": 0.2156067966720454
+            },
+            "signal_then_hop": {
+              "rmse": 1.1499859831682815,
+              "sign": 0.9140625,
+              "abs_spearman": 0.4401105145855506
+            },
+            "signal_then_comm": {
+              "rmse": 1.1499859831682815,
+              "sign": 0.9140625,
+              "abs_spearman": 0.4401105145855506
+            },
+            "fine_community": {
+              "rmse": 0.23072232621396407,
+              "sign": 0.95703125,
+              "abs_spearman": 0.9128470076446824
+            },
+            "fine_hop": {
+              "rmse": 0.23072232621396407,
+              "sign": 0.95703125,
+              "abs_spearman": 0.9128470076446824
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": 0.35266767070209964,
+          "lao_slope": 0.35266767070209964,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 3.469446951953614e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 1.0,
+          "y_recon_rmse": 1.2489235001208099,
+          "y_true_roughness": 26.441399238003125,
+          "beta_roughness": 3.9724578957454098,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.28571428571428575,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.2028609586974066,
+              "sign": 0.41796875,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2028609586974066,
+              "sign": 0.41796875,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.4124985330291369,
+              "sign": 0.451171875,
+              "abs_spearman": -0.0409288775591948
+            },
+            "local_lao_graph": {
+              "rmse": 1.141600446352144,
+              "sign": 0.7109375,
+              "abs_spearman": 0.06354195277005298
+            },
+            "local_lao_oracle": {
+              "rmse": 1.141600446352144,
+              "sign": 0.7109375,
+              "abs_spearman": 0.06354195277005298
+            },
+            "smooth_heads": {
+              "rmse": 1.1630568201704268,
+              "sign": 0.41796875,
+              "abs_spearman": 0.12285511867568463
+            },
+            "signal_then_hop": {
+              "rmse": 1.150001638288329,
+              "sign": 0.4609375,
+              "abs_spearman": 0.2706450415422117
+            },
+            "signal_then_comm": {
+              "rmse": 1.150001638288329,
+              "sign": 0.4609375,
+              "abs_spearman": 0.2706450415422117
+            },
+            "fine_community": {
+              "rmse": 0.22890245043279664,
+              "sign": 0.95703125,
+              "abs_spearman": 0.9149133893523763
+            },
+            "fine_hop": {
+              "rmse": 0.22890245043279664,
+              "sign": 0.95703125,
+              "abs_spearman": 0.9149133893523763
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 1.148879060830865,
+        "strong_rmse": 0.25191799723010183,
+        "fine_rmse": 0.032028696206271565,
+        "piecewise_fine_local_rmse": 0.5003526808490159
+      }
+    },
+    {
+      "seed": 2507,
+      "cluster_acc": 1.0,
+      "weak_cluster_acc": 0.18359375,
+      "mean_window": 64.0,
+      "window_purity": 1.0,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": 0.14128329766112546,
+          "lao_slope": 0.14128329766112546,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 9.992007221626409e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2395714100331505,
+          "y_true_roughness": 26.79351055797197,
+          "beta_roughness": 4.715,
+          "local_bag_r2": 0.9866312547568787,
+          "cmi_fine_spearman": 0.9523809523809524,
+          "cmi_recon_spearman": 0.7142857142857144,
+          "cmi_broadcast_spearman": 0.7857142857142858,
+          "methods": {
+            "eco": {
+              "rmse": 1.1045184336162084,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1045184336162084,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 2.257167294398507,
+              "sign": 0.52734375,
+              "abs_spearman": 0.0005758724722765818
+            },
+            "local_lao_graph": {
+              "rmse": 0.24969457721750193,
+              "sign": 0.875,
+              "abs_spearman": 0.7921745001773841
+            },
+            "local_lao_oracle": {
+              "rmse": 0.24969457721750185,
+              "sign": 0.875,
+              "abs_spearman": 0.7921745001773841
+            },
+            "smooth_heads": {
+              "rmse": 0.9430541161504639,
+              "sign": 0.71484375,
+              "abs_spearman": 0.37430003018390723
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954167534570383,
+              "sign": 0.875,
+              "abs_spearman": 0.723280804751605
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954167534570383,
+              "sign": 0.875,
+              "abs_spearman": 0.723280804751605
+            },
+            "fine_community": {
+              "rmse": 0.03848000392967801,
+              "sign": 1.0,
+              "abs_spearman": 0.9154049507329969
+            },
+            "fine_hop": {
+              "rmse": 0.03848000392967801,
+              "sign": 1.0,
+              "abs_spearman": 0.9154049507329969
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -0.917096837932073,
+          "lao_slope": -0.917096837932073,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 6.938893903907228e-18,
+          "smooth_lambda": 100.0,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.261461959181109,
+          "y_true_roughness": 27.41203808070098,
+          "beta_roughness": 4.715,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9523809523809524,
+          "cmi_recon_spearman": 0.261904761904762,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.4286590251508604,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.4286590251508604,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.4681997804804905,
+              "sign": 0.490234375,
+              "abs_spearman": 0.02244695643217633
+            },
+            "local_lao_graph": {
+              "rmse": 1.0864328200107976,
+              "sign": 0.625,
+              "abs_spearman": 0.587049816321626
+            },
+            "local_lao_oracle": {
+              "rmse": 1.0864328200107976,
+              "sign": 0.625,
+              "abs_spearman": 0.587049816321626
+            },
+            "smooth_heads": {
+              "rmse": 1.1249839606293301,
+              "sign": 0.5,
+              "abs_spearman": 0.026487004468934892
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954446442748127,
+              "sign": 0.625,
+              "abs_spearman": 0.3502477655325529
+            },
+            "signal_then_comm": {
+              "rmse": 1.0954446442748127,
+              "sign": 0.625,
+              "abs_spearman": 0.3502477655325529
+            },
+            "fine_community": {
+              "rmse": 0.030261037028926092,
+              "sign": 1.0,
+              "abs_spearman": 0.9373776908023483
+            },
+            "fine_hop": {
+              "rmse": 0.030261037028926092,
+              "sign": 1.0,
+              "abs_spearman": 0.9373776908023483
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": -0.45845855264778657,
+          "lao_slope": -0.45845855264778657,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.2291514293810517,
+          "y_true_roughness": 26.084109429901154,
+          "beta_roughness": 4.715,
+          "local_bag_r2": 0.9668565234186657,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.7380952380952381,
+          "cmi_broadcast_spearman": 0.7619047619047621,
+          "methods": {
+            "eco": {
+              "rmse": 1.1875117870976706,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1875117870976706,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 2.08434692338806,
+              "sign": 0.49609375,
+              "abs_spearman": -0.081426186041588
+            },
+            "local_lao_graph": {
+              "rmse": 0.2285626334716522,
+              "sign": 1.0,
+              "abs_spearman": 0.7466726176171021
+            },
+            "local_lao_oracle": {
+              "rmse": 0.22856263347165134,
+              "sign": 1.0,
+              "abs_spearman": 0.7466726176171021
+            },
+            "smooth_heads": {
+              "rmse": 1.0012401277921639,
+              "sign": 0.599609375,
+              "abs_spearman": 0.12512436556574083
+            },
+            "signal_then_hop": {
+              "rmse": 1.095412788732363,
+              "sign": 0.875,
+              "abs_spearman": 0.6387315320264131
+            },
+            "signal_then_comm": {
+              "rmse": 1.095412788732363,
+              "sign": 0.875,
+              "abs_spearman": 0.6387315320264131
+            },
+            "fine_community": {
+              "rmse": 0.025366560351529184,
+              "sign": 1.0,
+              "abs_spearman": 0.9135281125187399
+            },
+            "fine_hop": {
+              "rmse": 0.025366560351529184,
+              "sign": 1.0,
+              "abs_spearman": 0.9135281125187399
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.05686705392322744,
+          "lao_slope": -0.05686705392322744,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 8.881784197001252e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.1963737765010611,
+          "y_true_roughness": 24.724088996719473,
+          "beta_roughness": 4.14781797879616,
+          "local_bag_r2": 0.9824749460111032,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.6428571428571429,
+          "cmi_broadcast_spearman": 0.3571428571428572,
+          "methods": {
+            "eco": {
+              "rmse": 1.1514051684015958,
+              "sign": 0.490234375,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.1514051684015958,
+              "sign": 0.490234375,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.9089648888681379,
+              "sign": 0.533203125,
+              "abs_spearman": -0.008824680136414095
+            },
+            "local_lao_graph": {
+              "rmse": 0.36773104258947725,
+              "sign": 0.865234375,
+              "abs_spearman": 0.8215578543962646
+            },
+            "local_lao_oracle": {
+              "rmse": 0.3677310425894771,
+              "sign": 0.865234375,
+              "abs_spearman": 0.8215578543962646
+            },
+            "smooth_heads": {
+              "rmse": 0.9168649495109789,
+              "sign": 0.740234375,
+              "abs_spearman": 0.4729146818244241
+            },
+            "signal_then_hop": {
+              "rmse": 1.1499635028723876,
+              "sign": 0.865234375,
+              "abs_spearman": 0.7667146962726451
+            },
+            "signal_then_comm": {
+              "rmse": 1.1499635028723876,
+              "sign": 0.865234375,
+              "abs_spearman": 0.7667146962726451
+            },
+            "fine_community": {
+              "rmse": 0.23436679846641337,
+              "sign": 0.931640625,
+              "abs_spearman": 0.9053904381387258
+            },
+            "fine_hop": {
+              "rmse": 0.23436679846641337,
+              "sign": 0.931640625,
+              "abs_spearman": 0.9053904381387258
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": 1.400735667651356,
+          "lao_slope": 1.400735667651356,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 2.168404344971009e-19,
+          "smooth_lambda": 10.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.207418331755995,
+          "y_true_roughness": 25.333309735282675,
+          "beta_roughness": 4.14781797879616,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.7142857142857144,
+          "cmi_broadcast_spearman": NaN,
+          "methods": {
+            "eco": {
+              "rmse": 1.8123356230650798,
+              "sign": 0.509765625,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.8123356230650798,
+              "sign": 0.509765625,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.4912279309550422,
+              "sign": 0.48046875,
+              "abs_spearman": -0.011486335702269371
+            },
+            "local_lao_graph": {
+              "rmse": 1.1419337302352925,
+              "sign": 0.759765625,
+              "abs_spearman": 0.6944764522607889
+            },
+            "local_lao_oracle": {
+              "rmse": 1.1419337302352925,
+              "sign": 0.759765625,
+              "abs_spearman": 0.6944764522607889
+            },
+            "smooth_heads": {
+              "rmse": 1.6004990612134766,
+              "sign": 0.509765625,
+              "abs_spearman": 0.16339686259026562
+            },
+            "signal_then_hop": {
+              "rmse": 1.148236019043277,
+              "sign": 0.443359375,
+              "abs_spearman": 0.6318627261647269
+            },
+            "signal_then_comm": {
+              "rmse": 1.148236019043277,
+              "sign": 0.443359375,
+              "abs_spearman": 0.6318627261647269
+            },
+            "fine_community": {
+              "rmse": 0.23195776838239243,
+              "sign": 0.931640625,
+              "abs_spearman": 0.9059712280129546
+            },
+            "fine_hop": {
+              "rmse": 0.23195776838239243,
+              "sign": 0.931640625,
+              "abs_spearman": 0.9059712280129546
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 1.5641272339868508,
+        "strong_rmse": 0.23830586142007176,
+        "fine_rmse": 0.05001766612480013,
+        "piecewise_fine_local_rmse": 0.24969457721750193
+      }
+    },
+    {
+      "seed": 2508,
+      "cluster_acc": 0.998046875,
+      "weak_cluster_acc": 0.1796875,
+      "mean_window": 64.00390625,
+      "window_purity": 0.9961538461538462,
+      "regimes": {
+        "piecewise_fine": {
+          "kind": "piecewise",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.003601172849448997,
+          "lao_slope": -0.003601172849448997,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 6.661338147750939e-16,
+          "smooth_lambda": 0.001,
+          "recon_mu": 10.0,
+          "y_recon_rmse": 1.1847148898476447,
+          "y_true_roughness": 24.94848826955452,
+          "beta_roughness": 4.677187500000002,
+          "local_bag_r2": 0.993015519060452,
+          "cmi_fine_spearman": 0.8571428571428572,
+          "cmi_recon_spearman": -0.3333333333333334,
+          "cmi_broadcast_spearman": -0.4047619047619048,
+          "methods": {
+            "eco": {
+              "rmse": 1.0954510342529655,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.0954510342529655,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.9520326967541002,
+              "sign": 0.4921875,
+              "abs_spearman": 0.08041937034366739
+            },
+            "local_lao_graph": {
+              "rmse": 0.38291056443535887,
+              "sign": 0.873046875,
+              "abs_spearman": 0.7484533429750174
+            },
+            "local_lao_oracle": {
+              "rmse": 0.3763028692316739,
+              "sign": 0.875,
+              "abs_spearman": 0.7511129421727835
+            },
+            "smooth_heads": {
+              "rmse": 0.9312795441701934,
+              "sign": 0.716796875,
+              "abs_spearman": 0.22624304768771242
+            },
+            "signal_then_hop": {
+              "rmse": 1.0954210560863284,
+              "sign": 0.998046875,
+              "abs_spearman": 0.16818703794303108
+            },
+            "signal_then_comm": {
+              "rmse": 1.095421044726808,
+              "sign": 1.0,
+              "abs_spearman": 0.17153614630182762
+            },
+            "fine_community": {
+              "rmse": 0.029187186069255272,
+              "sign": 1.0,
+              "abs_spearman": 0.9416349091907852
+            },
+            "fine_hop": {
+              "rmse": 0.07733257781072664,
+              "sign": 0.998046875,
+              "abs_spearman": 0.9424730132980854
+            }
+          }
+        },
+        "piecewise_coarse": {
+          "kind": "piecewise",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": 0.6414728766022311,
+          "lao_slope": 0.6414728766022311,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 2.7755575615628914e-17,
+          "smooth_lambda": 100.0,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.1860947232907888,
+          "y_true_roughness": 25.257173417146912,
+          "beta_roughness": 4.677187500000002,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": -0.6666666666666669,
+          "cmi_broadcast_spearman": 0.19047619047619052,
+          "methods": {
+            "eco": {
+              "rmse": 1.2694437566967438,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.2694437566967438,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.4158356876205698,
+              "sign": 0.541015625,
+              "abs_spearman": -0.05639598425286961
+            },
+            "local_lao_graph": {
+              "rmse": 1.08177646758014,
+              "sign": 0.75,
+              "abs_spearman": 0.14458172042549297
+            },
+            "local_lao_oracle": {
+              "rmse": 1.0817757938860717,
+              "sign": 0.75,
+              "abs_spearman": 0.14429910392419404
+            },
+            "smooth_heads": {
+              "rmse": 1.1769231690177566,
+              "sign": 0.5,
+              "abs_spearman": 0.20098664540918507
+            },
+            "signal_then_hop": {
+              "rmse": 1.095573306415458,
+              "sign": 0.501953125,
+              "abs_spearman": -0.49319565680754396
+            },
+            "signal_then_comm": {
+              "rmse": 1.0955770380128178,
+              "sign": 0.5,
+              "abs_spearman": -0.499273297398748
+            },
+            "fine_community": {
+              "rmse": 0.03744474147514194,
+              "sign": 1.0,
+              "abs_spearman": 0.9154049507329969
+            },
+            "fine_hop": {
+              "rmse": 0.08018030104520082,
+              "sign": 0.998046875,
+              "abs_spearman": 0.9113641874377724
+            }
+          }
+        },
+        "piecewise_mixed": {
+          "kind": "piecewise",
+          "coarsening": "mixed",
+          "n_bags": 32,
+          "eco_slope": 0.09872825346041897,
+          "lao_slope": 0.09872825346041897,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": null,
+          "smooth_lambda": 0.001,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.1697857975568793,
+          "y_true_roughness": 25.022571937011573,
+          "beta_roughness": 4.677187500000002,
+          "local_bag_r2": 0.9285455045100468,
+          "cmi_fine_spearman": 0.880952380952381,
+          "cmi_recon_spearman": 0.6666666666666669,
+          "cmi_broadcast_spearman": 0.7142857142857144,
+          "methods": {
+            "eco": {
+              "rmse": 1.0998851158331695,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.0998851158331695,
+              "sign": 0.5,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.8199187147991172,
+              "sign": 0.4921875,
+              "abs_spearman": 0.02021052202423868
+            },
+            "local_lao_graph": {
+              "rmse": 0.3089474030651472,
+              "sign": 0.875,
+              "abs_spearman": 0.7903683831439329
+            },
+            "local_lao_oracle": {
+              "rmse": 0.2834166276145976,
+              "sign": 1.0,
+              "abs_spearman": 0.7972556963184216
+            },
+            "smooth_heads": {
+              "rmse": 0.9652496265317111,
+              "sign": 0.6640625,
+              "abs_spearman": 0.22941110624735353
+            },
+            "signal_then_hop": {
+              "rmse": 1.0641589980709512,
+              "sign": 0.873046875,
+              "abs_spearman": 0.6855789051681715
+            },
+            "signal_then_comm": {
+              "rmse": 1.0641760183486286,
+              "sign": 0.875,
+              "abs_spearman": 0.6825396825396826
+            },
+            "fine_community": {
+              "rmse": 0.03803743561084771,
+              "sign": 1.0,
+              "abs_spearman": 0.933303578581156
+            },
+            "fine_hop": {
+              "rmse": 0.07777217170767137,
+              "sign": 0.998046875,
+              "abs_spearman": 0.9405318912292145
+            }
+          }
+        },
+        "smooth_fine": {
+          "kind": "smooth",
+          "coarsening": "fine",
+          "n_bags": 32,
+          "eco_slope": -0.652081102020831,
+          "lao_slope": -0.652081102020831,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.3322676295501878e-15,
+          "smooth_lambda": 0.001,
+          "recon_mu": 0.01,
+          "y_recon_rmse": 1.2368940136934117,
+          "y_true_roughness": 25.01303497834908,
+          "beta_roughness": 3.9896981677030188,
+          "local_bag_r2": 0.9714941445199935,
+          "cmi_fine_spearman": 0.9285714285714287,
+          "cmi_recon_spearman": 0.28571428571428575,
+          "cmi_broadcast_spearman": 0.6190476190476191,
+          "methods": {
+            "eco": {
+              "rmse": 1.3220097441443843,
+              "sign": 0.572265625,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.3220097441443843,
+              "sign": 0.572265625,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 2.268519315277851,
+              "sign": 0.54296875,
+              "abs_spearman": -0.06430638525537588
+            },
+            "local_lao_graph": {
+              "rmse": 0.28286953787450053,
+              "sign": 0.9375,
+              "abs_spearman": 0.8400209999885558
+            },
+            "local_lao_oracle": {
+              "rmse": 0.28166857601815887,
+              "sign": 0.939453125,
+              "abs_spearman": 0.8358719644430712
+            },
+            "smooth_heads": {
+              "rmse": 1.105657212893734,
+              "sign": 0.599609375,
+              "abs_spearman": 0.18958059746970163
+            },
+            "signal_then_hop": {
+              "rmse": 1.1340605199388256,
+              "sign": 0.841796875,
+              "abs_spearman": 0.3903919151474577
+            },
+            "signal_then_comm": {
+              "rmse": 1.1340772662477638,
+              "sign": 0.841796875,
+              "abs_spearman": 0.3924982619219281
+            },
+            "fine_community": {
+              "rmse": 0.2473461818384563,
+              "sign": 0.939453125,
+              "abs_spearman": 0.8842034094940547
+            },
+            "fine_hop": {
+              "rmse": 0.24932282760839786,
+              "sign": 0.9375,
+              "abs_spearman": 0.8836130530378458
+            }
+          }
+        },
+        "smooth_coarse": {
+          "kind": "smooth",
+          "coarsening": "coarse",
+          "n_bags": 8,
+          "eco_slope": -1.2246472240860913,
+          "lao_slope": -1.2246472240860913,
+          "eco_lao_slope_gap": 0.0,
+          "local_interact_gap": 0.0,
+          "grouped_eco_gap": 1.3877787807814457e-17,
+          "smooth_lambda": 0.001,
+          "recon_mu": 0.001,
+          "y_recon_rmse": 1.2515736869174157,
+          "y_true_roughness": 25.083381208530046,
+          "beta_roughness": 3.9896981677030188,
+          "local_bag_r2": 1.0,
+          "cmi_fine_spearman": 0.9761904761904763,
+          "cmi_recon_spearman": 0.523809523809524,
+          "cmi_broadcast_spearman": -0.4285714285714286,
+          "methods": {
+            "eco": {
+              "rmse": 1.6799585779005888,
+              "sign": 0.572265625,
+              "abs_spearman": NaN
+            },
+            "lao_linear": {
+              "rmse": 1.6799585779005888,
+              "sign": 0.572265625,
+              "abs_spearman": NaN
+            },
+            "lao_rff": {
+              "rmse": 1.8499206678022717,
+              "sign": 0.546875,
+              "abs_spearman": -0.03485749547956649
+            },
+            "local_lao_graph": {
+              "rmse": 1.1265369469583957,
+              "sign": 0.724609375,
+              "abs_spearman": 0.04343755722067726
+            },
+            "local_lao_oracle": {
+              "rmse": 1.1265386753016329,
+              "sign": 0.724609375,
+              "abs_spearman": 0.042628152859317245
+            },
+            "smooth_heads": {
+              "rmse": 1.6186389516382529,
+              "sign": 0.572265625,
+              "abs_spearman": 0.2846100160503999
+            },
+            "signal_then_hop": {
+              "rmse": 1.1485093095282222,
+              "sign": 0.599609375,
+              "abs_spearman": 0.551953245699866
+            },
+            "signal_then_comm": {
+              "rmse": 1.148509735204663,
+              "sign": 0.599609375,
+              "abs_spearman": 0.5508006960895389
+            },
+            "fine_community": {
+              "rmse": 0.24856202644027164,
+              "sign": 0.939453125,
+              "abs_spearman": 0.8842034094940547
+            },
+            "fine_hop": {
+              "rmse": 0.2503088832254451,
+              "sign": 0.9375,
+              "abs_spearman": 0.8836130530378458
+            }
+          }
+        }
+      },
+      "weak_graph": {
+        "weak_rmse": 1.2667643883767732,
+        "strong_rmse": 0.22767006346666224,
+        "fine_rmse": 0.04391134504653721,
+        "piecewise_fine_local_rmse": 0.38291056443535887
+      }
+    }
+  ],
+  "summary": {
+    "n_seeds": 8,
+    "seeds": [
+      2501,
+      2502,
+      2503,
+      2504,
+      2505,
+      2506,
+      2507,
+      2508
+    ],
+    "cluster_acc": [
+      0.999755859375,
+      0.0006905339660024879
+    ],
+    "weak_cluster_acc": [
+      0.198974609375,
+      0.01301589145430183
+    ],
+    "mean_window": [
+      64.00048828125,
+      0.0013810679320049757
+    ],
+    "window_purity": [
+      0.9995192307692308,
+      0.0013598207330510481
+    ],
+    "weak_graph": {
+      "weak_rmse": [
+        1.4549291714998684,
+        0.3382556128268125
+      ],
+      "strong_rmse": [
+        0.38052578209903176,
+        0.22491072554344066
+      ],
+      "fine_rmse": [
+        0.0389931074931403,
+        0.010535331808704187
+      ],
+      "weak_minus_strong": [
+        1.0744033894008367,
+        8.765055270055633
+      ]
+    },
+    "regimes": {
+      "piecewise_fine": {
+        "n_bags": 32,
+        "eco_lao_slope_gap": [
+          0.0,
+          0.0
+        ],
+        "local_interact_gap": [
+          0.0,
+          0.0
+        ],
+        "grouped_eco_gap": [
+          1.0130785099704553e-15,
+          3.7267554558253417e-16
+        ],
+        "smooth_lambda": [
+          0.001,
+          0.0
+        ],
+        "recon_mu": [
+          8.750125,
+          3.535180352542145
+        ],
+        "y_recon_rmse": [
+          1.2583656507411551,
+          0.03664312318639261
+        ],
+        "y_true_roughness": [
+          28.115932363873014,
+          1.9140826109353752
+        ],
+        "beta_roughness": [
+          4.938554687500001,
+          0.2730923044288907
+        ],
+        "local_bag_r2": [
+          0.9860636341809662,
+          0.0068059862765295
+        ],
+        "cmi_fine_spearman": [
+          0.9285714285714286,
+          0.04024544070135795
+        ],
+        "cmi_recon_spearman": [
+          0.20833333333333334,
+          0.4275782141920946
+        ],
+        "cmi_broadcast_spearman": [
+          0.21130952380952384,
+          0.4906705743865604
+        ],
+        "methods": {
+          "eco": {
+            "rmse": [
+              1.1375209377594055,
+              0.04488700209529236
+            ],
+            "sign": [
+              0.5,
+              0.0
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_linear": {
+            "rmse": [
+              1.1375209377594055,
+              0.04488700209529236
+            ],
+            "sign": [
+              0.5,
+              0.0
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_rff": {
+            "rmse": [
+              2.0651991810535075,
+              0.3369698598982458
+            ],
+            "sign": [
+              0.50439453125,
+              0.021892680593937546
+            ],
+            "abs_spearman": [
+              0.0038313378516210625,
+              0.0578856987425925
+            ]
+          },
+          "local_lao_graph": {
+            "rmse": [
+              0.3821518585988315,
+              0.1212697675405694
+            ],
+            "sign": [
+              0.952880859375,
+              0.06503338553758087
+            ],
+            "abs_spearman": [
+              0.7554153671314416,
+              0.11998117099767283
+            ]
+          },
+          "local_lao_oracle": {
+            "rmse": [
+              0.3813258966983708,
+              0.12128636301449683
+            ],
+            "sign": [
+              0.953125,
+              0.06469364618834571
+            ],
+            "abs_spearman": [
+              0.7557478170311623,
+              0.11996280772121078
+            ]
+          },
+          "smooth_heads": {
+            "rmse": [
+              0.979707859195887,
+              0.07164602740459301
+            ],
+            "sign": [
+              0.663818359375,
+              0.09890627148833975
+            ],
+            "abs_spearman": [
+              0.22485983839807852,
+              0.11743446264814907
+            ]
+          },
+          "signal_then_hop": {
+            "rmse": [
+              1.0939107985718435,
+              0.0042709333639576325
+            ],
+            "sign": [
+              0.890380859375,
+              0.07972987141087033
+            ],
+            "abs_spearman": [
+              0.4011789627643595,
+              0.28826851343067933
+            ]
+          },
+          "signal_then_comm": {
+            "rmse": [
+              1.0939107971519033,
+              0.004270932790120343
+            ],
+            "sign": [
+              0.890625,
+              0.08010874305770696
+            ],
+            "abs_spearman": [
+              0.4015976013092091,
+              0.2878839882670456
+            ]
+          },
+          "fine_community": {
+            "rmse": [
+              0.03790558235984459,
+              0.010021833469428618
+            ],
+            "sign": [
+              1.0,
+              0.0
+            ],
+            "abs_spearman": [
+              0.9332063034298074,
+              0.014804760007812971
+            ]
+          },
+          "fine_hop": {
+            "rmse": [
+              0.04392375632752851,
+              0.01643945695915932
+            ],
+            "sign": [
+              0.999755859375,
+              0.0006905339660024879
+            ],
+            "abs_spearman": [
+              0.9333110664432199,
+              0.014875719174065346
+            ]
+          }
+        },
+        "local_minus_eco": [
+          -0.755369079160574,
+          -17.631811861056935
+        ],
+        "local_minus_lao": [
+          -0.755369079160574,
+          -17.631811861056935
+        ],
+        "local_minus_rff": [
+          -1.6830473224546763,
+          -11.28803275250062
+        ],
+        "local_minus_fine_hop": [
+          0.33822810227130296,
+          8.073576488408412
+        ],
+        "local_minus_fine_community": [
+          0.34424627623898685,
+          8.264272318664876
+        ],
+        "local_minus_smooth": [
+          -0.5975560005970555,
+          -15.564399527815473
+        ],
+        "smooth_minus_eco": [
+          -0.1578130785635185,
+          -6.651685456524617
+        ],
+        "smooth_minus_fine_community": [
+          0.9418022768360425,
+          39.59025842698166
+        ],
+        "signal_minus_fine_community": [
+          1.0560052147920587,
+          296.59640054263707
+        ],
+        "oracle_minus_graph": [
+          -0.0008259619004607095,
+          -1.0000000000001203
+        ]
+      },
+      "piecewise_coarse": {
+        "n_bags": 8,
+        "eco_lao_slope_gap": [
+          0.0,
+          0.0
+        ],
+        "local_interact_gap": [
+          0.0,
+          0.0
+        ],
+        "grouped_eco_gap": [
+          1.0408340855860843e-17,
+          9.59153514567091e-18
+        ],
+        "smooth_lambda": [
+          88.75,
+          31.81980515339464
+        ],
+        "recon_mu": [
+          5.0005,
+          5.344690315764662
+        ],
+        "y_recon_rmse": [
+          1.2616942555556454,
+          0.03440955299835217
+        ],
+        "y_true_roughness": [
+          28.204864609557454,
+          1.6565425888592236
+        ],
+        "beta_roughness": [
+          4.938554687500001,
+          0.2730923044288907
+        ],
+        "local_bag_r2": [
+          1.0,
+          0.0
+        ],
+        "cmi_fine_spearman": [
+          0.9434523809523812,
+          0.01771485259863913
+        ],
+        "cmi_recon_spearman": [
+          0.05059523809523812,
+          0.5394146577388115
+        ],
+        "cmi_broadcast_spearman": [
+          0.19047619047619052,
+          0.0
+        ],
+        "methods": {
+          "eco": {
+            "rmse": [
+              1.2274091399136329,
+              0.09912114296721318
+            ],
+            "sign": [
+              0.5,
+              0.0
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_linear": {
+            "rmse": [
+              1.2274091399136329,
+              0.09912114296721318
+            ],
+            "sign": [
+              0.5,
+              0.0
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_rff": {
+            "rmse": [
+              1.4872247906225922,
+              0.1363470626183869
+            ],
+            "sign": [
+              0.5078125,
+              0.019079599327320042
+            ],
+            "abs_spearman": [
+              -0.009051908810267677,
+              0.03902341069046193
+            ]
+          },
+          "local_lao_graph": {
+            "rmse": [
+              1.0852203538790823,
+              0.00457796914704464
+            ],
+            "sign": [
+              0.765625,
+              0.1695253352325672
+            ],
+            "abs_spearman": [
+              0.1346183599874401,
+              0.536700472737203
+            ]
+          },
+          "local_lao_oracle": {
+            "rmse": [
+              1.0852202696673237,
+              0.004578041553011852
+            ],
+            "sign": [
+              0.765625,
+              0.1695253352325672
+            ],
+            "abs_spearman": [
+              0.13458303292477772,
+              0.5366997325350421
+            ]
+          },
+          "smooth_heads": {
+            "rmse": [
+              1.1418135848996573,
+              0.04069858980496587
+            ],
+            "sign": [
+              0.5,
+              0.0
+            ],
+            "abs_spearman": [
+              0.10028303671564756,
+              0.12713887310352323
+            ]
+          },
+          "signal_then_hop": {
+            "rmse": [
+              1.0955645032105306,
+              0.0004322215057294579
+            ],
+            "sign": [
+              0.562744140625,
+              0.1888911996872831
+            ],
+            "abs_spearman": [
+              -0.03329231996586783,
+              0.3915946641332578
+            ]
+          },
+          "signal_then_comm": {
+            "rmse": [
+              1.0955649696602006,
+              0.000432234376624916
+            ],
+            "sign": [
+              0.5625,
+              0.1889822365046136
+            ],
+            "abs_spearman": [
+              -0.034052025039768334,
+              0.3926189067786202
+            ]
+          },
+          "fine_community": {
+            "rmse": [
+              0.034176504547939406,
+              0.00696996733557836
+            ],
+            "sign": [
+              1.0,
+              0.0
+            ],
+            "abs_spearman": [
+              0.9422013938956981,
+              0.015092895202620742
+            ]
+          },
+          "fine_hop": {
+            "rmse": [
+              0.039518449494196764,
+              0.017798234365446638
+            ],
+            "sign": [
+              0.999755859375,
+              0.0006905339660024879
+            ],
+            "abs_spearman": [
+              0.9416962984837951,
+              0.016148469030207082
+            ]
+          }
+        },
+        "local_minus_eco": [
+          -0.1421887860345506,
+          -4.066462558710903
+        ],
+        "local_minus_lao": [
+          -0.1421887860345506,
+          -4.066462558710903
+        ],
+        "local_minus_rff": [
+          -0.40200443674350983,
+          -8.205298701947115
+        ],
+        "local_minus_fine_hop": [
+          1.0457019043848854,
+          146.5460618309832
+        ],
+        "local_minus_fine_community": [
+          1.051043849331143,
+          301.69715635615137
+        ],
+        "local_minus_smooth": [
+          -0.05659323102057512,
+          -3.8754303270650086
+        ],
+        "smooth_minus_eco": [
+          -0.08559555501397548,
+          -2.541355746756616
+        ],
+        "smooth_minus_fine_community": [
+          1.1076370803517182,
+          88.62923866617213
+        ],
+        "signal_minus_fine_community": [
+          1.061388465112261,
+          437.3750514925342
+        ],
+        "oracle_minus_graph": [
+          -8.421175853867702e-08,
+          -1.0
+        ]
+      },
+      "piecewise_mixed": {
+        "n_bags": 32,
+        "eco_lao_slope_gap": [
+          0.0,
+          0.0
+        ],
+        "local_interact_gap": [
+          0.0,
+          0.0
+        ],
+        "grouped_eco_gap": [
+          NaN,
+          NaN
+        ],
+        "smooth_lambda": [
+          0.001,
+          0.0
+        ],
+        "recon_mu": [
+          7.5013749999999995,
+          4.626555118860807
+        ],
+        "y_recon_rmse": [
+          1.258758557659935,
+          0.041695666399260346
+        ],
+        "y_true_roughness": [
+          28.089953832279768,
+          1.8518024683451995
+        ],
+        "beta_roughness": [
+          4.938554687500001,
+          0.2730923044288907
+        ],
+        "local_bag_r2": [
+          0.9696224686016086,
+          0.018801960976467403
+        ],
+        "cmi_fine_spearman": [
+          0.9375,
+          0.035855728983517035
+        ],
+        "cmi_recon_spearman": [
+          0.3214285714285715,
+          0.4328957946566611
+        ],
+        "cmi_broadcast_spearman": [
+          0.3690476190476191,
+          0.346905427235459
+        ],
+        "methods": {
+          "eco": {
+            "rmse": [
+              1.1330149151857498,
+              0.050667679003954
+            ],
+            "sign": [
+              0.5,
+              0.0
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_linear": {
+            "rmse": [
+              1.1330149151857498,
+              0.050667679003954
+            ],
+            "sign": [
+              0.5,
+              0.0
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_rff": {
+            "rmse": [
+              1.7482646237685007,
+              0.22058722161046787
+            ],
+            "sign": [
+              0.501953125,
+              0.015272245740406261
+            ],
+            "abs_spearman": [
+              -0.004376409506214168,
+              0.04293197722308544
+            ]
+          },
+          "local_lao_graph": {
+            "rmse": [
+              0.24144731789807355,
+              0.06119769794395322
+            ],
+            "sign": [
+              0.984375,
+              0.04419417382415922
+            ],
+            "abs_spearman": [
+              0.8645617749961376,
+              0.06381681232935711
+            ]
+          },
+          "local_lao_oracle": {
+            "rmse": [
+              0.2382559709667545,
+              0.05774301631750606
+            ],
+            "sign": [
+              1.0,
+              0.0
+            ],
+            "abs_spearman": [
+              0.8654226891429486,
+              0.06270978301241974
+            ]
+          },
+          "smooth_heads": {
+            "rmse": [
+              0.9760400563320686,
+              0.05650377146478941
+            ],
+            "sign": [
+              0.6884765625,
+              0.11570396525329121
+            ],
+            "abs_spearman": [
+              0.28346166858355937,
+              0.15121585586033118
+            ]
+          },
+          "signal_then_hop": {
+            "rmse": [
+              1.0900067134040514,
+              0.011262605536680818
+            ],
+            "sign": [
+              0.906005859375,
+              0.08848963472198103
+            ],
+            "abs_spearman": [
+              0.542259716518036,
+              0.22635831620985097
+            ]
+          },
+          "signal_then_comm": {
+            "rmse": [
+              1.0900088409387612,
+              0.011257025534674142
+            ],
+            "sign": [
+              0.90625,
+              0.08838834764831845
+            ],
+            "abs_spearman": [
+              0.5418798136894749,
+              0.22608580407950687
+            ]
+          },
+          "fine_community": {
+            "rmse": [
+              0.03676498648170333,
+              0.00997929131986919
+            ],
+            "sign": [
+              1.0,
+              0.0
+            ],
+            "abs_spearman": [
+              0.9296757876426226,
+              0.017344136498966673
+            ]
+          },
+          "fine_hop": {
+            "rmse": [
+              0.041731828493806286,
+              0.01764619644776897
+            ],
+            "sign": [
+              0.999755859375,
+              0.0006905339660024879
+            ],
+            "abs_spearman": [
+              0.93057932672363,
+              0.01774379791559118
+            ]
+          }
+        },
+        "local_minus_eco": [
+          -0.8915675972876763,
+          -25.7552612588858
+        ],
+        "local_minus_lao": [
+          -0.8915675972876763,
+          -25.7552612588858
+        ],
+        "local_minus_rff": [
+          -1.506817305870427,
+          -21.499672409240386
+        ],
+        "local_minus_fine_hop": [
+          0.19971548940426728,
+          8.946065366999603
+        ],
+        "local_minus_fine_community": [
+          0.20468233141637024,
+          8.590605203540857
+        ],
+        "local_minus_smooth": [
+          -0.734592738433995,
+          -20.682673009550157
+        ],
+        "smooth_minus_eco": [
+          -0.1569748588536813,
+          -16.201120298003026
+        ],
+        "smooth_minus_fine_community": [
+          0.9392750698503652,
+          53.16724763329192
+        ],
+        "signal_minus_fine_community": [
+          1.0532438544570577,
+          193.63354975318705
+        ],
+        "oracle_minus_graph": [
+          -0.0031913469313190924,
+          -1.0000000000001428
+        ]
+      },
+      "smooth_fine": {
+        "n_bags": 32,
+        "eco_lao_slope_gap": [
+          0.0,
+          0.0
+        ],
+        "local_interact_gap": [
+          0.0,
+          0.0
+        ],
+        "grouped_eco_gap": [
+          1.3190837311327641e-14,
+          3.2380821278626657e-14
+        ],
+        "smooth_lambda": [
+          0.001,
+          0.0
+        ],
+        "recon_mu": [
+          6.263875,
+          5.15642540740607
+        ],
+        "y_recon_rmse": [
+          1.2644640963506744,
+          0.05720311702785075
+        ],
+        "y_true_roughness": [
+          27.452289985591282,
+          2.6786657071839226
+        ],
+        "beta_roughness": [
+          4.212151637046214,
+          0.21655259082790493
+        ],
+        "local_bag_r2": [
+          0.9778709721719381,
+          0.00870068467155372
+        ],
+        "cmi_fine_spearman": [
+          0.9523809523809524,
+          0.03117398431942747
+        ],
+        "cmi_recon_spearman": [
+          0.31250000000000006,
+          0.2969550415942035
+        ],
+        "cmi_broadcast_spearman": [
+          0.22916666666666669,
+          0.3239539243854233
+        ],
+        "methods": {
+          "eco": {
+            "rmse": [
+              1.205161754980152,
+              0.06630517353497974
+            ],
+            "sign": [
+              0.55810546875,
+              0.11474742946600991
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_linear": {
+            "rmse": [
+              1.205161754980152,
+              0.06630517353497974
+            ],
+            "sign": [
+              0.55810546875,
+              0.11474742946600991
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_rff": {
+            "rmse": [
+              1.8432756070336136,
+              0.2675345133239437
+            ],
+            "sign": [
+              0.5,
+              0.0368219010855438
+            ],
+            "abs_spearman": [
+              -0.009026930643532346,
+              0.040997808001241164
+            ]
+          },
+          "local_lao_graph": {
+            "rmse": [
+              0.7439382662799696,
+              0.4042960350548066
+            ],
+            "sign": [
+              0.810791015625,
+              0.13038350266152413
+            ],
+            "abs_spearman": [
+              0.7400348625916962,
+              0.149426318176378
+            ]
+          },
+          "local_lao_oracle": {
+            "rmse": [
+              0.7437881460479234,
+              0.404491868479077
+            ],
+            "sign": [
+              0.81103515625,
+              0.1306562005495644
+            ],
+            "abs_spearman": [
+              0.7395162331485106,
+              0.1490364013799359
+            ]
+          },
+          "smooth_heads": {
+            "rmse": [
+              1.0408187258218655,
+              0.08680483715550738
+            ],
+            "sign": [
+              0.6689453125,
+              0.12939150413406553
+            ],
+            "abs_spearman": [
+              0.24364034640682755,
+              0.12693059013891056
+            ]
+          },
+          "signal_then_hop": {
+            "rmse": [
+              1.1439986769692376,
+              0.011555328127998627
+            ],
+            "sign": [
+              0.81494140625,
+              0.14113077912244623
+            ],
+            "abs_spearman": [
+              0.49333697623410694,
+              0.16971031684870447
+            ]
+          },
+          "signal_then_comm": {
+            "rmse": [
+              1.144000770257855,
+              0.011553271939202844
+            ],
+            "sign": [
+              0.81494140625,
+              0.14113077912244623
+            ],
+            "abs_spearman": [
+              0.49360026958091574,
+              0.16952932642597823
+            ]
+          },
+          "fine_community": {
+            "rmse": [
+              0.24693566741611855,
+              0.02276576688523955
+            ],
+            "sign": [
+              0.93310546875,
+              0.03951675054355058
+            ],
+            "abs_spearman": [
+              0.8739660491840331,
+              0.04122545686632642
+            ]
+          },
+          "fine_hop": {
+            "rmse": [
+              0.2471827481373613,
+              0.02278157969482508
+            ],
+            "sign": [
+              0.932861328125,
+              0.03947794563791155
+            ],
+            "abs_spearman": [
+              0.8738922546270069,
+              0.04120503719034929
+            ]
+          }
+        },
+        "local_minus_eco": [
+          -0.4612234887001826,
+          -3.014659258211373
+        ],
+        "local_minus_lao": [
+          -0.4612234887001826,
+          -3.014659258211373
+        ],
+        "local_minus_rff": [
+          -1.0993373407536442,
+          -6.732834506920333
+        ],
+        "local_minus_fine_hop": [
+          0.49675551814260827,
+          3.3575821171317197
+        ],
+        "local_minus_fine_community": [
+          0.49700259886385095,
+          3.3617594199453538
+        ],
+        "local_minus_smooth": [
+          -0.29688045954189596,
+          -2.100468891790773
+        ],
+        "smooth_minus_eco": [
+          -0.16434302915828664,
+          -8.21442668470177
+        ],
+        "smooth_minus_fine_community": [
+          0.7938830584057469,
+          24.407737672902055
+        ],
+        "signal_minus_fine_community": [
+          0.8970651028417364,
+          96.56594533084301
+        ],
+        "oracle_minus_graph": [
+          -0.00015012023204610814,
+          -1.0000000000258844
+        ]
+      },
+      "smooth_coarse": {
+        "n_bags": 8,
+        "eco_lao_slope_gap": [
+          0.0,
+          0.0
+        ],
+        "local_interact_gap": [
+          0.0,
+          0.0
+        ],
+        "grouped_eco_gap": [
+          4.743384504624082e-18,
+          4.519501479497631e-18
+        ],
+        "smooth_lambda": [
+          53.750125,
+          49.55140548803117
+        ],
+        "recon_mu": [
+          1.37575,
+          3.502213616312648
+        ],
+        "y_recon_rmse": [
+          1.2671180263201323,
+          0.04938864445989235
+        ],
+        "y_true_roughness": [
+          27.408805533478404,
+          2.3729208657585215
+        ],
+        "beta_roughness": [
+          4.212151637046214,
+          0.21655259082790493
+        ],
+        "local_bag_r2": [
+          1.0,
+          0.0
+        ],
+        "cmi_fine_spearman": [
+          0.9434523809523809,
+          0.0380473763965937
+        ],
+        "cmi_recon_spearman": [
+          0.27083333333333337,
+          0.24839540122199236
+        ],
+        "cmi_broadcast_spearman": [
+          -0.4285714285714286,
+          0.0
+        ],
+        "methods": {
+          "eco": {
+            "rmse": [
+              1.371896761876454,
+              0.25260334827837333
+            ],
+            "sign": [
+              0.541015625,
+              0.12289398452064937
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_linear": {
+            "rmse": [
+              1.371896761876454,
+              0.25260334827837333
+            ],
+            "sign": [
+              0.541015625,
+              0.12289398452064937
+            ],
+            "abs_spearman": [
+              NaN,
+              NaN
+            ]
+          },
+          "lao_rff": {
+            "rmse": [
+              1.5023479468981071,
+              0.173334707269609
+            ],
+            "sign": [
+              0.4951171875,
+              0.03645002828451528
+            ],
+            "abs_spearman": [
+              -0.038304538368609885,
+              0.04642055770872565
+            ]
+          },
+          "local_lao_graph": {
+            "rmse": [
+              1.137107927484898,
+              0.008053231344310803
+            ],
+            "sign": [
+              0.76513671875,
+              0.08536966162505602
+            ],
+            "abs_spearman": [
+              0.23876383712205743,
+              0.2511129825779644
+            ]
+          },
+          "local_lao_oracle": {
+            "rmse": [
+              1.1371081435278025,
+              0.00805290726244962
+            ],
+            "sign": [
+              0.76513671875,
+              0.08536966162505602
+            ],
+            "abs_spearman": [
+              0.23866266157688742,
+              0.2512030707454431
+            ]
+          },
+          "smooth_heads": {
+            "rmse": [
+              1.3140948272141548,
+              0.20090540789540212
+            ],
+            "sign": [
+              0.541015625,
+              0.12289398452064937
+            ],
+            "abs_spearman": [
+              0.1058028092312688,
+              0.12959218221132157
+            ]
+          },
+          "signal_then_hop": {
+            "rmse": [
+              1.1494655964757006,
+              0.0012382075283490972
+            ],
+            "sign": [
+              0.5068359375,
+              0.13416784801036402
+            ],
+            "abs_spearman": [
+              0.3789504507380037,
+              0.18486879383611565
+            ]
+          },
+          "signal_then_comm": {
+            "rmse": [
+              1.1494656496852558,
+              0.001238160571384869
+            ],
+            "sign": [
+              0.5068359375,
+              0.13416784801036402
+            ],
+            "abs_spearman": [
+              0.3788063820367128,
+              0.184715097324572
+            ]
+          },
+          "fine_community": {
+            "rmse": [
+              0.24807664700952164,
+              0.024525610463396873
+            ],
+            "sign": [
+              0.9306640625,
+              0.04181173592618123
+            ],
+            "abs_spearman": [
+              0.8697116024221512,
+              0.04598591157906761
+            ]
+          },
+          "fine_hop": {
+            "rmse": [
+              0.2482950041076683,
+              0.024538322293824907
+            ],
+            "sign": [
+              0.930419921875,
+              0.041758753424268165
+            ],
+            "abs_spearman": [
+              0.8696378078651251,
+              0.04595980035114992
+            ]
+          }
+        },
+        "local_minus_eco": [
+          -0.23478883439155623,
+          -2.594631014585318
+        ],
+        "local_minus_lao": [
+          -0.23478883439155623,
+          -2.594631014585318
+        ],
+        "local_minus_rff": [
+          -0.36524001941320927,
+          -5.726116080798
+        ],
+        "local_minus_fine_hop": [
+          0.8888129233772296,
+          98.48697697639534
+        ],
+        "local_minus_fine_community": [
+          0.8890312804753764,
+          98.96022095408935
+        ],
+        "local_minus_smooth": [
+          -0.17698689972925688,
+          -2.4392744820916756
+        ],
+        "smooth_minus_eco": [
+          -0.057801934662299354,
+          -2.3742377714854097
+        ],
+        "smooth_minus_fine_community": [
+          1.0660181802046331,
+          14.619129875743807
+        ],
+        "signal_minus_fine_community": [
+          0.9013890026757341,
+          105.10762857097613
+        ],
+        "oracle_minus_graph": [
+          2.160429046493828e-07,
+          1.0000000000000002
+        ]
+      }
+    },
+    "piecewise_coarse_minus_fine_local": [
+      0.7030684952802508,
+      16.274231915017875
+    ],
+    "smooth_coarse_minus_fine_smooth": [
+      0.2732761013922893,
+      3.3476300453569774
+    ],
+    "elapsed_s": 55.59612832199997
+  }
+}
